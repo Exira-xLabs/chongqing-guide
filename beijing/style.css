@@ -2,3 +2,73 @@
 @media(max-width:950px){.grid{grid-template-columns:1fr 1fr;gap:28px 18px}.hero{min-height:365px;padding-left:5vw}.hero p{font-size:18px}nav{gap:18px}}
 @media(max-width:680px){header{height:62px}.logo{font-size:14px;gap:5px;letter-spacing:1px}.logo svg{width:26px}nav{font-size:13px;gap:13px}nav a{display:none}#saved{padding:8px}.hero{min-height:0;aspect-ratio:auto;height:132vw;background:linear-gradient(#f9e6c7 0%,#f9e6c7 31%,transparent 60%),url(banner.webp) 88% bottom/auto 69% no-repeat,#f9e6c7;align-items:flex-start;padding:7vw 6vw}.hero p{font-size:4.3vw}h1{font-size:19vw;margin:2px 0 7px;gap:5vw}h1 span{font-size:4vw}.cta{margin-top:16px;font-size:13px;padding:10px 13px;gap:10px}small,.tag{font-size:10px}.tabs button{padding:16px 0;font-size:12px}.grid{grid-template-columns:1fr}.row{margin:24px 0 18px;flex-wrap:wrap}.bottom{flex-direction:column}.outline{padding:9px 12px}.photo img{aspect-ratio:1.55}h3{font-size:30px}dialog{padding:20px}footer{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img{transition:none}}
+
+/* Ink, paper and motion */
+:root{--ease:cubic-bezier(.2,.75,.2,1);scrollbar-gutter:stable}
+body{overflow-x:clip}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero>div{position:relative}
+#motion{position:absolute;right:2.4%;bottom:5%;z-index:2;width:40px;height:40px;background:#fff7e5e8;color:#36271b;border-radius:50%;box-shadow:0 2px 12px #3c24152b;display:grid;place-items:center}
+#motion svg{width:16px}
+.tabs{position:sticky;top:0;z-index:3;background:#faf7eff5;backdrop-filter:blur(12px);box-shadow:0 0 0 8vw #faf7ef;clip-path:inset(0 -8vw)}
+.tabs button.active,.tabs button:hover{border-color:transparent}
+.tabs:after{content:'';position:absolute;height:3px;background:var(--red);left:0;bottom:0;width:calc(100% / 7);transform:translateX(calc(100% * var(--day)));border-radius:100% 20% 80% 15%}
+.tabs:before{content:'';position:absolute;left:0;bottom:0;width:100%;height:1px;background:#d4c7b0}
+.save[aria-pressed=true]{background:var(--red);color:white}
+.photo button:first-child{display:block;background:#ede4d4;position:relative}
+.photo button:first-child:after{content:'⤢';position:absolute;bottom:10px;left:12px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#181610a8;color:white;font:22px Georgia;opacity:0;transform:translateY(8px)}
+.photo button:first-child:is(:hover,:focus-visible):after{opacity:1;transform:none}
+.photo img{object-position:center;transition:none}
+.leg{padding:4px 0 15px 24px;position:relative;margin:0}
+.leg:before,.leg:after{content:'';position:absolute;left:5px;top:12px}
+.leg:before{width:1px;height:100%;background:#bd9973;transform-origin:top}
+.leg:last-child:before{display:none}
+.leg:after{width:9px;height:9px;left:1px;background:var(--red);border-radius:50%;outline:3px solid #faf7ef}
+dialog:has(img){width:min(800px,94vw)}
+article img{touch-action:pan-y pinch-zoom}
+dialog::backdrop{backdrop-filter:blur(6px)}
+#day,.tabs{touch-action:pan-y pinch-zoom}
+:focus-visible{outline:3px solid #bd4e24;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes stamp{0%{opacity:0;transform:rotate(-12deg) scale(1.85)}65%{opacity:1;transform:rotate(6deg) scale(.91)}}
+@keyframes brush{from{clip-path:polygon(0 0,0 0,0 100%,0 100%)}to{clip-path:polygon(0 0,120% 0,100% 100%,0 100%)}}
+@keyframes lift{from{opacity:0;transform:translate(calc(var(--dir,1)*26px),14px)}}
+@keyframes draw{from{transform:scaleY(0)}}
+@keyframes fade{from{opacity:0}}
+@keyframes open{from{opacity:0;transform:translateY(24px) scale(.96)}}
+@keyframes drift{50%{transform:translateY(4px)}}
+@media(prefers-reduced-motion:no-preference){
+ html:not(.still){
+  .hero small,.hero p,.cta{animation:rise .72s var(--ease) both}
+  .hero p{animation-delay:.23s}.cta{animation-delay:.34s}
+  h1{animation:brush .9s var(--ease) both}
+  h1 span{animation:stamp .5s .62s var(--ease) both}
+  .tabs:after{transition:transform .48s var(--ease)}
+  .grid>div{animation:lift .48s calc(var(--i)*65ms) var(--ease) backwards}
+  #day>.row{animation:rise .42s var(--ease)}
+  .photo img{transition:transform .7s var(--ease)}
+  .photo button:first-child:hover img{transform:scale(1.09);transform-origin:var(--x,50%) var(--y,50%)}
+  .photo button:first-child:after,button,a,.logo svg,.save svg{transition:transform .32s var(--ease),background .3s,color .25s,opacity .3s,box-shadow .3s}
+  .logo:hover svg{transform:translateY(-3px) rotate(-7deg)}
+  .cta:hover,.outline:hover,#saved:hover,.save:hover,#motion:hover{translate:0 -2px;box-shadow:0 6px 18px #51290928}
+  .cta b{animation:drift 2s infinite}
+  button:active,.cta:active{scale:.96}
+  .leg{animation:rise .4s calc(var(--i)*100ms) both}
+  .leg:before{animation:draw .25s calc(var(--i)*100ms + .12s) both}
+  dialog[open]{animation:open .32s var(--ease)}
+  dialog[open]::backdrop{animation:fade .28s}
+  dialog[open].leaving{animation:open .18s ease-in reverse forwards}
+  dialog.leaving::backdrop{animation:fade .18s reverse forwards}
+  dialog form button:hover{transform:rotate(90deg)}
+ }
+}
+html.still{scroll-behavior:auto}
+@media(max-width:680px){#motion{right:5%;bottom:4%}.save{width:42px;height:42px}}
+@supports(animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference) and (max-width:950px){
+  html:not(.still) .grid>div:not(:first-child) .photo{
+   animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%
+  }
+ }
+}
