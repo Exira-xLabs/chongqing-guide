@@ -15,13 +15,24 @@ function credits(){modal('<h2>Photography</h2><p>Real photographs from Wikimedia
 let currentPhoto=null
 function photo(i){const previous=currentPhoto;modal(`<h2>${stops[i][1]}</h2><img src="beijing/${i}.webp" alt="${stops[i][1]}">${stops[i][4]}${credit(i)}<div class="row"><button onclick="photo(${(i+27)%28})">← Previous</button><button onclick="photo(${(i+1)%28})">Next →</button></div>`);currentPhoto=i;showFrame(i,previous)}
 function route(){modal('<h2>'+routes[day][0]+'</h2><p>'+routes[day][2]+'</p>'+stops.slice(day*4,day*4+4).map(([t,n,c,d,p,r],k)=>`<p class="leg" style="--i:${k}"><strong>${t} · ${n}</strong> ${map(day*4+k)}<br>${r}</p>`).join(''))}
-function selectDay(i){const direction=i>=day?1:-1;day=i;history.replaceState(null,'','#day-'+(i+1));render();$('#day').style.setProperty('--dir',direction);$('#route').scrollIntoView();$('.tabs button.active').focus({preventScroll:true})}
+function weekView(){
+ modal('<div class="weeklist"><span class="tag">BEIJING · 28 STOPS</span><h2>Seven days</h2>'+routes.map(([title,area],i)=>
+  `<button onclick="dialog.close();selectDay(${i})" aria-current="${day===i?'step':'false'}"><img alt="" src="beijing/${[1,4,9,15,18,23,26][i]}.webp"><span><b>DAY ${num(i+1)}</b><strong>${title}</strong><em>${area}</em></span><i aria-hidden="true">${day===i?'✓':'›'}</i></button>`
+ ).join('')+'</div>')
+}
+function selectDay(i){if(i<0||i>=routes.length)return;const direction=i>=day?1:-1;day=i;history.replaceState(null,'','#day-'+(i+1));render();$('#day').style.setProperty('--dir',direction);$('#route').scrollIntoView();($('#week').offsetWidth?$('#week'):$('.tabs button.active')).focus({preventScroll:true})}
 function render(){
+ const week=$('#week')
+ week.previousElementSibling.disabled=day===0
+ week.nextElementSibling.disabled=day===6
+ week.innerHTML=`<span>DAY ${num(day+1)} / 07 &nbsp; · &nbsp; ALL DAYS <svg viewBox="0 0 16 16"><path d="M3 6l5 5 5-5"/></svg></span><strong>${routes[day][0]}</strong>`
+ $('.navigator').style.setProperty('--progress',((day+1)/7*100)+'%')
+
 $('#saved').innerHTML=mark(-1)+' Saved '+pins.size
 $('.tabs').style.setProperty('--day',day)
 if(!$('.tabs').children.length)$('.tabs').innerHTML=routes.map((r,i)=>`<button class="${day===i?'active':''}" aria-pressed="${i===day}" onclick="selectDay(${i})">Day ${num(i+1)}</button>`).join('')
 Array.from($('.tabs').children).forEach((btn,i)=>{btn.classList.toggle('active',i===day);btn.setAttribute('aria-pressed',i===day)})
-$('#day').innerHTML=`<div class="row"><div><span class="tag">DAY ${num(day+1)} &nbsp; / &nbsp; ${routes[day][1].toUpperCase()}</span><h2>${routes[day][0]}</h2></div><button class="outline" onclick="route()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>View route</button></div><div class="grid">${stops.slice(day*4,day*4+4).map(([t,n,c,d,p,r],k)=>{let i=day*4+k;return `<div style="--i:${k}"><div class="photo"><button onclick="photo(${i})" aria-label="Enlarge ${n}"><img src="beijing/${i}.webp" alt="${n}"></button><button class="save" onclick="pin(${i})" aria-label="Save ${n}" aria-pressed="${pins.has(i)}">${mark(i)}</button></div><span class="time">${t.toUpperCase()}</span><h3>${n}</h3><div class="cn" lang="zh">${c}</div><p>${d}</p><p class="tip"><b>Photo tip</b> · ${p}</p><div class="actions">${map(i)}<button onclick="photo(${i})">View photo ↗</button></div><p class="tip">${r}</p></div>`}).join('')}</div><div class="bottom"><p>${routes[day][2]}</p><button class="outline" onclick="selectDay(${(day+1)%7})">${day===6?'Back to day 01':'Next day →'}</button></div>`
+$('#day').innerHTML=`<div class="row"><div><span class="tag"><span>DAY ${num(day+1)} &nbsp; / &nbsp; </span>${routes[day][1].toUpperCase()}</span><h2>${routes[day][0]}</h2></div><button class="outline" onclick="route()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>View route</button></div><div class="grid">${stops.slice(day*4,day*4+4).map(([t,n,c,d,p,r],k)=>{let i=day*4+k;return `<div style="--i:${k}"><div class="photo" data-stop="${num(k+1)}"><button onclick="photo(${i})" aria-label="Enlarge ${n}"><img src="beijing/${i}.webp" alt="${n}"></button><button class="save" onclick="pin(${i})" aria-label="Save ${n}" aria-pressed="${pins.has(i)}">${mark(i)}</button></div><span class="time">${t.toUpperCase()}</span><h3>${n}</h3><div class="cn" lang="zh">${c}</div><p>${d}</p><p class="tip"><b>Photo tip</b> · ${p}</p><div class="actions">${map(i)}<button onclick="photo(${i})">View photo ↗</button></div><p class="tip">${r}</p></div>`}).join('')}</div><div class="bottom"><p>${routes[day][2]}</p><button class="outline" onclick="selectDay(${(day+1)%7})">${day===6?'Back to day 01':'Next day →'}</button></div>`
 }
 render()
 if(/^#day-[1-7]$/.test(location.hash))selectDay(+location.hash.slice(-1)-1)

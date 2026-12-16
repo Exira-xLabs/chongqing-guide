@@ -1,7 +1,7 @@
 {
-  "name": "Sidequest — Chongqing & Chengdu",
+  "name": "Sidequest — Chongqing & Beijing",
   "short_name": "Sidequest",
-  "description": "Two cities. Your kind of adventure.  field guides.",
+  "description": "Seven days each in Chongqing and Beijing.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
