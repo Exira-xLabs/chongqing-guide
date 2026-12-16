@@ -1,0 +1,213 @@
+[
+  {
+    "slug": "peoples-park",
+    "imageURL": "https://www.ihchina.cn/",
+    "sourceURL": "https://www.ihchina.cn/news_details/26227.html",
+    "caption": "Bamboo-chair tea gathering at Heming Teahouse in Chengdu People’s Park",
+    "attribution": "China Intangible Cultural Heritage Network",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/peoples-park.webp",
+    "width": 1080,
+    "height": 720
+  },
+  {
+    "slug": "kuanzhai",
+    "imageURL": "https://img.pconline.com.cn/images/upload/upc/tx/itbbs/1504/13/c12/5312969_1428887436352.jpg",
+    "sourceURL": "https://dp.pconline.com.cn/photo/3506179.html",
+    "caption": "Lantern-lit traditional pedestrian lane in Kuanzhai Alleys at night",
+    "attribution": "PConline photography contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/kuanzhai.webp",
+    "width": 1200,
+    "height": 785
+  },
+  {
+    "slug": "wuhou",
+    "imageURL": "https://dimg04.c-ctrip.com/",
+    "sourceURL": "https://you.ctrip.com/sight/chengdu104/4227.html",
+    "caption": "Red-wall bamboo corridor inside Chengdu Wuhou Shrine",
+    "attribution": "Ctrip travel contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/wuhou.webp",
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "slug": "jinli",
+    "imageURL": "https://ak-d.tripcdn.com/",
+    "sourceURL": "https://hk.trip.com/moments/detail/chengdu-104-121004325/",
+    "caption": "Jinli’s lantern-lined wooden façades and glowing stone bridge after dark",
+    "attribution": "Trip.com contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/jinli-refresh.webp",
+    "width": 1733,
+    "height": 2310
+  },
+  {
+    "slug": "daci-taikoo",
+    "imageURL": "https://www.swireproperties.com/-/media/images/swireproperties/about-us/50th-anniversary/community/taikoo-li-chengdu/content/carousel/image-4/02_tkl_03.ashx",
+    "sourceURL": "https://www.swireproperties.com/en/about-us/50th-anniversary/community/02-taikoo-li-chengdu/",
+    "caption": "Daci Temple’s red facade integrated within Taikoo Li Chengdu",
+    "attribution": "Swire Properties",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/daci-taikoo.webp",
+    "width": 1760,
+    "height": 990
+  },
+  {
+    "slug": "anshun",
+    "imageURL": "https://images.unsplash.com/photo-1575386867460-c9f9ce28faf0?w=2400&q=90",
+    "sourceURL": "https://unsplash.com/photos/photography-of-building-and-bridge-during-nighttime-ogCzbpkxdK4",
+    "caption": "Golden Anshun Covered Bridge and reflections on Chengdu’s Jin River at night",
+    "attribution": "Zain Lee (@zzpsok) / Unsplash",
+    "license": "Copyright retained by Zain Lee; source states Unsplash License",
+    "file": "assets/chengdu/anshun.webp",
+    "width": 2400,
+    "height": 1600,
+    "licenseURL": "https://unsplash.com/license"
+  },
+  {
+    "slug": "ifs-panda",
+    "imageURL": "https://ak-d.tripcdn.com/images/1mi0g224x8xt3xlylCCFB.jpg",
+    "sourceURL": "https://www.trip.com/moments/theme/poi-chengdu-ifs-sculpture-garden-31672296-store-993139/",
+    "caption": "The I Am Here giant panda sculpture at Chengdu IFS rooftop",
+    "attribution": "Trip.com contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/ifs-panda.webp",
+    "width": 1080,
+    "height": 810
+  },
+  {
+    "slug": "panda-valley",
+    "imageURL": "https://dimg04.c-ctrip.com/",
+    "sourceURL": "https://you.ctrip.com/sight/dujiangyan911/1700731.html",
+    "caption": "Giant panda with bamboo at Dujiangyan Panda Valley",
+    "attribution": "Ctrip travel contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/panda-valley.webp",
+    "width": 1350,
+    "height": 1800
+  },
+  {
+    "slug": "huaxing-street",
+    "imageURL": "https://imgcdn.scol.com.cn/NEWS_FEDB5BA399A77EBEA14D9BF714A13654.JPG",
+    "sourceURL": "https://sichuan.scol.com.cn/",
+    "caption": "Huaxing Street’s illuminated historic façades during an evening market",
+    "attribution": "Shuyuan Street Subdistrict, via Sichuan Online",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/huaxing-street-refresh.webp",
+    "width": 951,
+    "height": 635
+  },
+  {
+    "slug": "global-center",
+    "imageURL": "https://dimg04.c-ctrip.com/images/10031b000001a7qrdF9FA.jpg",
+    "sourceURL": "https://you.ctrip.com/sight/chengdu104/1483118.html",
+    "caption": "New Century Global Center sweeping glass exterior in Chengdu",
+    "attribution": "Ctrip travel contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/global-center.webp",
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "slug": "skp",
+    "imageURL": "https://www.eocengineers.com/",
+    "sourceURL": "https://www.eocengineers.com/skp-chengdu-features-in-the-facade/",
+    "caption": "Golden canopy and water-walled entrance at Chengdu SKP",
+    "attribution": "Eckersley O’Callaghan",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/skp.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "tower-vitality",
+    "imageURL": "https://ak-d.tripcdn.com/images/1mi4b424x98lfghlt59FB.jpg",
+    "sourceURL": "https://www.trip.com/moments/detail/chengdu-104-135679791/",
+    "caption": "Illuminated Tower of Life water columns at Chengdu SKP",
+    "attribution": "Trip.com contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/tower-vitality.webp",
+    "width": 810,
+    "height": 1075
+  },
+  {
+    "slug": "twin-towers",
+    "imageURL": "https://web.csp.chinamcloud.com/",
+    "sourceURL": "https://web.csp.chinamcloud.com/cms/cdgxqrmt_html/APP/fglm/4895175377.shtml",
+    "caption": "Tianfu Twin Towers and Jiaozi Ring at night in Chengdu High-Tech Zone",
+    "attribution": "Chengdu High-Tech Zone Media Center",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/twin-towers.webp",
+    "width": 1080,
+    "height": 715
+  },
+  {
+    "slug": "wenshu",
+    "imageURL": "https://ak-d.tripcdn.com/",
+    "sourceURL": "https://id.trip.com/travel-guide/attraction/chengdu/wenshu-monastery-76379?curr=IDR&locale=en-ID",
+    "caption": "Wenshu Monastery ornate red and yellow entrance beneath ginkgo trees",
+    "attribution": "Trip.com contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/wenshu.webp",
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "slug": "billboard-3d",
+    "imageURL": "https://imgcdn.scol.com.cn/NEWS_1A9EB5E4FDA0C8EC16924150214CCA67.JPG",
+    "sourceURL": "https://sichuan.scol.com.cn/",
+    "caption": "Naked-eye 3D flying panda animation on Chunxi Road’s giant screen",
+    "attribution": "Sichuan Online / Chuanguan News",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/billboard-3d.webp",
+    "width": 1700,
+    "height": 956
+  },
+  {
+    "slug": "yangtianwo-panda",
+    "imageURL": "https://dimg04.c-ctrip.com/",
+    "sourceURL": "https://gs.ctrip.com/html5/you/sight/dujiangyan911/124908114.html",
+    "caption": "Giant reclining Selfie Panda sculpture at Yangtianwo Square in Dujiangyan",
+    "attribution": "Ctrip travel contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/yangtianwo-panda.webp",
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "slug": "nanqiao",
+    "imageURL": "https://dimg04.c-ctrip.com/",
+    "sourceURL": "https://you.ctrip.com/sight/dujiangyan911/76261.html",
+    "caption": "Golden Nanqiao Bridge spanning blue-lit Minjiang water at night in Dujiangyan",
+    "attribution": "Ctrip travel contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/nanqiao.webp",
+    "width": 1351,
+    "height": 1800
+  },
+  {
+    "slug": "dujiangyan-zhongshuge",
+    "imageURL": "https://i0.wp.com/",
+    "sourceURL": "https://www.harmoniesmagazine.com/en/architecture-interiors-en/interiors-en/fascinating-interior-for-dujiangyan-zhongshuge-bookstore/",
+    "caption": "Towering arches, mirrored ceiling and curved stairs in Dujiangyan Zhongshuge",
+    "attribution": "SFAP / X+Living, via Harmonies Magazine",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/dujiangyan-zhongshuge.webp",
+    "width": 1281,
+    "height": 765,
+    "verificationURL": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3798-01/dujiangyan-zhongshuge"
+  },
+  {
+    "slug": "jiaozi-ring",
+    "imageURL": "https://web.csp.chinamcloud.com/",
+    "sourceURL": "https://web.csp.chinamcloud.com/cms/cdgxqrmt_html/APP/fglm/4895060117.shtml",
+    "caption": "Red-lit Jiaozi Ring pedestrian bridge above Chengdu’s financial district junction",
+    "attribution": "Chengdu High-Tech Zone Media Center",
+    "license": "Copyright retained by source",
+    "file": "assets/chengdu/jiaozi-ring.webp",
+    "width": 1800,
+    "height": 1314
+  }
+]

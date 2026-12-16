@@ -1,0 +1,46 @@
+/* Sidequest identity; city guide photography remains documentary. */
+.sq-brand, body[data-city] .sq-brand {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
+  flex-shrink: 0; color: #f2eee4; text-decoration: none;
+}
+.sq-mark { display: block; width: 40px; height: 40px; object-fit: contain; flex-shrink: 0; }
+.sq-wordmark, body[data-city] .sq-wordmark {
+  display: inline; font-family: 'Space Grotesk', sans-serif; font-size: 20px;
+  font-weight: 700; letter-spacing: -.9px; line-height: 1;
+}
+.sq-wordmark>span, body[data-city] .sq-wordmark>span { display: inline; font-weight: 400; color: #bbc4b9; }
+.portal-wordmark>.sq-wordmark { color: #f2eee4; font-weight: 700; }
+.sq-brand-copy { display: flex; flex-direction: column; gap: 7px; }
+.sq-brand-copy>small, body[data-city] .sq-brand-copy>small {
+  display: block; font: 500 7px/1.2 'Space Grotesk', sans-serif;
+  letter-spacing: 1.2px; color: var(--accent, #bdc6b0);
+}
+.city-choice .city-photo { object-position: center 39%; filter: saturate(.95); }
+.city-choice .city-shade { background: linear-gradient(180deg,#080d1422 0%,#080d1400 25%,#080d1480 47%,#080d14ed 80%,#080d14 100%); }
+.cd-choice .city-shade { background: linear-gradient(180deg,#10160f22 0%,#10160f00 25%,#10160f80 47%,#10160fed 80%,#10160f 100%); }
+.sq-art-closing, body[data-city] .sq-art-closing { position: relative; isolation: isolate; overflow: hidden; background: var(--surface-deep); }
+.sq-closing-art { position: absolute; inset: 0 0 0 auto; width: 65%; height: 100%; object-fit: cover; object-position: center 45%; z-index: -2; }
+.sq-art-closing::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,var(--surface-deep) 12%, transparent 100%),linear-gradient(0deg,var(--surface-deep),transparent 45%); }
+.sq-art-closing .closing-cn, .sq-art-closing .closing-seal { display: none; }
+.sq-art-caption { display: block; font: 500 8px/1.6 'Space Grotesk',sans-serif; letter-spacing: 1.5px; color: var(--ui-muted); margin-bottom: 28px; }
+body[data-city] .sq-art-closing>p, body[data-city] .sq-art-closing>div>p { color: var(--ui-text); }
+body[data-city="chengdu"] .sq-art-closing { text-align: left; padding-inline: 8%; }
+body[data-city="chengdu"] .sq-art-closing .next-city { position: relative; }
+@media(max-width:760px) {
+  .sq-mark { width: 34px; height: 34px; }
+  .sq-wordmark, body[data-city] .sq-wordmark { font-size: 18px; }
+  .sq-brand-copy>small, body[data-city] .sq-brand-copy>small { font-size: 6px; letter-spacing: .6px; }
+  .sq-brand, body[data-city] .sq-brand { gap: 8px; }
+  .sq-closing-art { width: 100%; object-position: center 35%; }
+  .sq-art-closing::before { background: linear-gradient(90deg,var(--surface-deep),transparent 160%),linear-gradient(0deg,var(--surface-deep),transparent 110%); }
+  body[data-city] .sq-art-closing { padding-top: 62px; }
+  body[data-city="chengdu"] .sq-art-closing { padding-inline: 22px; }
+  .sq-art-caption { font-size: 7px; letter-spacing: 1px; margin-bottom: 25px; }
+}
+@media(max-width:360px) {
+  .portal-header { padding-inline: 16px; gap: 12px; }
+  .portal-wordmark .sq-mark { width: 30px; height: 30px; }
+  .portal-wordmark .sq-wordmark { font-size: 17px; }
+  .portal-date { font-size: 8px; }
+}
+@media print { .sq-closing-art, .sq-art-caption { display: none; } }

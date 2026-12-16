@@ -1,0 +1,310 @@
+/* Chengdu photo presentation: images lead, chrome sits around them. */
+body[data-city="chengdu"] {
+  --photo-ink: #10130ed9;
+  --photo-ring: #c5e59a28;
+}
+
+/* Hero: keep type readable, let Anshun stay visible. */
+body[data-city="chengdu"] .hero-photo img {
+  object-position: 54% 62%;
+  filter: saturate(1.06) contrast(1.05);
+}
+body[data-city="chengdu"] .hero-veil {
+  background:
+    linear-gradient(90deg, #10130ef0 0%, #10130ec4 18%, #10130e66 36%, #10130e1f 54%, transparent 72%),
+    linear-gradient(180deg, #10130e66 0%, transparent 26%, transparent 58%, #10130eeb 100%);
+}
+body[data-city="chengdu"] .hero-grain { opacity: .05; }
+body[data-city="chengdu"] .hero-text h1 { text-shadow: 0 10px 48px #10130ee0; }
+body[data-city="chengdu"] .hero-text > p { text-shadow: 0 2px 18px #10130ef0; }
+body[data-city="chengdu"] .hero-caption {
+  max-width: min(280px, 32vw);
+  right: 6%;
+  bottom: 118px;
+  z-index: 1;
+  overflow-wrap: anywhere;
+}
+body[data-city="chengdu"] .hero-caption p { font-size: clamp(18px, 2.1vw, 28px); }
+@media (max-width: 1399px) {
+  body[data-city="chengdu"] .hero-caption { display: none; }
+}
+
+/* Keep large photo cards visible; polish reveal would leave empty holes. */
+body[data-city="chengdu"] main .cd-card--lead,
+body[data-city="chengdu"] main .cd-stops > .cd-card:last-child,
+body[data-city="chengdu"] main .bonus-photo {
+  opacity: 1;
+  transform: none;
+}
+
+/* Magazine stop grid: opening, pair, closing. */
+body[data-city="chengdu"] .cd-stops {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px 28px;
+  align-items: start;
+}
+body[data-city="chengdu"] .cd-card--lead,
+body[data-city="chengdu"] .cd-stops > .cd-card:last-child {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, .92fr);
+  gap: 6px 36px;
+  align-items: center;
+}
+body[data-city="chengdu"] .cd-card--lead.cd-card--portrait,
+body[data-city="chengdu"] .cd-stops > .cd-card:last-child.cd-card--portrait {
+  grid-template-columns: minmax(240px, .74fr) minmax(0, 1.12fr);
+}
+
+body[data-city="chengdu"] .cd-photo {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 18px;
+  background: #161c13;
+  box-shadow: 0 22px 54px #0000004d, 0 0 0 1px var(--photo-ring);
+  cursor: zoom-in;
+}
+body[data-city="chengdu"] .cd-card--lead .cd-photo,
+body[data-city="chengdu"] .cd-stops > .cd-card:last-child .cd-photo {
+  border-radius: 22px;
+}
+body[data-city="chengdu"] .cd-card--wide .cd-photo { aspect-ratio: 3 / 2; }
+body[data-city="chengdu"] .cd-card--portrait .cd-photo { aspect-ratio: 3 / 4; }
+body[data-city="chengdu"] .cd-card--lead.cd-card--wide .cd-photo { aspect-ratio: 16 / 10; }
+body[data-city="chengdu"] .cd-card--lead.cd-card--portrait .cd-photo,
+body[data-city="chengdu"] .cd-stops > .cd-card:last-child.cd-card--portrait .cd-photo {
+  aspect-ratio: 3 / 4;
+  max-height: min(72vh, 720px);
+}
+body[data-city="chengdu"] .cd-photo:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 78%, #10130e55 100%);
+  pointer-events: none;
+}
+body[data-city="chengdu"] .cd-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.04);
+  transition: transform .7s cubic-bezier(.2, .6, .3, 1), filter .4s;
+}
+body[data-city="chengdu"] .cd-card:hover .cd-photo img { transform: scale(1.035); filter: saturate(1.08); }
+body[data-city="chengdu"] .cd-photo-number {
+  left: 14px;
+  top: 14px;
+  width: 36px;
+  height: 36px;
+  background: var(--photo-ink);
+  backdrop-filter: blur(12px);
+  border: 1px solid #ffffff30;
+  font-size: 16px;
+}
+body[data-city="chengdu"] .cd-zoom-hint {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 2;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: var(--photo-ink);
+  border: 1px solid #ffffff2c;
+  color: #f3efdf;
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity .25s, transform .25s;
+  pointer-events: none;
+}
+body[data-city="chengdu"] .cd-photo:hover .cd-zoom-hint,
+body[data-city="chengdu"] .bonus-frame:hover .cd-zoom-hint { opacity: 1; transform: none; }
+body[data-city="chengdu"] .cd-card.is-visited .cd-photo::before {
+  right: auto;
+  left: 14px;
+  bottom: 14px;
+}
+
+/* Time and price live under the photograph, not on it. */
+body[data-city="chengdu"] .cd-photo-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+body[data-city="chengdu"] .cd-time {
+  position: static;
+  bottom: auto;
+  left: auto;
+  z-index: auto;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  color: var(--amber);
+}
+body[data-city="chengdu"] .cd-price {
+  position: static;
+  top: auto;
+  right: auto;
+  z-index: auto;
+  min-width: 0;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 17px;
+  font-weight: 500;
+  box-shadow: none;
+}
+body[data-city="chengdu"] .cd-price small {
+  margin-top: 0;
+  max-width: none;
+  font-size: 7px;
+  letter-spacing: .7px;
+  line-height: 1.2;
+  text-align: left;
+}
+body[data-city="chengdu"] .cd-card--lead .cd-card-copy,
+body[data-city="chengdu"] .cd-stops > .cd-card:last-child .cd-card-copy {
+  padding-top: 8px;
+}
+
+/* Subject-aware framing so the named place stays in view. */
+body[data-city="chengdu"] .cd-photo img[src*="kuanzhai"] { object-position: 50% 48%; }
+body[data-city="chengdu"] .cd-photo img[src*="peoples-park"] { object-position: 48% 42%; }
+body[data-city="chengdu"] .cd-photo img[src*="wuhou"] { object-position: 50% 38%; }
+body[data-city="chengdu"] .cd-photo:has(img[src*="jinli"]) { aspect-ratio: 16 / 9; }
+body[data-city="chengdu"] .cd-photo img[src*="jinli"] { object-position: 50% 100%; }
+body[data-city="chengdu"] .cd-photo img[src*="huaxing-street"] { object-position: 58% 48%; }
+body[data-city="chengdu"] .cd-photo img[src*="ifs-panda"] { object-position: 50% 42%; }
+body[data-city="chengdu"] .cd-photo img[src*="daci-taikoo"] { object-position: 50% 58%; }
+body[data-city="chengdu"] .cd-photo img[src*="anshun"] { object-position: 50% 58%; }
+body[data-city="chengdu"] .cd-photo img[src*="panda-valley"] { object-position: 50% 40%; }
+body[data-city="chengdu"] .cd-photo img[src*="zhongshuge"] { object-position: 62% 42%; }
+body[data-city="chengdu"] .cd-photo img[src*="yangtianwo-panda"] { object-position: 46% 52%; }
+body[data-city="chengdu"] .cd-photo img[src*="nanqiao"] { object-position: 50% 42%; }
+body[data-city="chengdu"] .cd-photo img[src*="global-center"] { object-position: 50% 40%; }
+body[data-city="chengdu"] .cd-photo img[src*="skp"] { object-position: 50% 62%; }
+body[data-city="chengdu"] .cd-photo img[src*="tower-vitality"] { object-position: 50% 32%; }
+body[data-city="chengdu"] .cd-photo img[src*="twin-towers"] { object-position: 42% 46%; }
+body[data-city="chengdu"] .bonus-photo img[src*="billboard-3d"] { object-position: 50% 42%; }
+body[data-city="chengdu"] .bonus-photo img[src*="wenshu"] { object-position: 50% 55%; }
+body[data-city="chengdu"] .bonus-photo img[src*="jiaozi-ring"] { object-position: 50% 58%; }
+
+/* Along-the-way stills as a proper strip, captions under the frame. */
+body[data-city="chengdu"] .bonus-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+body[data-city="chengdu"] .bonus-photo {
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent;
+}
+body[data-city="chengdu"] .bonus-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #161c13;
+  box-shadow: 0 16px 40px #00000040, 0 0 0 1px var(--photo-ring);
+  cursor: zoom-in;
+}
+body[data-city="chengdu"] .bonus-frame img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  filter: saturate(1.04);
+}
+body[data-city="chengdu"] .bonus-photo figcaption {
+  padding: 12px 4px 0;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+body[data-city="chengdu"] .bonus-photo b {
+  margin-top: 2px;
+  color: var(--jade);
+}
+
+@media (hover: none) {
+  body[data-city="chengdu"] .cd-zoom-hint { opacity: .88; transform: none; }
+}
+
+@media (max-width: 1100px) {
+  body[data-city="chengdu"] .cd-card--lead,
+  body[data-city="chengdu"] .cd-stops > .cd-card:last-child {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  body[data-city="chengdu"] .cd-card--lead.cd-card--portrait .cd-photo,
+  body[data-city="chengdu"] .cd-stops > .cd-card:last-child.cd-card--portrait .cd-photo {
+    max-height: min(68vh, 620px);
+    margin-inline: auto;
+    width: min(100%, 460px);
+  }
+  body[data-city="chengdu"] .hero-caption { display: none; }
+}
+
+@media (max-width: 760px) {
+  body[data-city="chengdu"] .hero-photo img {
+    object-position: 62% 58%;
+    filter: saturate(1.05) contrast(1.04);
+  }
+  body[data-city="chengdu"] .hero-veil {
+    background:
+      linear-gradient(180deg, #10130e77 0%, #10130e18 24%, #10130e40 52%, #10130ef2 100%),
+      linear-gradient(90deg, #10130e55, transparent 55%);
+  }
+  body[data-city="chengdu"] .cd-stops {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  body[data-city="chengdu"] .cd-card--lead,
+  body[data-city="chengdu"] .cd-stops > .cd-card:last-child {
+    grid-column: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  body[data-city="chengdu"] .cd-photo,
+  body[data-city="chengdu"] .cd-card--lead .cd-photo,
+  body[data-city="chengdu"] .cd-stops > .cd-card:last-child .cd-photo {
+    border-radius: 0;
+    width: 100%;
+    max-height: none;
+    margin: 0;
+  }
+  body[data-city="chengdu"] .cd-card--wide .cd-photo,
+  body[data-city="chengdu"] .cd-card--lead.cd-card--wide .cd-photo { aspect-ratio: 4 / 3; }
+  body[data-city="chengdu"] .cd-card--portrait .cd-photo,
+  body[data-city="chengdu"] .cd-card--lead.cd-card--portrait .cd-photo,
+  body[data-city="chengdu"] .cd-stops > .cd-card:last-child.cd-card--portrait .cd-photo { aspect-ratio: 4 / 5; }
+  body[data-city="chengdu"] .cd-card-copy { padding: 18px 16px 14px; }
+  body[data-city="chengdu"] .cd-photo-meta { margin-bottom: 14px; }
+  body[data-city="chengdu"] .cd-price { font-size: 16px; padding: 7px 11px; }
+  body[data-city="chengdu"] .cd-time { font-size: 11px; }
+  body[data-city="chengdu"] .bonus-photos { grid-template-columns: 1fr; gap: 20px; }
+  body[data-city="chengdu"] .bonus-photos .bonus-photo:last-child:nth-child(odd) { grid-column: auto; }
+  body[data-city="chengdu"] .bonus-photos .bonus-photo:last-child:nth-child(odd) img,
+  body[data-city="chengdu"] .bonus-frame img { aspect-ratio: 16 / 10; }
+  body[data-city="chengdu"] .bonus-frame { border-radius: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-city="chengdu"] .cd-photo img,
+  body[data-city="chengdu"] .cd-zoom-hint { transition: none; }
+  body[data-city="chengdu"] .cd-card:hover .cd-photo img { transform: none; }
+}
+
+@media print {
+  body[data-city="chengdu"] .cd-zoom-hint { display: none !important; }
+  body[data-city="chengdu"] .cd-photo { box-shadow: none; break-inside: avoid; }
+}
