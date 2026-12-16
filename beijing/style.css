@@ -143,3 +143,12 @@ html.still{scroll-behavior:auto}
  #saved{gap:3px}
  nav{gap:8px}
 }
+
+.showrooms{margin:18px 0;padding:16px;background:#f3ebdc;border-radius:12px;font-size:15px;line-height:1.45}
+.showrooms b,.showrooms time{color:var(--red);font:bold 13px Arial}
+.showrooms div{margin-top:14px;border-top:1px solid #d7c3a7;padding-top:14px}
+.showrooms strong{display:block;font:23px Georgia,serif;letter-spacing:-.5px;margin:4px 0}
+.showrooms p{margin:8px 0 0}
+.showrooms a{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:44px;color:var(--red);font-weight:bold;margin:8px 0}
+.showrooms a span{font-weight:400;flex-basis:100%}
+.showrooms>p{color:#695842;font-size:14px}
