@@ -33,7 +33,7 @@ dialog::backdrop{backdrop-filter:blur(6px)}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}}
 @keyframes stamp{0%{opacity:0;transform:rotate(-12deg) scale(1.85)}65%{opacity:1;transform:rotate(6deg) scale(.91)}}
 @keyframes brush{from{clip-path:polygon(0 0,0 0,0 100%,0 100%)}to{clip-path:polygon(0 0,120% 0,100% 100%,0 100%)}}
-@keyframes lift{from{opacity:0;transform:translate(calc(var(--dir,1)*26px),14px)}}
+@keyframes lift{from{opacity:0;transform:translate(calc(var(--dir,1)*14px),14px)}}
 @keyframes draw{from{transform:scaleY(0)}}
 @keyframes fade{from{opacity:0}}
 @keyframes open{from{opacity:0;transform:translateY(24px) scale(.96)}}
@@ -144,11 +144,35 @@ html.still{scroll-behavior:auto}
  nav{gap:8px}
 }
 
-.showrooms{margin:18px 0;padding:16px;background:#f3ebdc;border-radius:12px;font-size:15px;line-height:1.45}
-.showrooms b,.showrooms time{color:var(--red);font:bold 13px Arial}
-.showrooms div{margin-top:14px;border-top:1px solid #d7c3a7;padding-top:14px}
-.showrooms strong{display:block;font:23px Georgia,serif;letter-spacing:-.5px;margin:4px 0}
-.showrooms p{margin:8px 0 0}
-.showrooms a{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:44px;color:var(--red);font-weight:bold;margin:8px 0}
-.showrooms a span{font-weight:400;flex-basis:100%}
-.showrooms>p{color:#695842;font-size:14px}
+.scene{display:grid;grid-template-columns:1.18fr 1fr;gap:4vw;align-items:start}
+.scene .photo{overflow:hidden;border-radius:15px}
+.scene .photo img{aspect-ratio:1.26}
+.scene h3{font-size:clamp(32px,3.2vw,64px);line-height:1.04;text-wrap:balance}
+.story .time{margin:4px 0 12px}
+.story .cn{font-size:16px}
+.story .leg{font-size:14px;color:#695842}
+.story .cta,.ask{margin-top:16px}
+.story .tip{border-left:2px solid #c49053;padding:2px 0 2px 16px;margin:19px 0}
+.rail{display:flex;align-items:center;gap:9px;margin:14px 0 22px}
+.rail button{min-height:46px;flex:1;font:bold 13px Arial;letter-spacing:1px;color:#796854;border-top:3px solid #dfd1bb}
+.rail button[aria-current=step]{color:var(--red);border-color:currentColor}
+.rail button[data-control=prev],.rail button[data-control=next]{border:1px solid #d5c4ac;border-radius:50%;flex:0 0 46px;font-size:22px}
+.rail button[data-control=next],.rail button:enabled:hover{color:white;background:var(--red);border-color:var(--red)}
+.rail button:disabled{opacity:.38;cursor:default}
+#place:focus{outline:none}
+@media(max-width:840px){
+ .scene{display:block}
+ .scene .photo img{aspect-ratio:1.52}
+ .rail{margin:12px 0 16px}
+ .story .time{margin-bottom:8px}
+ .story .cta{width:100%;justify-content:space-between}
+}
+@media(prefers-reduced-motion:no-preference){
+ html:not(.still) .scene .photo button:first-child{animation:unfold .63s var(--ease) backwards}
+ html:not(.still) .story>*{animation:arrive .48s .06s var(--ease) backwards}
+ html:not(.still) .story>p{animation-delay:.13s}
+ html:not(.still) .story>.actions,html:not(.still) .story>.cta{animation-delay:.19s}
+ html:not(.still) .rail button[aria-current=step]{animation:arrive .42s var(--ease)}
+}
+@keyframes unfold{from{opacity:.25;translate:calc(var(--dir,1)*13%) 0;scale:1.09;filter:sepia(.5)}}
+@keyframes arrive{from{opacity:0;translate:calc(var(--dir,1)*14px) 8px}}

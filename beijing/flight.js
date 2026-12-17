@@ -78,7 +78,7 @@ function showFrame(i,previous){
  const img=$('article img')
  img.style.aspectRatio='1.6'
  if(!moving())return
- const source=document.querySelectorAll('.photo img')[i-day*4]
+ const source=$('.photo img')
  if(previous===null&&source){
   const a=source.getBoundingClientRect(),b=img.getBoundingClientRect()
   const dx=a.left+a.width/2-b.left-b.width/2,dy=a.top+a.height/2-b.top-b.height/2
@@ -100,7 +100,7 @@ $('dialog form').addEventListener('submit',dismiss)
 dialog.addEventListener('click',e=>{const r=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dismiss(e)})
 function turn(dir){
  if(dialog.open){if(currentPhoto!==null)photo((currentPhoto+dir+28)%28)}
- else if(day+dir>=0&&day+dir<7)selectDay(day+dir)
+ else go(position+dir)
 }
 document.addEventListener('keydown',e=>{
  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return
