@@ -237,6 +237,7 @@
       const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy, dt = Date.now() - st;
       sx = null; on = null;
       if (dt > 650 || Math.abs(dx) < 72 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+      if (city === "chongqing" && e.target.closest("#day-panel") && panel.querySelector('.scene')) { document.dispatchEvent(new CustomEvent('cq:step', {detail: dx < 0 ? 1 : -1})); return; }
       const active = document.querySelector('[aria-selected="true"]');
       const cur = Number(active && active.dataset.day) || 1;
       const next = (cur - 1 + (dx < 0 ? 1 : -1) + data.days.length) % data.days.length + 1;

@@ -146,17 +146,6 @@
     "height": 666
   },
   {
-    "slug": "shancheng-alley",
-    "imageURL": "https://www.chinaservicesinfo.com/",
-    "sourceURL": "https://www.chinaservicesinfo.com/",
-    "caption": "Lantern promenade at Shancheng Alley",
-    "attribution": "China Services Info / China Daily",
-    "license": "Copyright retained by source",
-    "file": "assets/shancheng-alley.webp",
-    "width": 1024,
-    "height": 681
-  },
-  {
     "slug": "chaotianmen",
     "imageURL": "https://images.sidd.com.cn/",
     "sourceURL": "https://m.sidd.com.cn/yanjie/759.html",
@@ -199,17 +188,6 @@
     "file": "assets/liziba.webp",
     "width": 1012,
     "height": 1800
-  },
-  {
-    "slug": "raffles-city",
-    "imageURL": "https://source.ichongqing.info/",
-    "sourceURL": "https://www.ichongqing.info/",
-    "caption": "Raffles City towers illuminated at night above the river",
-    "attribution": "iChongqing",
-    "license": "Copyright retained by source",
-    "file": "assets/raffles-city.webp",
-    "width": 1000,
-    "height": 750
   },
   {
     "slug": "testbed2",
@@ -366,28 +344,6 @@
     "height": 810
   },
   {
-    "slug": "starlight68",
-    "imageURL": "https://account.winshang.com/image/coverPhoto/17373288756221737328875616.png",
-    "sourceURL": "https://m.winshang.com/news730768.html",
-    "caption": "Starlight 68 Plaza illuminated luxury storefronts",
-    "attribution": "Winshang",
-    "license": "Copyright retained by source",
-    "file": "assets/starlight68.webp",
-    "width": 1600,
-    "height": 1064
-  },
-  {
-    "slug": "jiujie",
-    "imageURL": "https://dimg04.c-ctrip.com/",
-    "sourceURL": "https://gs.ctrip.com/html5/you/travels/158/3995173.html",
-    "caption": "Neon craft beer storefront in Jiujie nightlife district",
-    "attribution": "Ctrip travel contributor",
-    "license": "Copyright retained by source",
-    "file": "assets/jiujie.webp",
-    "width": 1600,
-    "height": 1067
-  },
-  {
     "slug": "shaci-lane",
     "imageURL": "https://k.sinaimg.cn/",
     "sourceURL": "https://k.sina.cn/article_5979604335_16469856f02700u8ia.html",
@@ -397,17 +353,6 @@
     "file": "assets/shaci-lane.webp",
     "width": 700,
     "height": 467
-  },
-  {
-    "slug": "peoples-square",
-    "imageURL": "https://source.ichongqing.info/",
-    "sourceURL": "https://www.ichongqing.info/attraction/great-hall-of-the-people/",
-    "caption": "Public square and exterior of Chongqing Great Hall of the People",
-    "attribution": "iChongqing",
-    "license": "Copyright retained by source",
-    "file": "assets/peoples-square.webp",
-    "width": 1800,
-    "height": 900
   },
   {
     "slug": "zhongshan-fourth-road",
@@ -438,5 +383,170 @@
     "caption": "Yangtze River Cableway cabin above the river in Chongqing",
     "attribution": "iChongqing; original rights remain with the owner",
     "file": "assets/yangtze-cableway.webp"
+  },
+  {
+    "slug": "guild",
+    "caption": "Huguang Guild Hall",
+    "sourceURL": "https://commons.wikimedia.org/?curid=133650552",
+    "attribution": "源義信 (Minamoto Yoshinobu)",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "file": "assets/guild.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "ciyun",
+    "caption": "Ciyun Temple gate",
+    "sourceURL": "https://commons.wikimedia.org/?curid=141127178",
+    "attribution": "David Xuang",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/ciyun.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "danzishi",
+    "caption": "Danzishi Old Street",
+    "sourceURL": "https://commons.wikimedia.org/?curid=151016670",
+    "attribution": "HoweyYuan",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/danzishi.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "hall",
+    "caption": "Renmin Square + Great Hall View",
+    "sourceURL": "https://commons.wikimedia.org/?curid=153831296",
+    "attribution": "HoweyYuan",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/hall.webp",
+    "width": 960,
+    "height": 558
+  },
+  {
+    "slug": "raffles",
+    "caption": "Raffles City",
+    "sourceURL": "https://commons.wikimedia.org/?curid=81872456",
+    "attribution": "Junyi Lou",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/raffles.webp",
+    "width": 960,
+    "height": 814
+  },
+  {
+    "slug": "hongya",
+    "caption": "Hongya Cave + Qiansimen Bridge",
+    "sourceURL": "https://commons.wikimedia.org/?curid=136955433",
+    "attribution": "Jonashtand",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/hongya.webp",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "slug": "shancheng",
+    "caption": "Shancheng Alley",
+    "sourceURL": "https://commons.wikimedia.org/?curid=151016668",
+    "attribution": "HoweyYuan",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/shancheng.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "shibati",
+    "caption": "Shibati · Eighteen Steps",
+    "sourceURL": "https://commons.wikimedia.org/?curid=113906305",
+    "attribution": "Daredemodaisuki 114514",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/shibati.webp",
+    "width": 960,
+    "height": 1280
+  },
+  {
+    "slug": "grand",
+    "caption": "Chongqing Grand Theatre",
+    "sourceURL": "https://commons.wikimedia.org/?curid=192907849",
+    "attribution": "Suicasmo",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "file": "assets/grand.webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "slug": "river",
+    "caption": "Jiangbeizui Riverside Park",
+    "sourceURL": "https://commons.wikimedia.org/?curid=181329142",
+    "attribution": "Maple Doctor",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/river.webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "slug": "wheel",
+    "caption": "Wheel of Rebirth",
+    "sourceURL": "https://commons.wikimedia.org/?curid=46296176",
+    "attribution": "Laurent Bélanger",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/wheel.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "guanyin",
+    "caption": "Thousand-Hand Guanyin",
+    "sourceURL": "https://commons.wikimedia.org/?curid=45991252",
+    "attribution": "G41rn8",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/guanyin.webp",
+    "width": 960,
+    "height": 1174
+  },
+  {
+    "slug": "buddha",
+    "caption": "Reclining Buddha",
+    "sourceURL": "https://commons.wikimedia.org/?curid=94517240",
+    "attribution": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/buddha.webp",
+    "width": 960,
+    "height": 598
+  },
+  {
+    "slug": "parents",
+    "caption": "Parental Kindness relief",
+    "sourceURL": "https://commons.wikimedia.org/?curid=45998892",
+    "attribution": "G41rn8",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/parents.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "nanshan",
+    "caption": "South bank at night · waterfront alternative",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Night_in_Chongqing_(20250501).jpg",
+    "attribution": "Fumikas Sagisavas",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "file": "assets/nanshan.webp",
+    "width": 960,
+    "height": 723
   }
 ]

@@ -1,41 +1,19 @@
 window.TRIP = {
-  "title": "Chongqing / After Dark",
-  "month": "City field guide",
-  "researched": "Reference guide; reconfirm before visiting",
   "days": [
     {
       "id": 1,
-      "short": "OLD SOUL",
-      "area": "XIAOSHIZI / GUOTAI / HONGYA",
-      "title": "Old soul. Free river views.",
-      "intro": "Keep the temple if its courtyards interest you, then follow a compact art–cliff walk–riverfront route. No café purchase is needed for the scenery.",
-      "mode": "ALL ON FOOT",
-      "budget": [
-        20,
-        20
-      ],
-      "note": "Wadingding is removed. Daijia Alley’s public cliff walk is free and leads naturally toward Hongya. The museum normally closes Mondays. Luohan’s interior remains the only paid choice here; the public riverfront and bridge need no admission.",
-      "legs": [
-        [
-          "15–20 MIN WALK",
-          "Luohan Temple → Guotai Art Museum through the central streets."
-        ],
-        [
-          "5–10 MIN WALK",
-          "Museum → nearby Daijia Alley upper lanes."
-        ],
-        [
-          "5–10 MIN WALK",
-          "Daijia lower paths → Hongya riverside. The optional Qiansimen bridge walk within the final stop adds about 15–25 minutes."
-        ]
-      ],
+      "short": "Cliff lights",
+      "title": "Roofs above the river",
+      "area": "Xiaoshizi / Hongya",
+      "mode": "Walk",
+      "intro": "Start in a temple courtyard and descend the cliff as the first lights appear.",
+      "note": "The art museum normally closes Mondays. Check its gallery notices. Take a long lunch near Guotai and reach the cliff before dusk. Use the signed upper approach for the bridge.",
       "stops": [
         {
           "slug": "luohan-temple",
           "name": "Luohan Temple",
           "cn": "罗汉寺",
           "category": "ANCIENT / SACRED",
-          "time": "09:00 – 10:15",
           "price": "¥20",
           "priceType": "ADMISSION · RECHECK",
           "cost": [
@@ -43,15 +21,15 @@ window.TRIP = {
             20
           ],
           "map": "重庆罗汉寺",
-          "desc": "Incense, carved Arhats and tiled roofs, surrounded by glass towers. Start with the courtyards before the city gets loud.",
-          "tip": "Morning light makes the old-roof / new-city contrast shine. This is an active temple; photograph respectfully."
+          "time": "09:00 – 10:15",
+          "desc": "Enter the incense courtyards before the lanes fill. The high-rises behind the temple are part of the view.",
+          "tip": "Layer the roof ridges against glass towers. Keep worshippers out of frame and follow hall signs."
         },
         {
           "slug": "guotai",
           "name": "Chongqing Art Museum",
           "cn": "重庆美术馆 · 国泰艺术中心",
           "category": "ART / ARCHITECTURE",
-          "time": "11:00 – 13:00",
           "price": "¥0",
           "priceType": "GENERAL ENTRY",
           "cost": [
@@ -59,15 +37,15 @@ window.TRIP = {
             0
           ],
           "map": "重庆美术馆",
-          "desc": "A collision of red beams and dark timber outside; changing exhibitions inside. The Guotai building is a work of art itself.",
-          "tip": "Normally Tue–Sun 10:00–18:00, last entry 17:30. Some special exhibitions the season have separate rules."
+          "time": "11:00 – 13:00",
+          "desc": "Walk around the red beams before going inside. Bring your passport for the galleries. If galleries are changing shows, spend the extra time around the plaza.",
+          "tip": "Stand close to a corner and point straight up for an abstract red lattice."
         },
         {
           "slug": "daijia-alley",
           "name": "Daijia Alley Cliff Walk",
           "cn": "戴家巷 · 崖壁步道",
           "category": "CLIFF WALK / FREE VIEWS",
-          "time": "14:30 – 16:30",
           "price": "¥0",
           "priceType": "PUBLIC LANES & WALKWAY",
           "cost": [
@@ -75,15 +53,15 @@ window.TRIP = {
             0
           ],
           "map": "重庆戴家巷崖壁步道",
-          "desc": "Old lanes above the river and zigzag paths against the cliff. Enjoy the layered city, bridges and small architectural details without ordering a coffee.",
-          "tip": "The public walk is free; cafés are optional. Use the lower paths toward Hongya, expect stairs and follow current entrance signs."
+          "time": "15:45 – 18:05",
+          "desc": "Start at street level, explore the lanes and save the last daylight for the cliff stairs. Descend only on open paths.",
+          "tip": "Look back at a bend for the orange railing curving through the trees."
         },
         {
           "slug": "hongya-cave",
           "name": "Hongya Cave + Qiansimen Bridge",
           "cn": "洪崖洞 · 千厮门大桥公共步道",
           "category": "NIGHT / ICON",
-          "time": "18:00 – 20:00",
           "price": "¥0",
           "priceType": "PUBLIC AREAS",
           "cost": [
@@ -91,233 +69,46 @@ window.TRIP = {
             0
           ],
           "map": "洪崖洞滨江路",
-          "desc": "Golden stilt houses above the Jialing River, then the nearby bridge walkway for the famous wide skyline view. One continuous evening photo walk, all in the same riverside cluster.",
-          "tip": "Both public viewpoints are free. Winter exterior lights usually switch on around 18:30 and off at 23:00 — your 18:00 arrival catches dusk and the light-up. Stay on signed pedestrian paths; holiday crowd controls can change bridge access. Shops and boat trips are extra."
+          "pic": "hongya",
+          "time": "18:30 – 20:30",
+          "desc": "Watch the stilt houses light up from the river road, then climb to the public bridge walk if open. Lighting and pedestrian controls vary.",
+          "tip": "From Qiansimen, shoot diagonally down the roofs. Lower exposure until the golden windows hold detail."
         }
       ],
-      "budgetLabel": "Optional temple interior"
+      "legs": [
+        [
+          "15–25 min walk",
+          "Follow the central streets toward Guotai."
+        ],
+        [
+          "10–20 min walk",
+          "Break for noodles before entering the upper lanes of Daijia."
+        ],
+        [
+          "10–20 min walk",
+          "Follow the public lower walk to Hongya. Allow extra time for lifts and queues."
+        ]
+      ],
+      "budget": [
+        20,
+        20
+      ],
+      "budgetLabel": "Luohan Temple"
     },
     {
       "id": 2,
-      "short": "VERTICAL CITY",
-      "area": "JIEFANGBEI / XINHUA ROAD / JIAOCHANGKOU",
-      "title": "Forget the ground floor.",
-      "intro": "A walk through the city’s vertical logic: monuments, sky bridges, a rooftop panorama and neon-lit lanes.",
-      "mode": "ALL ON FOOT",
-      "budget": [
-        60,
-        70
-      ],
-      "note": "Cloud Eye stays as the recommended rooftop for skyline views and value. Current basic listings are approximately ¥60–70;  is not yet a confirmed quote. Choose clear weather. Rooftop 131 is an optional replacement in the comparison below, not a fifth stop or a second ticket you need to buy.",
-      "legs": [
-        [
-          "10–15 MIN WALK",
-          "Central streets toward Kuixinglou."
-        ],
-        [
-          "20–25 MIN WALK",
-          "Back through the peninsula toward Xinhua Road."
-        ],
-        [
-          "20–25 MIN WALK",
-          "Down toward Jiaochangkou for dinner."
-        ]
-      ],
-      "stops": [
-        {
-          "slug": "jiefangbei",
-          "name": "Jiefangbei",
-          "cn": "解放碑步行街",
-          "category": "CITY / LANDMARK",
-          "time": "10:00 – 11:30",
-          "price": "¥0",
-          "priceType": "PUBLIC STREETS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "解放碑步行街",
-          "desc": "Meet the city at its famous Liberation Monument. Luxury towers, busy crossings and food lanes make a fine first wander.",
-          "tip": "Grab breakfast nearby; the street is free, food and shopping are extra."
-        },
-        {
-          "slug": "kuixinglou",
-          "name": "Kuixinglou",
-          "cn": "魁星楼",
-          "category": "8D / CITY GLITCH",
-          "time": "13:00 – 14:00",
-          "price": "¥0",
-          "priceType": "PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆魁星楼",
-          "desc": "Cross a public walkway and discover that “street level” is a matter of perspective. Chongqing’s vertical geometry, in real life.",
-          "tip": "Go in daylight to read the height changes clearly. Respect barriers and private residential areas."
-        },
-        {
-          "slug": "cloud-eye",
-          "name": "Cloud Eye Observatory",
-          "cn": "云端之眼 · 联合国际大厦",
-          "category": "SKYLINE / BLUE HOUR",
-          "time": "16:45 – 18:30",
-          "price": "≈¥60–70",
-          "priceType": "TICKET · RECONFIRM",
-          "cost": [
-            60,
-            70
-          ],
-          "map": "重庆云端之眼",
-          "desc": "A rooftop view over the peninsula and both rivers. Arrive before sunset; stay for the moment the towers switch on.",
-          "tip": "Current basic-admission listings cluster around ¥63–68; higher-priced packages add extras. the season sunset falls 18:06–18:30, so the 16:45 arrival covers daylight, sunset and the light-up. Check rooftop access and visibility before buying. If portraits and photo installations matter more, replace this stop with Rooftop 131—do not pay for both by default."
-        },
-        {
-          "slug": "deyi-world",
-          "name": "Deyi World",
-          "cn": "得意世界 · 较场口",
-          "category": "NEON / NIGHTLIFE",
-          "time": "19:00 – 21:00",
-          "price": "¥0",
-          "priceType": "PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆得意世界",
-          "desc": "Layered walkways, bars and evening street life around Jiaochangkou. A fitting after-dark finish to the vertical city.",
-          "tip": "Entry to public lanes is free. Dinner, drinks and venues are extra; check menus before ordering."
-        }
-      ],
-      "budgetLabel": "Optional Cloud Eye ticket"
-    },
-    {
-      "id": 3,
-      "short": "SOUTH BANK",
-      "area": "LONGMENHAO / XIAHAOLI / SHANGXINJIE",
-      "title": "The south bank, without the fare.",
-      "intro": "Start on the south bank and stay there: historic buildings, two old quarters and a riverside finale. The cableway is a scenic ride, not essential transport.",
-      "mode": "ALL ON FOOT · SOUTH BANK",
-      "budget": [
-        0,
-        0
-      ],
-      "note": "Cableway removed: reach Shangxinjie from Xiaoshizi on Line 6, one station (normal metro fare extra), or walk across Dongshuimen Bridge using public paths, allowing roughly 40–60 minutes from central Xiaoshizi to the first stop. Neither option requires a cableway ticket. Museum interiors the season have Monday closures or access rules; the route uses free outdoor public areas.",
-      "legs": [
-        [
-          "10–20 MIN WALK",
-          "Opening-Port Park → Longmenhao old-street entrances; hillside steps."
-        ],
-        [
-          "5–15 MIN WALK",
-          "Continue into adjoining Xiahaoli rather than changing districts."
-        ],
-        [
-          "10–20 MIN WALK",
-          "Descend to the public south-bank river walk by Dongshuimen Bridge."
-        ]
-      ],
-      "stops": [
-        {
-          "slug": "opening-port-park",
-          "name": "Opening-Port Heritage Park",
-          "cn": "重庆开埠遗址公园",
-          "category": "HISTORY / RIVER TERRACES",
-          "time": "10:00 – 11:15",
-          "price": "¥0",
-          "priceType": "PUBLIC PARK & EXTERIORS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆开埠遗址公园",
-          "desc": "Restored trading-port buildings and hillside terraces tell a different part of Chongqing’s story. Start with the red historic façades and the river-facing public paths.",
-          "tip": "The main route uses free outdoor areas. Check current exhibition access and opening notices separately; performances, guided products, tea and cafés are not included."
-        },
-        {
-          "slug": "longmenhao",
-          "name": "Longmenhao Old Street",
-          "cn": "龙门浩老街",
-          "category": "OLD LANES / RIVER",
-          "time": "10:30 – 12:30",
-          "price": "¥0",
-          "priceType": "PUBLIC LANES",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆龙门浩老街",
-          "desc": "Stone stairways, restored houses and terraces overlooking the Yangtze. Explore the old trading-port quarter before lunch.",
-          "tip": "Public lanes are free. This stop covers Longmenhao itself; neighbouring Xiahaoli is your next separate stop."
-        },
-        {
-          "slug": "xiahaoli",
-          "name": "Xiahaoli",
-          "cn": "下浩里",
-          "category": "OLD LANES / CREATIVE QUARTER",
-          "time": "13:30 – 16:00",
-          "price": "¥0",
-          "priceType": "PUBLIC LANES",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆下浩里",
-          "desc": "Wander tiled-roof houses, brick passages, independent shops and hillside courtyards. The neighbouring quarter has enough detail for a slow afternoon of its own.",
-          "tip": "Free refers to public streets. Choose your own coffee or lunch; individual shops and experiences charge separately."
-        },
-        {
-          "slug": "dongshuimen-bridge",
-          "name": "Dongshuimen Riverside",
-          "cn": "东水门大桥南岸 · 南滨路步道",
-          "category": "BRIDGE / BLUE HOUR",
-          "time": "17:00 – 18:30",
-          "price": "¥0",
-          "priceType": "PUBLIC RIVER WALK",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "东水门大桥南桥头南滨路",
-          "desc": "Finish beside the bridge on the south-bank river walk. Watch the metro cross the Yangtze and the Yuzhong skyline light up beyond the water.",
-          "tip": "Use the public south-bank viewpoint and signed paths. Riverfront access can change with water levels or maintenance; do not enter closed lower areas."
-        }
-      ],
-      "budgetLabel": "Free public areas"
-    },
-    {
-      "id": 4,
-      "short": "HILLSIDE SIGNAL",
-      "area": "LIZIBA / FOTUGUAN / E’LING",
-      "title": "Ride the impossible.",
-      "intro": "One connected hillside: a train through a building, green paths, a former printing factory and a park above the rivers.",
-      "mode": "ALL ON FOOT · HILLY",
-      "budget": [
-        0,
-        0
-      ],
-      "note": "The remote First Frost noodle shop has been removed from this route. Breakfast locally instead. All four main stops are free public areas; cafés and any paid lookout are extra.",
-      "legs": [
-        [
-          "20–30 MIN UPHILL",
-          "Viewing platform → eastern Fotuguan paths."
-        ],
-        [
-          "15–25 MIN WALK",
-          "Use the E’ling-facing park exit toward the old factory."
-        ],
-        [
-          "10–15 MIN WALK",
-          "Continue along E’ling’s hillside to the park."
-        ]
-      ],
+      "short": "Monorail",
+      "title": "A train through the skyline",
+      "area": "Liziba / E’ling",
+      "mode": "Uphill walk",
+      "intro": "Follow Line 2 from street level to the ridge. Finish above the river.",
+      "note": "This Monday route uses public park paths. Skip the reservation-only cliff trestle and any closed tower. If the climb is too steep, take a taxi to the E’ling side of Fotuguan.",
       "stops": [
         {
           "slug": "liziba",
           "name": "Liziba Station",
           "cn": "李子坝轻轨站 · 观景平台",
           "category": "MONORAIL / ICON",
-          "time": "10:00 – 11:00",
           "price": "¥0",
           "priceType": "VIEWING PLATFORM",
           "cost": [
@@ -325,15 +116,15 @@ window.TRIP = {
             0
           ],
           "map": "李子坝轻轨观景平台",
-          "desc": "Watch Line 2 disappear straight through an apartment building. The public platform gives you the classic, wonderfully unreal angle.",
-          "tip": "The viewing area is free. Riding the monorail costs a separate normal metro fare."
+          "time": "09:00 – 10:00",
+          "desc": "Start on the signed viewing platform below the apartment block. Watch one train first so you know where the next one appears.",
+          "tip": "Shoot a short burst as the front carriage clears the building. Leave the entire curve visible."
         },
         {
           "slug": "fotuguan",
           "name": "Fotuguan Park",
           "cn": "佛图关公园 · 鹅岭侧",
           "category": "GREEN / HILLSIDE",
-          "time": "11:30 – 13:00",
           "price": "¥0",
           "priceType": "PUBLIC PARK",
           "cost": [
@@ -341,15 +132,15 @@ window.TRIP = {
             0
           ],
           "map": "佛图关公园鹅岭正街",
-          "desc": "Trade the street noise for tree-lined paths and the hillside above the railway. A green pause that keeps you on the same route.",
-          "tip": "Stay on the eastern / E’ling side. Traversing the whole park adds distance; the season is not blossom season."
+          "time": "11:00 – 12:30",
+          "desc": "Stay on the E’ling side of the wooded park for a quieter look at the rail line.",
+          "tip": "Frame a train between tree trunks from a public overlook. Stay behind railings."
         },
         {
           "slug": "testbed2",
           "name": "TESTBED2 / Erchang",
           "cn": "鹅岭二厂文创公园",
           "category": "CREATIVE / INDUSTRIAL",
-          "time": "14:00 – 16:00",
           "price": "¥0",
           "priceType": "PUBLIC COMPLEX",
           "cost": [
@@ -357,15 +148,15 @@ window.TRIP = {
             0
           ],
           "map": "鹅岭二厂文创公园",
-          "desc": "A printing factory turned creative quarter: old concrete, independent shops and terraces over the city. Take a long afternoon here.",
-          "tip": "Public lanes are free; coffee, shops and ticketed installations cost extra."
+          "time": "14:00 – 16:15",
+          "desc": "Explore the old printing works, steel stairways and graphic murals. The public lanes are enough for a full walk.",
+          "tip": "Use the metal stairs against the concrete lines. The blue installation shown is from an earlier display and may change."
         },
         {
           "slug": "eling-park",
           "name": "E’ling Park",
           "cn": "鹅岭公园",
           "category": "SUNSET / PANORAMA",
-          "time": "17:00 – 18:30",
           "price": "¥0",
           "priceType": "PARK ENTRY",
           "cost": [
@@ -373,45 +164,139 @@ window.TRIP = {
             0
           ],
           "map": "鹅岭公园",
-          "desc": "End above the river valleys. Find a clear viewpoint before dusk and watch the city’s layers slowly become points of light.",
-          "tip": "The park itself is free and normally open to about 22:00; the season sunset is 18:06–18:30, so arrive around 45 minutes before it. The cliff-side trestle walkway needs a free mini-program reservation, runs roughly 9:00–18:00, and closes Mondays — the free park viewpoints do not. Any separately ticketed tower or lookout is outside this free park budget."
+          "time": "17:00 – 19:00",
+          "desc": "Find an open park lookout while you still have light. Stay through dusk for the first reflections.",
+          "tip": "Use the dark trees as a border for the river lights. Brace the phone on a solid surface."
         }
       ],
-      "budgetLabel": "Free public areas"
-    },
-    {
-      "id": 5,
-      "short": "INTO THE KARST",
-      "area": "WULONG / THREE NATURAL BRIDGES",
-      "title": "The city can wait.",
-      "intro": "Four landmarks on one continuous scenic trail. This is a full excursion day outside urban Chongqing, with one shared admission package.",
-      "mode": "ONE SCENIC TRAIL",
-      "budget": [
-        125,
-        135
-      ],
-      "note": "Wulong is not on Chongqing metro. Book intercity rail or a day tour plus local transfers separately, and check the return connection first. Holiday periods can be busy; book transport ahead. Winter weather the season affect paths and transport. Budget the shared package once.",
       "legs": [
         [
-          "10–15 MIN TRAIL",
-          "From the first bridge to the courtyard below."
+          "30–50 min uphill",
+          "Use signed stairs or take a short taxi uphill."
         ],
         [
-          "25–40 MIN TRAIL",
-          "Continue along the signed valley path."
+          "20–35 min walk",
+          "Follow the ridge toward the former print works. Stop for lunch."
         ],
         [
-          "25–40 MIN TRAIL",
-          "Follow the same route toward the third bridge."
+          "15–25 min walk",
+          "Continue to the main E’ling Park gate."
         ]
       ],
+      "budget": [
+        0,
+        0
+      ],
+      "budgetLabel": "Public areas & free entry"
+    },
+    {
+      "id": 3,
+      "short": "Old pottery",
+      "title": "Tea lanes and painted walls",
+      "area": "Ciqikou / Shijingpo",
+      "mode": "Walk + Line 1",
+      "intro": "Beat the tour groups to the old streets. Finish early before tomorrow’s excursion.",
+      "note": "Shaci’s small exhibition can change hours. If closed, follow the outdoor history signs and continue to the lane. Avoid private courtyards in Shijingpo.",
+      "stops": [
+        {
+          "slug": "ciqikou",
+          "name": "Ciqikou Ancient Town",
+          "cn": "磁器口古镇",
+          "category": "OLD TOWN / ESSENTIAL",
+          "price": "¥0",
+          "priceType": "FREE PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆磁器口古镇",
+          "time": "08:30 – 10:30",
+          "desc": "Enter the old town before the busiest snack stalls open. Walk down to the river and return by the quieter side lanes.",
+          "tip": "Look uphill through the shop signs and lanterns while the paving is still visible."
+        },
+        {
+          "slug": "shaci-history-museum",
+          "name": "Shaci History Museum",
+          "cn": "沙磁区划地名历史文化馆",
+          "category": "LOCAL HISTORY / FREE",
+          "price": "¥0",
+          "priceType": "FREE GENERAL EXHIBITION",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "磁器口沙磁区划地名历史文化馆",
+          "time": "11:00 – 12:00",
+          "desc": "Find the local history display at Chongqing Memory Museum. Look for the old place names that still appear on the streets.",
+          "tip": "Use the entrance sign and roofline for a straight-on architectural shot."
+        },
+        {
+          "slug": "shaci-lane",
+          "name": "Shaci Lane",
+          "cn": "沙磁巷",
+          "category": "ARCHITECTURE / OLD MEETS NEW",
+          "price": "¥0",
+          "priceType": "FREE PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆沙磁巷",
+          "time": "12:30 – 14:00",
+          "desc": "Pause for lunch among the brick façades and covered walkways.",
+          "tip": "Use an arcade to frame the light at the end of the lane."
+        },
+        {
+          "slug": "shijingpo",
+          "name": "Shijingpo Colourful Streets",
+          "cn": "石井坡彩色房子",
+          "category": "COLOUR / PHOTO STOP",
+          "price": "¥0",
+          "priceType": "FREE PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆石井坡彩色房子",
+          "time": "15:00 – 16:30",
+          "desc": "Walk the public streets beside the painted apartment blocks. This is a lived-in neighbourhood.",
+          "tip": "Look for winter branches against yellow walls. Avoid photographing into windows."
+        }
+      ],
+      "legs": [
+        [
+          "10–20 min walk",
+          "Look for Chongqing Memory Museum inside the old town."
+        ],
+        [
+          "10–20 min walk",
+          "Walk out to Shaci Lane for lunch."
+        ],
+        [
+          "25–45 min metro + walk",
+          "Take Line 1 from Ciqikou toward Shijingpo and follow the street map."
+        ]
+      ],
+      "budget": [
+        0,
+        0
+      ],
+      "budgetLabel": "Public areas & free entry"
+    },
+    {
+      "id": 4,
+      "short": "Wulong",
+      "title": "Under three stone bridges",
+      "area": "Wulong / Three Natural Bridges",
+      "mode": "Intercity + trail",
+      "intro": "Leave central Chongqing around 06:30. Aim to reach the visitor centre by 10:00.",
+      "note": "Reserve a return transfer or day tour first. Rail travellers need a second ride to the visitor centre, then the scenic shuttle. Allow at least four hours on site and extra time to reach the station. Check ice, lift service and trail closures before departure.",
       "stops": [
         {
           "slug": "tianlong-bridge",
           "name": "Tianlong Bridge",
           "cn": "天龙桥 · 天生三桥",
           "category": "KARST / IMMENSE",
-          "time": "LATE MORNING",
           "price": "≈¥125–135",
           "priceType": "SHARED WINTER PACKAGE",
           "cost": [
@@ -419,15 +304,15 @@ window.TRIP = {
             135
           ],
           "map": "武隆天生三桥游客中心",
-          "desc": "Step beneath the first enormous stone arch and let the scale reset your sense of the world. The city suddenly feels far away.",
-          "tip": "The official winter package is ¥125: ¥40 gate + ¥40 transfer + ¥45 spiral lift (off-peak season runs the season–the season; the glass platform is a separate ¥40). Our ≈¥125–135 allowance keeps a little headroom; confirm exact inclusions when booking."
+          "time": "10:30 – 11:10",
+          "desc": "Descend to the first arch. Let your eyes adjust to the canyon shade before looking for the post house below.",
+          "tip": "Take a vertical frame with a sliver of sky and the roofs far below."
         },
         {
           "slug": "tianfu-post",
           "name": "Tianfu Official Post",
           "cn": "天福官驿",
           "category": "COURTYARD / CINEMA",
-          "time": "LATE MORNING",
           "price": "INCLUDED",
           "priceType": "SAME SHARED TICKET",
           "cost": [
@@ -435,15 +320,15 @@ window.TRIP = {
             0
           ],
           "map": "武隆天福官驿",
-          "desc": "A dark-roofed courtyard framed by towering limestone. This is the valley’s iconic cinematic scene, tucked beneath Tianlong Bridge.",
-          "tip": "No second admission is added here. Leave time for the courtyard view and keep following the signed one-way route."
+          "time": "11:30 – 12:10",
+          "desc": "Step into the courtyard, then look back toward the enormous opening overhead. This is one stop within the bridge ticket.",
+          "tip": "Shoot from the last permitted stair landing to separate the roofs from the stone."
         },
         {
           "slug": "qinglong-bridge",
           "name": "Qinglong Bridge",
           "cn": "青龙桥 · 天生三桥",
           "category": "VALLEY / DAYLIGHT",
-          "time": "EARLY AFTERNOON",
           "price": "INCLUDED",
           "priceType": "SAME SHARED TICKET",
           "cost": [
@@ -451,15 +336,15 @@ window.TRIP = {
             0
           ],
           "map": "武隆天生三桥青龙桥",
-          "desc": "Continue into the gorge beneath the second natural arch. Follow the changing light between the rock walls and the valley floor.",
-          "tip": "These are trail landmarks within one scenic area, not separate attractions to travel between."
+          "time": "13:00 – 13:40",
+          "desc": "Follow the valley floor beneath the second natural bridge. Midday gives the shaded gorge its best chance of light.",
+          "tip": "Keep the arch and a small figure in the same wide frame for scale."
         },
         {
           "slug": "heilong-bridge",
           "name": "Heilong Bridge",
           "cn": "黑龙桥 · 天生三桥",
           "category": "GORGE / FINALE",
-          "time": "AFTERNOON",
           "price": "INCLUDED",
           "priceType": "SAME SHARED TICKET",
           "cost": [
@@ -467,65 +352,234 @@ window.TRIP = {
             0
           ],
           "map": "武隆天生三桥黑龙桥",
-          "desc": "The third bridge closes a walk through a world of stone. Finish the valley route in daylight, with enough time for the exit transfer.",
-          "tip": "Allow 3–4 hours for the trail, photos and entry / exit logistics. Intercity transport is not included in the ticket budget."
+          "time": "14:30 – 15:15",
+          "desc": "Pass under the third arch and continue toward the exit shuttle. Leave time for the uphill section and the return transfer.",
+          "tip": "Expose for the bright opening and let the dark rock frame it."
         }
       ],
-      "budgetLabel": "ONE shared winter package"
-    },
-    {
-      "id": 6,
-      "short": "RIVER CITY",
-      "area": "SOUTHERN YUZHONG / CHAOTIANMEN",
-      "title": "Old lanes. A river round trip.",
-      "intro": "Follow Shancheng Alley and Shibati to Baixiangju, ride the Yangtze River Cableway out and back from Yuzhong, then continue on the peninsula to Raffles City and Chaotianmen. Five stops; the cableway is the only paid experience on this route.",
-      "mode": "WALK + ROUND-TRIP CABLEWAY",
-      "budget": [
-        50,
-        50
-      ],
-      "note": "The cableway crosses the Yangtze from Yuzhong / Xinhua Road Station to Shangxinjie on the South Bank. Buy a round-trip ticket and return by cableway to Yuzhong before walking to Raffles City; do not continue from Shangxinjie as if it were on the peninsula. Allow 45–75 minutes for both rides, boarding and queues, including roughly 8–12 minutes in the cabins. The full day is planned for about 10 hours (09:00–19:00), including visits and breaks, with approximately 4–6 km of walking; busy-day queues can extend it. Huguang Guild Hall is not a required stop or ticket. At Baixiangju, use permitted public approaches only and respect residents and access restrictions.",
       "legs": [
         [
-          "15–25 MIN WALK · ≈1.0–1.3 KM",
-          "From the Shibati end of the Shancheng Alley / Shibati visit toward Baixiangju / Baixiang Street."
+          "10–20 min trail",
+          "Descend the marked stairs to the courtyard."
         ],
         [
-          "15–25 MIN WALK · ≈0.6–0.9 KM",
-          "Baixiangju → Yangtze River Cableway Yuzhong / Xinhua Road Station, 151 Xinhua Road. Allow for the uphill approach and station entrance."
+          "25–45 min trail",
+          "Pack a snack and follow the marked path toward Qinglong."
         ],
         [
-          "25–35 MIN WALK · ≈1.3–1.7 KM",
-          "Only after the round trip: Yuzhong Station → Raffles City through public streets. The 45–75 minute cableway excursion already includes the return from Shangxinjie; this walking leg starts back on the Yuzhong side."
-        ],
-        [
-          "5–15 MIN WALK · ≈0.3–0.6 KM",
-          "Raffles City mall exits → public Chaotianmen waterfront; allow for changes of level."
+          "25–45 min trail",
+          "Continue downstream on the designated trail."
         ]
       ],
+      "budget": [
+        125,
+        135
+      ],
+      "budgetLabel": "Tianlong Bridge"
+    },
+    {
+      "id": 5,
+      "short": "Civic axis",
+      "title": "A city beneath the trees",
+      "area": "People’s Square / Zengjiayan",
+      "mode": "Walk",
+      "intro": "A slower museum morning followed by a tree-lined walk to the cliff.",
+      "note": "Bring your original passport. Check museum capacity, current entry rules and Zhou Residence hours. Choose the square and public streets if an interior is closed.",
       "stops": [
         {
-          "slug": "shancheng-alley",
-          "name": "Shancheng Alley + Shibati",
-          "cn": "山城巷 · 十八梯",
-          "category": "HERITAGE / OLD CITY",
-          "time": "09:00 – 11:30",
+          "slug": "peoples-square",
+          "name": "Renmin Square + Great Hall View",
+          "cn": "人民广场 · 人民大礼堂外观",
+          "category": "ARCHITECTURE / PUBLIC SQUARE",
           "price": "¥0",
-          "priceType": "PUBLIC LANES",
+          "priceType": "PUBLIC SQUARE / EXTERIOR ONLY",
           "cost": [
             0,
             0
           ],
-          "map": "重庆山城巷十八梯",
-          "desc": "Start among hillside houses and stone stairways, then follow the old-city lanes toward Shibati. This is Chongqing at walking pace.",
-          "tip": "The two connected lane districts form one longer exploration stop. Expect stairs and leave time for breakfast."
+          "map": "重庆人民广场人民大礼堂",
+          "pic": "hall",
+          "time": "08:45 – 09:30",
+          "desc": "Start on the public square opposite the Great Hall of the People before groups arrive.",
+          "tip": "Use the centre line of the paving to align the green dome and symmetrical wings."
         },
+        {
+          "slug": "three-gorges-museum",
+          "name": "Three Gorges Museum",
+          "cn": "重庆中国三峡博物馆",
+          "category": "MUSEUM / ESSENTIAL",
+          "price": "¥0",
+          "priceType": "FREE PERMANENT GALLERIES",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆中国三峡博物馆",
+          "time": "09:45 – 12:30",
+          "desc": "Focus on the river valley and old Chongqing galleries. Allow time for security. Permanent collections are free.",
+          "tip": "Turn around at the museum steps for a raised view of the Great Hall."
+        },
+        {
+          "slug": "zhongshan-fourth-road",
+          "name": "Zhongshan Fourth Road",
+          "cn": "中山四路",
+          "category": "TREE-LINED STREET / HISTORY",
+          "price": "¥0",
+          "priceType": "FREE PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆中山四路",
+          "time": "13:45 – 14:45",
+          "desc": "Follow the stone walls and old houses toward Zengjiayan. Pause at the open courtyards.",
+          "tip": "Use the arching branches to draw the eye along the pavement."
+        },
+        {
+          "slug": "zhou-residence",
+          "name": "Zhou Residence / Zengjiayan 50",
+          "cn": "周公馆 · 曾家岩50号",
+          "category": "HISTORIC HOUSE / FREE",
+          "price": "¥0",
+          "priceType": "FREE GENERAL ENTRY",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆周公馆曾家岩50号",
+          "time": "15:00 – 16:00",
+          "desc": "Finish at the historic residence. If the interior closes early, take in the exterior from the public street.",
+          "tip": "Stand at an angle to catch the white façade and the line of the balconies."
+        }
+      ],
+      "legs": [
+        [
+          "5–10 min walk",
+          "Cross the square to the museum entrance."
+        ],
+        [
+          "20–30 min walk",
+          "Lunch near the square, then walk to the south end of Zhongshan Fourth Road."
+        ],
+        [
+          "5–15 min walk",
+          "Continue toward number 50 at the end of the road."
+        ]
+      ],
+      "budget": [
+        0,
+        0
+      ],
+      "budgetLabel": "Public areas & free entry"
+    },
+    {
+      "id": 6,
+      "short": "Neon core",
+      "title": "From street level to the clouds",
+      "area": "Kuixinglou / Xiaoshizi / Jiaochangkou",
+      "mode": "Walk",
+      "intro": "Sleep in. Save the rooftop for clear skies and the pedestrian streets for neon.",
+      "note": "The rooftop depends on visibility. Check the open deck and last lift before paying. If fog hides the skyline, use the nearby street-level lights instead. The walk back west passes through Jiefangbei.",
+      "stops": [
+        {
+          "slug": "kuixinglou",
+          "name": "Kuixinglou",
+          "cn": "魁星楼",
+          "category": "8D / CITY GLITCH",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆魁星楼",
+          "time": "13:00 – 14:00",
+          "desc": "Walk from the level plaza to the edge and look down into the lower city. The two street levels are easiest to understand by daylight.",
+          "tip": "Include the footbridge and street far below in a vertical frame. Keep behind barriers."
+        },
+        {
+          "slug": "cloud-eye",
+          "name": "Cloud Eye Observatory",
+          "cn": "云端之眼 · 联合国际大厦",
+          "category": "SKYLINE / BLUE HOUR",
+          "price": "≈¥60–70",
+          "priceType": "TICKET · RECONFIRM",
+          "cost": [
+            60,
+            70
+          ],
+          "map": "重庆云端之眼",
+          "time": "16:45 – 18:55",
+          "desc": "Arrive early for the lift and stay past sunset. Watch the cars turn into a ribbon around the junction.",
+          "tip": "Shoot down toward the curved ramps at blue hour. Press the lens close to glass to avoid reflections."
+        },
+        {
+          "slug": "jiefangbei",
+          "name": "Jiefangbei",
+          "cn": "解放碑步行街",
+          "category": "CITY / LANDMARK",
+          "price": "¥0",
+          "priceType": "PUBLIC STREETS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "解放碑步行街",
+          "time": "19:30 – 20:15",
+          "desc": "Circle the monument once the facades are glowing. Take a short dinner break before the last stop.",
+          "tip": "Use a low angle to surround the clock with giant screens."
+        },
+        {
+          "slug": "deyi-world",
+          "name": "Deyi World",
+          "cn": "得意世界 · 较场口",
+          "category": "NEON / NIGHTLIFE",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆得意世界",
+          "time": "20:45 – 22:00",
+          "desc": "Finish among the lit signs around Jiaochangkou. The public street is free, even if you skip the bars.",
+          "tip": "Frame the stacked signs from across the pedestrian area and wait for a silhouette."
+        }
+      ],
+      "legs": [
+        [
+          "25–40 min walk",
+          "Take a café break on the way east to United International Mansion."
+        ],
+        [
+          "20–30 min walk",
+          "Return west along the lit streets toward the monument."
+        ],
+        [
+          "15–25 min walk",
+          "Continue southwest toward Jiaochangkou."
+        ]
+      ],
+      "budget": [
+        60,
+        70
+      ],
+      "budgetLabel": "Cloud Eye Observatory"
+    },
+    {
+      "id": 7,
+      "short": "Two rivers",
+      "title": "Where the rivers meet",
+      "area": "Baixiang Street / Chaotianmen",
+      "mode": "Walk",
+      "intro": "Follow the peninsula east to the confluence. Keep Saturday evening open for a possible drone show.",
+      "note": "Check 重庆发布 for 新韵重庆 and current entry controls. No show is confirmed. If announced, follow designated viewing zones and allow an extra hour for crowds. Without a show, enjoy blue hour and leave after dinner.",
+      "stops": [
         {
           "slug": "baixiangju",
           "name": "Baixiangju",
           "cn": "白象居 · 白象街公共空间",
           "category": "VERTICAL CITY / PHOTOGRAPHY",
-          "time": "12:30 – 13:30",
           "price": "¥0",
           "priceType": "PERMITTED PUBLIC APPROACHES",
           "cost": [
@@ -533,50 +587,31 @@ window.TRIP = {
             0
           ],
           "map": "重庆白象居白象街",
-          "desc": "Stacked residential towers, elevated passages and dramatic changes of street level. See the everyday architecture behind Chongqing’s “8D city” reputation.",
-          "tip": "This is a home neighbourhood, not an unrestricted sightseeing complex. Photograph from permitted public spaces; do not enter private corridors, stairs, rooftops or blocked gates."
+          "time": "10:00 – 11:00",
+          "desc": "Use the public street for the stacked apartment blocks. Respect resident-only entrances and any restrictions.",
+          "tip": "Look for a cable car passing between buildings from the pavement. Avoid windows and private walkways."
         },
         {
-          "slug": "yangtze-cableway",
-          "name": "Yangtze River Cableway (Yuzhong Station)",
-          "routeName": "Cableway (round trip)",
-          "cn": "长江索道 · 渝中新华路站往返",
-          "category": "YANGTZE / ROUND TRIP",
-          "time": "13:55 – 15:10 · ALLOW 45–75 MIN",
-          "price": "≈¥50",
-          "priceType": "ROUND-TRIP ADULT · RECHECK",
+          "name": "Huguang Guild Hall",
+          "cn": "重庆湖广会馆",
+          "map": "重庆湖广会馆",
+          "category": "MERCHANT COURTYARDS",
+          "slug": "guild",
+          "price": "¥32–35",
+          "priceType": "ADULT ESTIMATE",
           "cost": [
-            50,
-            50
+            32,
+            35
           ],
-          "map": "长江索道北站 重庆市渝中区新华路151号",
-          "desc": "Board at Yuzhong / Xinhua Road Station, cross the Yangtze to Shangxinjie on the South Bank, then take the cableway back to the same Yuzhong station. This is a sightseeing round trip, not a one-way transfer to the next stop.",
-          "tip": "Allow about 4–6 minutes per crossing plus boarding and queues at both ends: 45–75 minutes in total, longer when busy. Buy the return ticket and confirm the return boarding procedure. Continue to Raffles City only after returning to Yuzhong. Budget ≈¥50 per adult against the published return-fare ceiling; reconfirm  prices and service.",
-          "transport": {
-            "mode": "cableway",
-            "tripType": "round-trip",
-            "stations": [
-              "Yuzhong / Xinhua Road",
-              "Shangxinjie",
-              "Yuzhong / Xinhua Road"
-            ],
-            "durationMinutes": [
-              45,
-              75
-            ],
-            "rideMinutes": [
-              8,
-              12
-            ],
-            "distanceKm": 2.332
-          }
+          "time": "12:30 – 14:15",
+          "desc": "Explore the painted courtyards and historic stages. The surrounding lanes are a free alternative if you skip the interior.",
+          "tip": "Layer yellow roofs against the modern bridge from the upper public approach."
         },
         {
           "slug": "raffles-city",
           "name": "Raffles City",
           "cn": "重庆来福士",
           "category": "FUTURE / ARCHITECTURE",
-          "time": "15:45 – 17:00",
           "price": "¥0",
           "priceType": "MALL PUBLIC AREAS",
           "cost": [
@@ -584,15 +619,16 @@ window.TRIP = {
             0
           ],
           "map": "重庆来福士购物中心",
-          "desc": "An enormous glass-and-steel landmark at the peninsula’s tip. Explore the mall and its architecture before heading outside for dusk.",
-          "tip": "Free refers to the public mall. The elevated observatory, skybridge experiences and activities charge separately."
+          "pic": "raffles",
+          "time": "15:15 – 16:45",
+          "desc": "Look up at the horizontal skybridge from the street, then walk through the public mall. No rooftop ticket needed.",
+          "tip": "Use the wide lens from the plaza to fit the leaning towers and the skybridge."
         },
         {
           "slug": "chaotianmen",
           "name": "Chaotianmen Waterfront",
           "cn": "朝天门广场 · 两江交汇",
           "category": "RIVERS / NIGHT SKYLINE",
-          "time": "17:15 – 19:00",
           "price": "¥0",
           "priceType": "PUBLIC WATERFRONT",
           "cost": [
@@ -600,51 +636,45 @@ window.TRIP = {
             0
           ],
           "map": "重庆朝天门广场",
-          "desc": "Watch the Yangtze and Jialing meet beneath the skyline. End on the waterfront as the bridges and towers light up.",
-          "tip": "Use signed public access from the mall; entrances are on different levels. River colour contrast depends on conditions."
+          "time": "17:15 – 20:00",
+          "desc": "Walk to an open railing while there is daylight to see both rivers. Stay for the ferry lights. Extend the evening only if an official show is announced.",
+          "tip": "Aim along the water for long reflections. For the full Raffles façade shown here, use the opposite bank on the final day."
         }
       ],
-      "budgetLabel": "Round-trip cableway ≈¥50; other public areas free",
-      "durationMinutes": 600,
-      "walkingDistanceKm": [
-        4,
-        6
-      ],
-      "duration": "ABOUT 10 HOURS / 09:00–19:00 · ≈4–6 KM WALKING"
-    },
-    {
-      "id": 7,
-      "short": "RAINFOREST / NEON",
-      "area": "CHONGGUANG / THE RING / GUANYINQIAO",
-      "title": "Rainforest to neon. No shopping bill.",
-      "intro": "The Ring’s indoor jungle by day, Beicang’s warehouse lanes in the afternoon, then Guanyinqiao’s giant screens after dark. Four stops in two clusters, with one planned metro transfer between them.",
-      "mode": "TWO CLUSTERS / METRO + WALK",
-      "budget": [
-        0,
-        0
-      ],
-      "note": "Zhaomushan and Sisyphe are removed. This day deliberately combines The Ring with Guanyinqiao, so it is not a single-neighbourhood walking route. Allow approximately 45–60 minutes between The Ring and Beicang, including rail changes and walking. One established route is Line 5 Chongguang → Ranjiaba, Line 6 → Hongqihegou, then Line 3 → Guanyinqiao; follow a current navigation app for the best exits and service. The two transfers are at Ranjiaba and Hongqihegou. All four stops have ¥0 public admission; metro and meals are extra. Shops, cafés, bars and paid exhibitions are optional.",
       "legs": [
         [
-          "2–5 MIN CONNECTED WALK",
-          "Chongguang Exit 1 passage → The Ring B1 and rainforest viewpoints."
+          "15–25 min walk",
+          "Follow Baixiang Street toward Dongshuimen and stop for lunch."
         ],
         [
-          "45–60 MIN METRO + WALK",
-          "The Ring → Beicang via the Guanyinqiao district. Established rail route: Line 5 → Line 6 at Ranjiaba → Line 3 at Hongqihegou → Guanyinqiao, then public streets to Beicang. Two line changes; fare extra."
+          "25–40 min walk",
+          "Continue toward Chaotianmen along signed pedestrian streets."
         ],
         [
-          "10–20 MIN WALK",
-          "Beicang → Guanyinqiao pedestrian streets / Asia Light screens. Stay for the evening lights."
+          "10–25 min walk",
+          "Follow signs for the square and riverfront. Check crowd diversions."
         ]
       ],
+      "budget": [
+        32,
+        35
+      ],
+      "budgetLabel": "Huguang Guild Hall"
+    },
+    {
+      "id": 8,
+      "short": "Urban jungle",
+      "title": "A forest inside a mall",
+      "area": "Chongguang / Guanyinqiao",
+      "mode": "Two clusters + metro",
+      "intro": "An easy start after the waterfront. Make one longer metro journey, then walk for the rest of the day.",
+      "note": "Allow an hour between clusters. Follow Amap for current transfers. If the forest walkway needs a local QR booking, use the free public balconies. For a shorter day, skip the mall and start in Beicang.",
       "stops": [
         {
           "slug": "chongguang-light-tunnel",
           "name": "Chongguang Light Tunnel",
           "cn": "重光站1号口 · 光之环万象之门",
           "category": "NEON / METRO GATEWAY",
-          "time": "10:00 – 10:20",
           "price": "¥0",
           "priceType": "PUBLIC ENTRANCE PASSAGE",
           "cost": [
@@ -652,15 +682,15 @@ window.TRIP = {
             0
           ],
           "map": "重庆重光站1号出口",
-          "desc": "Curved neon frames and reflective surfaces at the metro entrance connected to The Ring. Begin with a short photo stop before the indoor rainforest; keep the commuter passage clear.",
-          "tip": "This is the public entrance passage, not a separate ride or ticketed exhibition. Keep the commuter route clear. Lighting, construction and entrance access the season change; follow current station signs."
+          "time": "10:45 – 11:05",
+          "desc": "Start at the illuminated passage by Chongguang Exit 1. This is the entrance to The Ring, so both morning stops share one trip.",
+          "tip": "Wait for a gap and centre the coloured arches. Leave room for passing commuters."
         },
         {
           "slug": "the-ring",
           "name": "The Ring / Guanghuan",
           "cn": "光环购物公园 · 沐光森林",
           "category": "RAINFOREST / ARCHITECTURE",
-          "time": "10:30 – 13:30",
           "price": "¥0",
           "priceType": "PUBLIC MALL & FOREST",
           "cost": [
@@ -668,16 +698,15 @@ window.TRIP = {
             0
           ],
           "map": "重庆光环购物公园",
-          "mapURL": "https://ditu.amap.com/place/B0G0XNX46G",
-          "desc": "The main event: a soaring indoor rainforest, suspended greenery and a waterfall framed by futuristic mall architecture. Explore Muguang Forest and its viewpoints in daylight.",
-          "tip": "Chongguang station on Line 5 connects to the mall. The forest is free but the Muguang Forest area usually opens around 11:00 — use the 10:30 start for the neon gateway and mall first. Check the current WeChat QR reservation, capacity and walkway access rules. Food and shopping are extra. No shopping or café purchase is required for the listed public areas."
+          "time": "11:15 – 13:30",
+          "desc": "See the indoor forest while skylight reaches the lower levels. Check access at the entrance and have lunch before the train.",
+          "tip": "Shoot across the atrium so the curved balconies wrap around the trees."
         },
         {
           "slug": "beicang",
           "name": "Beicang Creative Quarter",
           "cn": "北仓文创街区",
           "category": "OLD FACTORY / CULTURE",
-          "time": "15:00 – 16:30",
           "price": "¥0",
           "priceType": "FREE PUBLIC AREAS",
           "cost": [
@@ -685,15 +714,15 @@ window.TRIP = {
             0
           ],
           "map": "重庆北仓文创街区",
-          "desc": "Former textile warehouses turned into a creative neighbourhood of brick façades, design spaces and independent shops.",
-          "tip": "Public lanes are free. Shop, café and exhibition access varies; a purchase is not required to enjoy the street architecture."
+          "time": "14:45 – 16:45",
+          "desc": "Follow the old warehouse lanes between the brick façades and small studios before daylight fades.",
+          "tip": "Find a lantern or painted doorway against a quiet brick wall."
         },
         {
           "slug": "guanyinqiao",
           "name": "Guanyinqiao Screens",
           "cn": "观音桥步行街 · 亚洲之光",
           "category": "NEON / ESSENTIAL",
-          "time": "17:00 – 19:00",
           "price": "¥0",
           "priceType": "FREE PUBLIC AREAS",
           "cost": [
@@ -701,28 +730,414 @@ window.TRIP = {
             0
           ],
           "map": "重庆观音桥亚洲之光",
-          "desc": "Giant billboards and busy pedestrian space deliver the city’s free cyberpunk spectacle after dark.",
-          "tip": "View the screens from public areas. Display content and operating hours vary; food and shopping are optional."
+          "time": "18:15 – 20:00",
+          "desc": "Walk the public plaza under the giant screens. Content rotates, so wait for a full loop before choosing a spot.",
+          "tip": "Use reflections on stone paving and lower the exposure for the brightest animation."
         }
       ],
-      "budgetLabel": "Free public areas · no shopping required"
+      "legs": [
+        [
+          "2–5 min walk",
+          "Follow the connected entrance into the mall."
+        ],
+        [
+          "45–65 min metro + walk",
+          "Line 5 to Ranjiaba, Line 6 to Hongqihegou, then Line 3 to Guanyinqiao. Walk to Beicang."
+        ],
+        [
+          "15–25 min walk",
+          "Head back to the pedestrian centre and pause for dinner."
+        ]
+      ],
+      "budget": [
+        0,
+        0
+      ],
+      "budgetLabel": "Public areas & free entry"
+    },
+    {
+      "id": 9,
+      "short": "Sky crossing",
+      "title": "Across the Yangtze",
+      "area": "Xinhua Road / Nanbin Road",
+      "mode": "One-way cableway + walk",
+      "intro": "Ride south once. Spend the rest of the day following the terraces toward the bridge.",
+      "note": "Check 长江索道 for operating notices and queue numbers before setting out. Buy only the north-to-south ride. If service stops or the queue is too long, take Line 6 from Xiaoshizi to Shangxinjie and keep the walking route.",
+      "stops": [
+        {
+          "name": "Yangtze River Cableway",
+          "cn": "长江索道北站",
+          "map": "长江索道北站",
+          "category": "ONE WAY / SOUTHBOUND",
+          "slug": "yangtze-cableway",
+          "price": "¥30",
+          "priceType": "ALLOWANCE",
+          "cost": [
+            30,
+            30
+          ],
+          "time": "09:00 – 10:30",
+          "desc": "Board at Xinhua Road on the Yuzhong side and get off at Shangxinjie. The time window includes waiting.",
+          "tip": "At the window, keep the cables in the top corners and the boats below."
+        },
+        {
+          "slug": "longmenhao",
+          "name": "Longmenhao Old Street",
+          "cn": "龙门浩老街",
+          "category": "OLD LANES / RIVER",
+          "price": "¥0",
+          "priceType": "PUBLIC LANES",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆龙门浩老街",
+          "time": "11:00 – 12:45",
+          "desc": "Work down the terraces toward the water. Choose a lunch stop with a gap between the old roofs.",
+          "tip": "Use a circular opening or a tiled eave to frame the bridge."
+        },
+        {
+          "slug": "xiahaoli",
+          "name": "Xiahaoli",
+          "cn": "下浩里",
+          "category": "OLD LANES / CREATIVE QUARTER",
+          "price": "¥0",
+          "priceType": "PUBLIC LANES",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆下浩里",
+          "time": "13:30 – 16:00",
+          "desc": "Explore the restored hillside lanes before the light drops behind the towers. Take time for tea or coffee.",
+          "tip": "Find a stair landing where the old brickwork frames a modern high-rise."
+        },
+        {
+          "slug": "dongshuimen-bridge",
+          "name": "Dongshuimen Riverside",
+          "cn": "东水门大桥南岸 · 南滨路步道",
+          "category": "BRIDGE / BLUE HOUR",
+          "price": "¥0",
+          "priceType": "PUBLIC RIVER WALK",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "东水门大桥南桥头南滨路",
+          "time": "17:15 – 19:00",
+          "desc": "Stay on the south bank as the bridge lights come on. Use the upper pavement if the lower river path is closed.",
+          "tip": "Place the bridge pylon to one side and let its cables lead toward the skyline."
+        }
+      ],
+      "legs": [
+        [
+          "15–30 min walk",
+          "Follow public paths from the south station toward Longmenhao."
+        ],
+        [
+          "10–20 min walk",
+          "Follow the connected terraces into Xiahaoli."
+        ],
+        [
+          "15–30 min walk",
+          "Descend to the signed Nanbin Road promenade below the bridge."
+        ]
+      ],
+      "budget": [
+        30,
+        30
+      ],
+      "budgetLabel": "Yangtze River Cableway"
+    },
+    {
+      "id": 10,
+      "short": "Dazu",
+      "title": "Stories carved in stone",
+      "area": "Dazu / Baodingshan",
+      "mode": "Intercity + cliff walk",
+      "intro": "Leave around 07:00 for Baodingshan. Four carvings share one ticket and one continuous cliff trail.",
+      "note": "Arrange a direct return driver or day tour with pickup after 15:30. Allow roughly 2–3 hours each way. The winter B package includes the site shuttle. Follow the posted direction, reversing the sequence if required. The map pins lead to the site. No flash.",
+      "stops": [
+        {
+          "name": "Wheel of Rebirth",
+          "cn": "宝顶山大佛湾六道轮回图",
+          "map": "大足石刻宝顶山景区",
+          "category": "BAODINGSHAN",
+          "slug": "wheel",
+          "price": "¥115",
+          "priceType": "WINTER B PACKAGE",
+          "cost": [
+            115,
+            115
+          ],
+          "time": "10:15 – 10:50",
+          "desc": "Find the Wheel of Rebirth on the Great Buddha Bend trail. Start with the whole circle, then look for the individual scenes.",
+          "tip": "Face the wheel squarely to retain its symmetry. Use the even shade for fine relief."
+        },
+        {
+          "name": "Thousand-Hand Guanyin",
+          "cn": "宝顶山千手观音",
+          "map": "大足石刻宝顶山景区",
+          "category": "GILDED RELIEF",
+          "slug": "guanyin",
+          "price": "INCLUDED",
+          "priceType": "SAME TICKET",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "11:15 – 11:50",
+          "desc": "Look for the gilded Thousand-Hand Guanyin inside the sheltered shrine. Allow a pause if visitor numbers are limited.",
+          "tip": "Where permitted, expose for the gold highlights. If photography is restricted, shoot the pavilion outside."
+        },
+        {
+          "name": "Reclining Buddha",
+          "cn": "宝顶山释迦涅槃圣迹图",
+          "map": "大足石刻宝顶山景区",
+          "category": "GREAT BUDDHA BEND",
+          "slug": "buddha",
+          "price": "INCLUDED",
+          "priceType": "SAME TICKET",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "12:15 – 13:00",
+          "desc": "Step back from the cliff to see the enormous reclining Buddha. Bring a snack for the designated rest area.",
+          "tip": "Use the wide lens from the opposite edge of the open path. Include visitors for scale."
+        },
+        {
+          "name": "Parental Kindness relief",
+          "cn": "宝顶山父母恩重经变相",
+          "map": "大足石刻宝顶山景区",
+          "category": "STORY PANELS",
+          "slug": "parents",
+          "price": "INCLUDED",
+          "priceType": "SAME TICKET",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "13:45 – 14:30",
+          "desc": "Read the small family scenes in the relief of parental kindness. Leave time for the return shuttle.",
+          "tip": "Pick a single carved gesture against the rock instead of trying to fit the whole panel."
+        }
+      ],
+      "legs": [
+        [
+          "10–20 min trail",
+          "Continue along the numbered niches toward the gilded pavilion."
+        ],
+        [
+          "15–25 min trail",
+          "Continue toward the long reclining figure."
+        ],
+        [
+          "20–40 min trail",
+          "Continue past the smaller reliefs toward the family scenes."
+        ]
+      ],
+      "budget": [
+        115,
+        115
+      ],
+      "budgetLabel": "Wheel of Rebirth"
+    },
+    {
+      "id": 11,
+      "short": "Mirror city",
+      "title": "The other side of Hongya",
+      "area": "Yuzhong / Jiangbeizui",
+      "mode": "Walk + metro",
+      "intro": "Follow two old stair streets, then cross the Jialing once for the best view back.",
+      "note": "Stay on signed paths in the riverside park. Water levels can close lower sections. The upper promenade gives a clear alternative. If you missed the tower view on Day 6, this skyline is free.",
+      "stops": [
+        {
+          "name": "Shancheng Alley",
+          "cn": "山城巷传统风貌区",
+          "map": "山城巷传统风貌区",
+          "category": "CLIFF WALK",
+          "slug": "shancheng-alley",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "pic": "shancheng",
+          "time": "10:00 – 11:45",
+          "desc": "Start in the upper lanes and follow the hillside walkway past old walls and small courtyards.",
+          "tip": "Use the bends of the stairs to guide the eye through layers of tiled roofs."
+        },
+        {
+          "name": "Shibati · Eighteen Steps",
+          "cn": "重庆十八梯传统风貌区",
+          "map": "重庆十八梯传统风貌区",
+          "category": "OLD CITY",
+          "slug": "shibati",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "13:00 – 15:00",
+          "desc": "Follow the steps around the old well plaza. Save time to climb back to the upper entrance for the metro.",
+          "tip": "Look uphill from the plaza to stack the old eaves and modern towers in one frame."
+        },
+        {
+          "name": "Chongqing Grand Theatre",
+          "cn": "重庆大剧院",
+          "map": "重庆大剧院",
+          "category": "PUBLIC PLAZA",
+          "slug": "grand",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "17:15 – 18:35",
+          "desc": "Walk the outside of the Grand Theatre as the sky deepens. Evening façade lighting varies with the programme.",
+          "tip": "Use a corner of the glass building to split the blue sky into triangles."
+        },
+        {
+          "name": "Jiangbeizui Riverside Park",
+          "cn": "江北嘴江滩公园",
+          "map": "江北嘴江滩公园",
+          "category": "NORTH BANK",
+          "slug": "river",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "19:00 – 20:30",
+          "desc": "Look back across the Jialing toward Hongya. Walk until the bridge and gold roofs separate in the view.",
+          "tip": "Use the main lens for the reflections, then zoom in on the houses beneath the towers."
+        }
+      ],
+      "legs": [
+        [
+          "20–35 min walk",
+          "Continue east toward Jiaochangkou and stop for lunch."
+        ],
+        [
+          "35–55 min metro + walk",
+          "Line 1 from Jiaochangkou to Xiaoshizi, then Line 6 to Grand Theater. Take a warm break before dusk."
+        ],
+        [
+          "10–20 min walk",
+          "Descend via public paths to the Jiangbeizui promenade."
+        ]
+      ],
+      "budget": [
+        0,
+        0
+      ],
+      "budgetLabel": "Public areas & free entry"
+    },
+    {
+      "id": 12,
+      "short": "Last light",
+      "title": "The skyline from the south",
+      "area": "Nanbin Road / Nanshan",
+      "mode": "River walk + taxi",
+      "intro": "Move northeast along the river before the final climb. Choose the hill only if the skyline is visible.",
+      "note": "Arrange a return ride before heading uphill. In haze, skip the paid deck and stay by the water near Danzishi. You can swap this entire route with another clear weekday while keeping museums off Mondays.",
+      "stops": [
+        {
+          "slug": "opening-port-park",
+          "name": "Opening-Port Heritage Park",
+          "cn": "重庆开埠遗址公园",
+          "category": "HISTORY / RIVER TERRACES",
+          "price": "¥0",
+          "priceType": "PUBLIC PARK & EXTERIORS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆开埠遗址公园",
+          "time": "09:45 – 11:15",
+          "desc": "Walk the public terraces above Nanbin Road and explore the former trading port buildings.",
+          "tip": "Shoot across the stone stairs to contrast the red historic walls with new towers."
+        },
+        {
+          "name": "Ciyun Temple gate",
+          "cn": "重庆慈云寺",
+          "map": "重庆慈云寺",
+          "category": "EXTERIOR",
+          "slug": "ciyun",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "12:30 – 13:15",
+          "desc": "See the river-facing temple gate from the public approach. Respect worshippers and follow any restrictions on entry.",
+          "tip": "Keep the dark roof against the pale sky. Frame the broad steps from the base."
+        },
+        {
+          "name": "Danzishi Old Street",
+          "cn": "弹子石老街",
+          "map": "弹子石老街",
+          "category": "TERRACED LANES",
+          "slug": "danzishi",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "14:15 – 16:00",
+          "desc": "Explore the old street terraces, then look across the river at Raffles City. Make the visibility decision here.",
+          "tip": "Frame the old courtyard roofs first, then turn toward the river to photograph Raffles City across the water."
+        },
+        {
+          "name": "Nanshan One Tree",
+          "cn": "南山一棵树观景台",
+          "map": "南山一棵树观景台",
+          "category": "SKYLINE / CLEAR WEATHER",
+          "slug": "nanshan",
+          "price": "¥30",
+          "priceType": "ADULT ESTIMATE",
+          "cost": [
+            30,
+            30
+          ],
+          "time": "17:15 – 19:30",
+          "desc": "Reach the deck well before sunset to see the peninsula turn from silver to gold. On a misty day, stay on the lower promenade for reflections instead.",
+          "tip": "At the deck, keep both rivers in the frame. At water level, use the bridge and the light trails as leading lines."
+        }
+      ],
+      "legs": [
+        [
+          "15–30 min taxi",
+          "Follow Nanbin Road northeast toward Ciyun Temple. Allow time for lunch."
+        ],
+        [
+          "25–45 min walk",
+          "Follow the public river promenade toward Changjiahui, or take a short taxi."
+        ],
+        [
+          "35–65 min taxi",
+          "Head uphill to the One Tree entrance. If the ridge is hidden, keep the waterfront view."
+        ]
+      ],
+      "budget": [
+        30,
+        30
+      ],
+      "budgetLabel": "Nanshan One Tree"
     }
   ],
   "sources": [
     [
-      "Official scenic-area registry ()",
-      "Hongya free access; Huguang ¥25; Wulong seasonal gate; cableway fares.",
-      "https://whlyw.cq.gov.cn/"
-    ],
-    [
       "Chongqing Art Museum",
       "Official visiting hours and Monday closure.",
       "https://www.cqartmuseum.cn/html/1232269654423306240/web/content_1232269654423306240.html"
-    ],
-    [
-      "Cableway government fare notice",
-      "¥30 one-way and ¥50 return are published fare ceilings.",
-      "https://fzggw.cq.gov.cn/"
     ],
     [
       "Luohan Temple / Ctrip listing",
@@ -733,31 +1148,6 @@ window.TRIP = {
       "Wulong package reference",
       "Package estimate; check exact transport and lift inclusions.",
       "https://fieldguidetochina.com/places/wulong-karst/"
-    ],
-    [
-      "Wulong official winter pricing",
-      "Off-peak (the season–the season) combined ticket ¥125 = ¥40 gate + ¥40 transfer + ¥45 spiral lift; peak season ¥155.",
-      "https://www.wlkst.com/pjdq.jhtml"
-    ],
-    [
-      "Hongya Cave winter light times",
-      "Exterior lights typically 18:30–23:00 in winter; switch-on adapts to sunset.",
-      "http://cq.bendibao.com/"
-    ],
-    [
-      "E'ling trestle reservation notice",
-      "The cliff walkway requires a mini-program reservation, roughly 9:00–18:00, closed Mondays since ; the park stays open late.",
-      "http://cq.bendibao.com/"
-    ],
-    [
-      "South-bank public walking route",
-      "Municipal reporting connects Dongshuimen Bridge, the river walk and Xiahaoli.",
-      "https://wap.cq.gov.cn/"
-    ],
-    [
-      "Xiahaoli visitor listing",
-      "Location and adjoining Longmenhao quarter; public streets are free.",
-      "https://you.ctrip.com/"
     ],
     [
       "The Ring / Amap",
@@ -775,44 +1165,9 @@ window.TRIP = {
       "https://www.sohu.com/a/653865061_162522"
     ],
     [
-      "Chongguang station / mall connection",
-      " local news describes Exit 1 connecting directly to The Ring B1.",
-      "https://epaper.cqdsrb.com.cn/"
-    ],
-    [
-      "Daijia public cliff walk",
-      "Official city-walk description places its entrances by Guotai and Hongya.",
-      "https://zfcxjw.cq.gov.cn/"
-    ],
-    [
-      "Opening-Port Park visiting guide",
-      "Public heritage site beside Longmenhao; exhibition-access notices must be rechecked.",
-      "https://www.cq.gov.cn/"
-    ],
-    [
-      "Line 6 and Line 1 official station order",
-      "Confirms Xiaoshizi–Shangxinjie and Ciqikou–Shijingpo adjacent stations. Metro is an extra fare, not free admission.",
-      "https://fzggw.cq.gov.cn/"
-    ],
-    [
       "Ciqikou official visitor listing",
       "Ancient-town public admission is free.",
       "https://www.ichongqing.info/attraction/ciqikou-ancient-town/"
-    ],
-    [
-      "Shaci History Museum free opening",
-      "Municipal  announcement confirms free public opening at Ciqikou.",
-      "https://mzj.cq.gov.cn/"
-    ],
-    [
-      "Shijingpo public-street location",
-      "Municipal map identifies colourful streets at Line 1 Shijingpo Exit 2.",
-      "https://ghzrzyj.cq.gov.cn/"
-    ],
-    [
-      "Beicang creative-quarter reporting",
-      "Municipal description of the former textile-warehouse neighbourhood.",
-      "https://admin.cq.gov.cn/"
     ],
     [
       "Three Gorges Museum free visiting rules",
@@ -825,24 +1180,9 @@ window.TRIP = {
       "https://www.3gmuseum.cn/web/article/1430010139317059584/web/content_1430010139317059584.html"
     ],
     [
-      "Zhou Residence visiting details",
-      "Official Zengjiayan 50 location and reopening report; recheck current visiting hours.",
-      "https://www.cq.gov.cn/"
-    ],
-    [
-      "Museum-site booking policy change",
-      " municipal report describes ID entry without advance reservations at major museums and their sites.",
-      "https://www.cq.gov.cn/"
-    ],
-    [
       "Cloud Eye current ticket listing",
       "Basic admission listed around ¥60 on ordinary dates and ¥70 on holidays; future dates and rooftop access must be checked.",
       "https://www.klook.cn/zh-CN/activity/116196-chongqing-yunduan-zhiyan-viewing-platform/"
-    ],
-    [
-      "Rooftop 131 location and current operation",
-      " municipal reporting confirms the World Trade Center rooftop platform.",
-      "https://www.cq.gov.cn/"
     ],
     [
       "Rooftop 131 ticket listing",
@@ -850,349 +1190,52 @@ window.TRIP = {
       "https://www.klook.cn/zh-CN/activity/179796-chongqing-world-trade-center-sky-observation-deck-131-ticket/"
     ],
     [
-      "Zhongshuge Chongqing closure",
-      "Chongqing Daily reports the mirrored Zodi Plaza branch closed on the applicable season. No reopened Chongqing branch was verified.",
-      "https://epaper.cqrb.cn/"
+      "Dazu Rock Carvings",
+      "Official seasonal ticket and shuttle options.",
+      "https://www.dzskyjy.cn/web/column/col5008928.html"
     ],
     [
-      "Official metro station-order and fare tables",
-      "Published station order supports the Line 5 / 6 / 3 route. The 45–60 minute allowance is a planning estimate including changes and walking, not a live navigation result.",
-      "https://fzggw.cq.gov.cn/"
+      "Cableway operator",
+      "Confirm service before departure.",
+      "https://www.cqsuodao.com/zhangjiangsuodao.html"
     ],
     [
-      "Guanyinqiao public-street station exits",
-      "Municipal  guide lists station exits to the pedestrian streets; follow current signs rather than historical temporary closures.",
-      "https://www.cq.gov.cn/"
+      "Huguang Guild Hall",
+      "Visitor hours and ticket listings.",
+      "https://cq.bendibao.com/tour/2019723/77488.shtm"
+    ],
+    [
+      "Jiangbeizui",
+      "Public waterfront and photography viewpoints.",
+      "https://cq.gov.cn/ywdt/zwhd/qxdt/202508/t20250821_14921471.html"
+    ],
+    [
+      "Drone show",
+      "City announcement channels. Confirm each performance separately.",
+      "https://www.cq.gov.cn/gzh/csts/202504/t20250408_14499050.html"
+    ],
+    [
+      "Nanshan",
+      "Visitor access and lookout details.",
+      "https://www.haoliday.com/zh/explore/chongqing/p/nanshan-yikeshu"
+    ],
+    [
+      "Shaci History Museum",
+      "Free district history exhibition and location.",
+      "https://www.cq.gov.cn/ywdt/bmts/202606/t20260603_15725753.html"
+    ],
+    [
+      "Cableway fare",
+      "One-way and return price ceilings.",
+      "https://fzggw.cq.gov.cn/zwgk/zfxxgkml/jgxx/jgzc/202503/t20250324_14434363.html"
     ]
-  ],
-  "audit": {
-    "intro": "Guanyinqiao and Beicang are now part of Day 7, alongside The Ring. Ciqikou and the Three Gorges Museum district remain optional whole-day swaps. The full Guanyinqiao-only option below lets you trade The Ring for a day entirely on foot. Each alternative replaces a city day, never adds an eighth day.",
-    "remaining": "The café and required guild-hall interior remain removed. Day 6 now includes the Yangtze River Cableway round trip, budgeted at approximately ¥50 per adult. Other paid choices: Luohan Temple interior ¥20, Cloud Eye approximately ¥60–70, and the shared Wulong winter package approximately ¥125–135. Selected admissions total approximately ¥255–275. Rooftop 131 (approximately ¥98) is an optional replacement for Cloud Eye, giving approximately ¥293–303 instead. Metro, Wulong intercity travel, ordinary meals and hotels are extra.",
-    "routes": [
-      [
-        "01",
-        "Xiaoshizi → Guotai → Daijia → Hongya / bridge",
-        "Walks mostly 5–20 min. The bridge is part of the final evening photo walk."
-      ],
-      [
-        "02",
-        "Jiefangbei / Xinhua / Jiaochangkou",
-        "Walks 10–25 min with slopes. Observatory only worth paying for in clear weather."
-      ],
-      [
-        "03",
-        "Opening-Port Park / Longmenhao / Xiahaoli",
-        "Walks 5–20 min after arriving on the south bank. No cableway needed."
-      ],
-      [
-        "04",
-        "Liziba / Fotuguan / TESTBED2 / E’ling",
-        "One hillside corridor. Walks 10–30 min; the climbing is real."
-      ],
-      [
-        "05",
-        "Wulong Three Natural Bridges trail",
-        "Four landmarks, one shared-ticket trail. Intercity excursion, not metro access."
-      ],
-      [
-        "06",
-        "Shancheng / Shibati → Baixiangju → Cableway round trip → Raffles City → Chaotianmen",
-        "Return from Shangxinjie to Yuzhong before Raffles City. Cableway 45–75 min; walks 5–35 min per leg. About 10 hours / ≈4–6 km walking; ≈¥50 return ticket."
-      ],
-      [
-        "07",
-        "The Ring / Chongguang → Beicang / Guanyinqiao",
-        "Two clusters: 2–5 min entrance walk, then 45–60 min metro + walk with two line changes, then 10–20 min walk. ¥0 public admission."
-      ]
-    ]
-  },
-  "alternatives": [
-    {
-      "id": "ciqikou",
-      "short": "OLD-TOWN SWAP",
-      "title": "Ciqikou + a splash of colour.",
-      "area": "CIQIKOU / SHIJINGPO",
-      "mode": "WALK + LINE 1 · ONE STOP",
-      "budget": [
-        0,
-        0
-      ],
-      "why": "Choose this for a classic free old-town day. Ciqikou is the main attraction; the new history museum adds substance and Shijingpo is a short colour-photo finish.",
-      "note": "Replace one city day if this matters more to you; keep Wulong separate. The first three stops are in the Ciqikou area. Shijingpo is one station away on Line 1, plus walking. Check museum hours before choosing a Monday; this is not a schedule for paid opera, temple interiors or shopping.",
-      "legs": [
-        [
-          "5–15 MIN WALK",
-          "Ancient-town lanes → Shaci History Museum in the same quarter."
-        ],
-        [
-          "10–15 MIN WALK",
-          "Continue through public streets toward Shaci Lane."
-        ],
-        [
-          "LINE 1 · ONE STOP",
-          "Ciqikou → Shijingpo, then Exit 2 toward the colourful residential streets. Allow 20–30 min door to door."
-        ]
-      ],
-      "stops": [
-        {
-          "slug": "ciqikou",
-          "name": "Ciqikou Ancient Town",
-          "cn": "磁器口古镇",
-          "category": "OLD TOWN / ESSENTIAL",
-          "time": "09:30 – 12:00",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆磁器口古镇",
-          "desc": "Stone streets, traditional houses and a historic river-port atmosphere. One of the most recognisable free areas missing from the original itinerary.",
-          "tip": "Public streets are free. Tea shows, temple interiors, food and souvenirs are extra; no purchase is needed to explore."
-        },
-        {
-          "slug": "shaci-history-museum",
-          "name": "Shaci History Museum",
-          "cn": "沙磁区划地名历史文化馆",
-          "category": "LOCAL HISTORY / FREE",
-          "time": "13:00 – 14:00",
-          "price": "¥0",
-          "priceType": "FREE GENERAL EXHIBITION",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "磁器口沙磁区划地名历史文化馆",
-          "desc": "A small museum opened free to visitors in , exploring the names, boundaries and memories behind the Shaci district.",
-          "tip": "Located with Chongqing Memory Museum in Ciqikou. Current hours need checking; this replaces the commercially operated tea-show courtyard, not a paid performance."
-        },
-        {
-          "slug": "shaci-lane",
-          "name": "Shaci Lane",
-          "cn": "沙磁巷",
-          "category": "ARCHITECTURE / OLD MEETS NEW",
-          "time": "14:15 – 15:15",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆沙磁巷",
-          "desc": "A nearby commercial streetscape with contemporary interpretations of old Chongqing architecture. Treat it as a short design walk after the historic lanes.",
-          "tip": "Public outdoor areas are free. Shops, cafés and events the season charge. This is a secondary stop, not a reason to skip Ciqikou itself."
-        },
-        {
-          "slug": "shijingpo",
-          "name": "Shijingpo Colourful Streets",
-          "cn": "石井坡彩色房子",
-          "category": "COLOUR / PHOTO STOP",
-          "time": "16:00 – 17:00",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆石井坡彩色房子",
-          "desc": "Bright residential façades and small sloping lanes near the next Line 1 station. Finish with a quieter, very different photo palette.",
-          "tip": "Use public streets near Exit 2. This is a residential neighbourhood; do not enter homes or private stairs, and do not expect identical paint or displays to older photos."
-        }
-      ]
-    },
-    {
-      "id": "guanyinqiao",
-      "short": "NEON SWAP",
-      "title": "Guanyinqiao, without a shopping bill.",
-      "area": "GUANYINQIAO / BEICANG / JIUJIE",
-      "mode": "ALL ON FOOT",
-      "budget": [
-        0,
-        0
-      ],
-      "why": "Prefer to stay in one neighbourhood? Replace the mixed Ring / Guanyinqiao Day 7 with this all-walking version. Beicang and the screens overlap with the main plan; Starlight 68 and Jiujie replace the Ring cluster.",
-      "note": "Four stops in one walkable district. Starlight 68 is a brief architecture/public-area visit; you do not need to shop. The final Jiujie walk is longer, about 20–30 minutes. Bars and restaurant spending are optional.",
-      "legs": [
-        [
-          "5–15 MIN WALK",
-          "Starlight 68 → Beicang creative streets, depending on the mall exit."
-        ],
-        [
-          "10–20 MIN WALK",
-          "Beicang → Guanyinqiao pedestrian square / giant screens."
-        ],
-        [
-          "20–30 MIN WALK",
-          "Continue northeast toward Jiujie on public streets."
-        ]
-      ],
-      "stops": [
-        {
-          "slug": "starlight68",
-          "name": "Starlight 68 Plaza",
-          "cn": "星光68广场",
-          "category": "ARCHITECTURE / SHORT STOP",
-          "time": "11:00 – 12:00",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆星光68广场",
-          "desc": "A polished commercial landmark at the edge of the neighbourhood. Enjoy the architecture and public areas, then spend more of the day in the creative lanes.",
-          "tip": "Browsing public areas is free. Shopping, food and any paid attractions are outside this plan."
-        },
-        {
-          "slug": "beicang",
-          "name": "Beicang Creative Quarter",
-          "cn": "北仓文创街区",
-          "category": "OLD FACTORY / CULTURE",
-          "time": "13:00 – 15:00",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆北仓文创街区",
-          "desc": "Former textile warehouses turned into a creative neighbourhood of brick façades, design spaces and independent shops.",
-          "tip": "Public lanes are free. Shop, café and exhibition access varies; a purchase is not required to enjoy the street architecture."
-        },
-        {
-          "slug": "guanyinqiao",
-          "name": "Guanyinqiao Screens",
-          "cn": "观音桥步行街 · 亚洲之光",
-          "category": "NEON / ESSENTIAL",
-          "time": "18:00 – 19:00",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆观音桥亚洲之光",
-          "desc": "Giant billboards and busy pedestrian space deliver the city’s free cyberpunk spectacle after dark.",
-          "tip": "View the screens from public areas. Display content and operating hours vary; food and shopping are optional."
-        },
-        {
-          "slug": "jiujie",
-          "name": "Jiujie / Ninth Street",
-          "cn": "不夜九街",
-          "category": "NIGHTLIFE / STREET WALK",
-          "time": "19:30 – 21:00",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆不夜九街",
-          "desc": "Illuminated nightlife lanes make a lively finish, even if you simply walk and photograph the street scene.",
-          "tip": "The public streets are free. Entering a bar or club the season involve a minimum spend or cover charge; stay outside to keep the stop free."
-        }
-      ]
-    },
-    {
-      "id": "culture",
-      "short": "FREE CULTURE SWAP",
-      "title": "A deeper city. No admission bill.",
-      "area": "RENMIN SQUARE / ZENGJIAYAN / ZHONGSHAN ROAD",
-      "mode": "ALL ON FOOT",
-      "budget": [
-        0,
-        0
-      ],
-      "why": "The best free indoor-heavy alternative for a damp the season day: regional history, monumental architecture and historic streets in one compact area.",
-      "note": "Choose Tuesday–Sunday: the museum and Zhou Residence normally close Mondays. The Three Gorges main museum is free; some special exhibitions can charge. Its current published policy is no advance reservation, with valid ID and crowd controls. Recheck the season notices.",
-      "legs": [
-        [
-          "5–10 MIN WALK",
-          "Museum → the square directly opposite the Great Hall."
-        ],
-        [
-          "15–25 MIN WALK",
-          "Renmin Square → the Zhongshan Fourth Road area."
-        ],
-        [
-          "5–15 MIN WALK",
-          "Follow Zhongshan Fourth Road to Zhou Residence at Zengjiayan 50."
-        ]
-      ],
-      "stops": [
-        {
-          "slug": "three-gorges-museum",
-          "name": "Three Gorges Museum",
-          "cn": "重庆中国三峡博物馆",
-          "category": "MUSEUM / ESSENTIAL",
-          "time": "09:30 – 12:00",
-          "price": "¥0",
-          "priceType": "FREE PERMANENT GALLERIES",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆中国三峡博物馆",
-          "desc": "Understand the Yangtze, regional archaeology and the story of Chongqing through the museum’s permanent galleries.",
-          "tip": "Permanent galleries are free. Bring valid ID; the published policy no longer requires advance booking, but capacity controls and special-exhibition charges can apply."
-        },
-        {
-          "slug": "peoples-square",
-          "name": "Renmin Square + Great Hall View",
-          "cn": "人民广场 · 人民大礼堂外观",
-          "category": "ARCHITECTURE / PUBLIC SQUARE",
-          "time": "12:15 – 13:00",
-          "price": "¥0",
-          "priceType": "PUBLIC SQUARE / EXTERIOR ONLY",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆人民广场人民大礼堂",
-          "desc": "The monumental blue-green roof of the Great Hall faces a broad public square directly across from the museum.",
-          "tip": "This stop is the free public square and exterior view. Going inside the Great Hall is a separate paid visit and is not included."
-        },
-        {
-          "slug": "zhongshan-fourth-road",
-          "name": "Zhongshan Fourth Road",
-          "cn": "中山四路",
-          "category": "TREE-LINED STREET / HISTORY",
-          "time": "14:00 – 15:00",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆中山四路",
-          "desc": "Old trees, quiet façades and historic sites make a gentler walk than the busy shopping streets.",
-          "tip": "Public streets are free. Individual buildings have their own entry rules; keep to the public route and respect barriers."
-        },
-        {
-          "slug": "zhou-residence",
-          "name": "Zhou Residence / Zengjiayan 50",
-          "cn": "周公馆 · 曾家岩50号",
-          "category": "HISTORIC HOUSE / FREE",
-          "time": "15:15 – 16:15",
-          "price": "¥0",
-          "priceType": "FREE GENERAL ENTRY",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆周公馆曾家岩50号",
-          "desc": "A compact historic house museum at the end of Zhongshan Fourth Road, with rooms and exhibits connected to wartime Chongqing.",
-          "tip": "Normally Tue–Sun 09:00–17:00. Bring valid ID and check current notices; published  policy removed advance reservations for the parent museum’s sites."
-        }
-      ]
-    }
   ],
   "rooftopAlternative": {
     "slug": "rooftop-131",
     "name": "131 Rooftop",
     "cn": "世贸·天台131 · 邹容路131号",
-    "category": "OPTIONAL REPLACEMENT / DAY 2",
-    "time": "SUNSET / BLUE HOUR",
+    "category": "OPTIONAL REPLACEMENT / DAY 6",
+    "time": "16:45 – 18:55",
     "price": "≈¥98",
     "priceType": "LISTED RETAIL · RECHECK",
     "cost": [
@@ -1201,7 +1244,100 @@ window.TRIP = {
     ],
     "map": "重庆世贸天台131高空观景台",
     "desc": "A real open-air rooftop above the Jiefangbei towers, with portrait spots, installations and close urban views. Choose this instead of Cloud Eye if the rooftop photo experience is your priority.",
-    "tip": "World Trade Center on Zourong Road; admission entrance on the upper floors, typically 10:00–23:00 with last entry around 22:00. Reconfirm the exact package and included rooftop/lift access. Day 2 replacement route: Kuixinglou → 131, approximately 10–15 minutes on foot; 131 → Deyi World, approximately 15–20 minutes. Allow queues and lifts separately."
+    "tip": "Allow extra time for rooftop queues. Confirm the package and access to any photo sets before purchase."
   },
-  "bookshopNotice": "The famous mirrored-staircase Zhongshuge at Zodi Plaza closed on the applicable season. No replacement Chongqing branch was verified in this  check. It is not scheduled. Sisyphe at The Ring has also been excluded from this guide."
+  "researched": "Winter guide. Recheck opening notices before travelling",
+  "walk": {
+    "id": "guanyinqiao",
+    "short": "NEON SWAP",
+    "title": "Guanyinqiao, without a shopping bill.",
+    "area": "GUANYINQIAO / BEICANG / JIUJIE",
+    "mode": "ALL ON FOOT",
+    "budget": [
+      0,
+      0
+    ],
+    "note": "Four stops in one walkable district. Starlight 68 is a brief architecture/public-area visit; you do not need to shop. The final Jiujie walk is longer, about 20–30 minutes. Bars and restaurant spending are optional.",
+    "legs": [
+      [
+        "5–15 MIN WALK",
+        "Starlight 68 → Beicang creative streets, depending on the mall exit."
+      ],
+      [
+        "10–20 MIN WALK",
+        "Beicang → Guanyinqiao pedestrian square / giant screens."
+      ],
+      [
+        "20–30 MIN WALK",
+        "Continue northeast toward Jiujie on public streets."
+      ]
+    ],
+    "stops": [
+      {
+        "slug": "starlight68",
+        "name": "Starlight 68 Plaza",
+        "cn": "星光68广场",
+        "category": "ARCHITECTURE / SHORT STOP",
+        "time": "11:00 – 12:00",
+        "price": "¥0",
+        "priceType": "FREE PUBLIC AREAS",
+        "cost": [
+          0,
+          0
+        ],
+        "map": "重庆星光68广场",
+        "desc": "A polished commercial landmark at the edge of the neighbourhood. Enjoy the architecture and public areas, then spend more of the day in the creative lanes.",
+        "tip": "Browsing public areas is free. Shopping, food and any paid attractions are outside this plan."
+      },
+      {
+        "slug": "beicang",
+        "name": "Beicang Creative Quarter",
+        "cn": "北仓文创街区",
+        "category": "OLD FACTORY / CULTURE",
+        "time": "13:00 – 15:00",
+        "price": "¥0",
+        "priceType": "FREE PUBLIC AREAS",
+        "cost": [
+          0,
+          0
+        ],
+        "map": "重庆北仓文创街区",
+        "desc": "Former textile warehouses turned into a creative neighbourhood of brick façades, design spaces and independent shops.",
+        "tip": "Public lanes are free. Shop, café and exhibition access varies; a purchase is not required to enjoy the street architecture."
+      },
+      {
+        "slug": "guanyinqiao",
+        "name": "Guanyinqiao Screens",
+        "cn": "观音桥步行街 · 亚洲之光",
+        "category": "NEON / ESSENTIAL",
+        "time": "18:00 – 19:00",
+        "price": "¥0",
+        "priceType": "FREE PUBLIC AREAS",
+        "cost": [
+          0,
+          0
+        ],
+        "map": "重庆观音桥亚洲之光",
+        "desc": "Giant billboards and busy pedestrian space deliver the city’s free cyberpunk spectacle after dark.",
+        "tip": "View the screens from public areas. Display content and operating hours vary; food and shopping are optional."
+      },
+      {
+        "slug": "jiujie",
+        "name": "Jiujie / Ninth Street",
+        "cn": "不夜九街",
+        "category": "NIGHTLIFE / STREET WALK",
+        "time": "19:30 – 21:00",
+        "price": "¥0",
+        "priceType": "FREE PUBLIC AREAS",
+        "cost": [
+          0,
+          0
+        ],
+        "map": "重庆不夜九街",
+        "desc": "Illuminated nightlife lanes make a lively finish, even if you simply walk and photograph the street scene.",
+        "tip": "Capture the reflections from the street. Bars can charge a cover or minimum spend."
+      }
+    ],
+    "intro": "Stay in Guanyinqiao for Day 8. Swap the mall and tunnel for the plaza and Jiujie nightlife."
+  }
 };
