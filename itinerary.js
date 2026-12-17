@@ -569,11 +569,11 @@ window.TRIP = {
     {
       "id": 7,
       "short": "Two rivers",
-      "title": "Where the rivers meet",
+      "title": "Two rivers after dark",
       "area": "Baixiang Street / Chaotianmen",
       "mode": "Walk",
-      "intro": "Follow the peninsula east to the confluence. Keep Saturday evening open for a possible drone show.",
-      "note": "Check 重庆发布 for 新韵重庆 and current entry controls. No show is confirmed. If announced, follow designated viewing zones and allow an extra hour for crowds. Without a show, enjoy blue hour and leave after dinner.",
+      "intro": "Walk east from the old merchant halls. Watch boats round the peninsula at sunset, then step inside the illuminated towers.",
+      "note": "Check 重庆发布 for 新韵重庆 and any crowd controls. No show is confirmed. If a show is announced, visit Raffles first from 16:00 to 17:30 and follow the official viewing map afterwards. The public mall is free. The Crystal skybridge attractions require a separate ticket.",
       "stops": [
         {
           "slug": "baixiangju",
@@ -603,26 +603,9 @@ window.TRIP = {
             32,
             35
           ],
-          "time": "12:30 – 14:15",
+          "time": "13:00 – 14:45",
           "desc": "Explore the painted courtyards and historic stages. The surrounding lanes are a free alternative if you skip the interior.",
           "tip": "Layer yellow roofs against the modern bridge from the upper public approach."
-        },
-        {
-          "slug": "raffles-city",
-          "name": "Raffles City",
-          "cn": "重庆来福士",
-          "category": "FUTURE / ARCHITECTURE",
-          "price": "¥0",
-          "priceType": "MALL PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆来福士购物中心",
-          "pic": "raffles",
-          "time": "15:15 – 16:45",
-          "desc": "Look up at the horizontal skybridge from the street, then walk through the public mall. No rooftop ticket needed.",
-          "tip": "Use the wide lens from the plaza to fit the leaning towers and the skybridge."
         },
         {
           "slug": "chaotianmen",
@@ -636,9 +619,29 @@ window.TRIP = {
             0
           ],
           "map": "重庆朝天门广场",
-          "time": "17:15 – 20:00",
-          "desc": "Walk to an open railing while there is daylight to see both rivers. Stay for the ferry lights. Extend the evening only if an official show is announced.",
-          "tip": "Aim along the water for long reflections. For the full Raffles façade shown here, use the opposite bank on the final day."
+          "time": "16:30 – 18:30",
+          "desc": "Reach the open waterfront in daylight, then watch the ferries turn on their lights as the sky goes blue. If the lower promenade is closed, stay on the upper square.",
+          "tip": "Include a railing in the foreground and follow a boat around the point. The head-on tower view in this photo is from across the water."
+        },
+        {
+          "slug": "raffles-city",
+          "name": "Raffles City · Inside the towers",
+          "cn": "重庆来福士",
+          "category": "NIGHT / ATRIUM",
+          "price": "¥0",
+          "priceType": "MALL PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆来福士购物中心",
+          "pic": "raffles-night",
+          "time": "19:00 – 21:00",
+          "desc": "Enter the public mall from the square. Follow the colour-coded corridors to the central atrium, ride the escalators up and look back down through the layers of balconies. Skip the ticketed skybridge.",
+          "tip": "From the upper shopping levels, line up the escalators beneath the glass roof. Outside, use a wide lens to look up between the towers. The full façade is visible from across the river.",
+          "alternate": "raffles-atrium",
+          "alternateLabel": "Inside the atrium",
+          "primaryLabel": "Towers at night"
         }
       ],
       "legs": [
@@ -647,12 +650,12 @@ window.TRIP = {
           "Follow Baixiang Street toward Dongshuimen and stop for lunch."
         ],
         [
-          "25–40 min walk",
-          "Continue toward Chaotianmen along signed pedestrian streets."
+          "30–50 min walk",
+          "Follow the signed streets east to Chaotianmen Square. Leave a break for tea before sunset."
         ],
         [
-          "10–25 min walk",
-          "Follow signs for the square and riverfront. Check crowd diversions."
+          "10–30 min walk",
+          "Follow the mall entrance signs from the square. Allow time for crowd controls and changes of level."
         ]
       ],
       "budget": [
@@ -851,139 +854,44 @@ window.TRIP = {
     },
     {
       "id": 10,
-      "short": "Dazu",
-      "title": "Stories carved in stone",
-      "area": "Dazu / Baodingshan",
-      "mode": "Intercity + cliff walk",
-      "intro": "Leave around 07:00 for Baodingshan. Four carvings share one ticket and one continuous cliff trail.",
-      "note": "Arrange a direct return driver or day tour with pickup after 15:30. Allow roughly 2–3 hours each way. The winter B package includes the site shuttle. Follow the posted direction, reversing the sequence if required. The map pins lead to the site. No flash.",
+      "short": "Future line",
+      "title": "From the tunnels to the skyline",
+      "area": "Line 9 / Jiangbeizui",
+      "mode": "Metro + walk",
+      "intro": "Descend below the city, ride out over the river and finish under the neon skyline. No attraction tickets needed.",
+      "note": "Use ordinary metro tickets or a transit pass. Leave and re-enter at Hualongqiao for lunch. The theatre stop is outside. If the lower path is closed, stay on the upper promenade for the free view of Hongya.",
       "stops": [
         {
-          "name": "Wheel of Rebirth",
-          "cn": "宝顶山大佛湾六道轮回图",
-          "map": "大足石刻宝顶山景区",
-          "category": "BAODINGSHAN",
-          "slug": "wheel",
-          "price": "¥115",
-          "priceType": "WINTER B PACKAGE",
-          "cost": [
-            115,
-            115
-          ],
-          "time": "10:15 – 10:50",
-          "desc": "Find the Wheel of Rebirth on the Great Buddha Bend trail. Start with the whole circle, then look for the individual scenes.",
-          "tip": "Face the wheel squarely to retain its symmetry. Use the even shade for fine relief."
-        },
-        {
-          "name": "Thousand-Hand Guanyin",
-          "cn": "宝顶山千手观音",
-          "map": "大足石刻宝顶山景区",
-          "category": "GILDED RELIEF",
-          "slug": "guanyin",
-          "price": "INCLUDED",
-          "priceType": "SAME TICKET",
-          "cost": [
-            0,
-            0
-          ],
-          "time": "11:15 – 11:50",
-          "desc": "Look for the gilded Thousand-Hand Guanyin inside the sheltered shrine. Allow a pause if visitor numbers are limited.",
-          "tip": "Where permitted, expose for the gold highlights. If photography is restricted, shoot the pavilion outside."
-        },
-        {
-          "name": "Reclining Buddha",
-          "cn": "宝顶山释迦涅槃圣迹图",
-          "map": "大足石刻宝顶山景区",
-          "category": "GREAT BUDDHA BEND",
-          "slug": "buddha",
-          "price": "INCLUDED",
-          "priceType": "SAME TICKET",
-          "cost": [
-            0,
-            0
-          ],
-          "time": "12:15 – 13:00",
-          "desc": "Step back from the cliff to see the enormous reclining Buddha. Bring a snack for the designated rest area.",
-          "tip": "Use the wide lens from the opposite edge of the open path. Include visitors for scale."
-        },
-        {
-          "name": "Parental Kindness relief",
-          "cn": "宝顶山父母恩重经变相",
-          "map": "大足石刻宝顶山景区",
-          "category": "STORY PANELS",
-          "slug": "parents",
-          "price": "INCLUDED",
-          "priceType": "SAME TICKET",
-          "cost": [
-            0,
-            0
-          ],
-          "time": "13:45 – 14:30",
-          "desc": "Read the small family scenes in the relief of parental kindness. Leave time for the return shuttle.",
-          "tip": "Pick a single carved gesture against the rock instead of trying to fit the whole panel."
-        }
-      ],
-      "legs": [
-        [
-          "10–20 min trail",
-          "Continue along the numbered niches toward the gilded pavilion."
-        ],
-        [
-          "15–25 min trail",
-          "Continue toward the long reclining figure."
-        ],
-        [
-          "20–40 min trail",
-          "Continue past the smaller reliefs toward the family scenes."
-        ]
-      ],
-      "budget": [
-        115,
-        115
-      ],
-      "budgetLabel": "Wheel of Rebirth"
-    },
-    {
-      "id": 11,
-      "short": "Mirror city",
-      "title": "The other side of Hongya",
-      "area": "Yuzhong / Jiangbeizui",
-      "mode": "Walk + metro",
-      "intro": "Follow two old stair streets, then cross the Jialing once for the best view back.",
-      "note": "Stay on signed paths in the riverside park. Water levels can close lower sections. The upper promenade gives a clear alternative. If you missed the tower view on Day 6, this skyline is free.",
-      "stops": [
-        {
-          "name": "Shancheng Alley",
-          "cn": "山城巷传统风貌区",
-          "map": "山城巷传统风貌区",
-          "category": "CLIFF WALK",
-          "slug": "shancheng-alley",
+          "slug": "hongyan",
+          "name": "Hongyancun · Deep station",
+          "cn": "红岩村地铁站4号口",
+          "map": "红岩村地铁站4号口",
+          "category": "LINE 9 / UNDERGROUND",
+          "time": "10:30 – 11:15",
           "price": "¥0",
-          "priceType": "PUBLIC AREAS",
+          "priceType": "METRO EXTRA",
           "cost": [
             0,
             0
           ],
-          "pic": "shancheng",
-          "time": "10:00 – 11:45",
-          "desc": "Start in the upper lanes and follow the hillside walkway past old walls and small courtyards.",
-          "tip": "Use the bends of the stairs to guide the eye through layers of tiled roofs."
+          "desc": "Enter at the hilltop Exit 4 on Jingwei Avenue. Follow Line 9 signs down to the platforms. Exit 2, shown here, is at the foot of the hill. A regular metro fare applies.",
+          "tip": "From a fixed landing, centre the receding lights above the escalators. Keep the walking lane clear."
         },
         {
-          "name": "Shibati · Eighteen Steps",
-          "cn": "重庆十八梯传统风貌区",
-          "map": "重庆十八梯传统风貌区",
-          "category": "OLD CITY",
-          "slug": "shibati",
+          "slug": "hualong",
+          "name": "Hualongqiao · Sky station",
+          "cn": "化龙桥地铁站",
+          "map": "化龙桥地铁站",
+          "category": "ELEVATED RAIL",
+          "time": "11:45 – 14:00",
           "price": "¥0",
-          "priceType": "PUBLIC AREAS",
+          "priceType": "METRO EXTRA",
           "cost": [
             0,
             0
           ],
-          "time": "13:00 – 15:00",
-          "desc": "Follow the steps around the old well plaza. Save time to climb back to the upper entrance for the metro.",
-          "tip": "Look uphill from the plaza to stack the old eaves and modern towers in one frame."
+          "desc": "Watch the train emerge beside the towers and cross the river. Step out at Hualongqiao for the elevated station, the International Land-Sea Center and lunch inside the connected mall.",
+          "tip": "From the public approach, frame the rail viaduct against the office tower. The open river side gives the clearest view of the station."
         },
         {
           "name": "Chongqing Grand Theatre",
@@ -997,9 +905,9 @@ window.TRIP = {
             0,
             0
           ],
-          "time": "17:15 – 18:35",
-          "desc": "Walk the outside of the Grand Theatre as the sky deepens. Evening façade lighting varies with the programme.",
-          "tip": "Use a corner of the glass building to split the blue sky into triangles."
+          "time": "16:30 – 18:40",
+          "desc": "Start at the angular glass façade while it still reflects the sky. Warm up nearby, then return as the building lights come on. The performance halls are separate.",
+          "tip": "Use the sharpest corner as a leading line. Wait for the blue sky and glowing glass to balance. Lighting varies by performance."
         },
         {
           "name": "Jiangbeizui Riverside Park",
@@ -1013,30 +921,125 @@ window.TRIP = {
             0,
             0
           ],
-          "time": "19:00 – 20:30",
+          "time": "19:05 – 20:30",
           "desc": "Look back across the Jialing toward Hongya. Walk until the bridge and gold roofs separate in the view.",
           "tip": "Use the main lens for the reflections, then zoom in on the houses beneath the towers."
         }
       ],
       "legs": [
         [
-          "20–35 min walk",
-          "Continue east toward Jiaochangkou and stop for lunch."
+          "10–30 min metro",
+          "Take Line 9 toward Jiangbeicheng and get off at Hualongqiao. Watch for the bridge as the train leaves the tunnel."
         ],
         [
-          "35–55 min metro + walk",
-          "Line 1 from Jiaochangkou to Xiaoshizi, then Line 6 to Grand Theater. Take a warm break before dusk."
+          "45–70 min metro + walk",
+          "Continue on Line 9 to Jiangbeicheng. Change to Line 6 toward Xiaoshizi for Grand Theater. Use the remaining time for coffee or a walk on the plaza."
         ],
         [
           "10–20 min walk",
-          "Descend via public paths to the Jiangbeizui promenade."
+          "Follow the marked promenade west toward Qiansimen Bridge for reflections across the Jialing."
         ]
       ],
       "budget": [
         0,
         0
       ],
-      "budgetLabel": "Public areas & free entry"
+      "budgetLabel": "Metro architecture, public plaza and river walk"
+    },
+    {
+      "id": 11,
+      "short": "Lantern lanes",
+      "title": "Down the lantern steps",
+      "area": "Jiangbeizui / Old Yuzhong",
+      "mode": "Metro + walk",
+      "intro": "Spend the morning with hands-on science. Cross the river once, then follow the old city walls to two lantern walks.",
+      "note": "The science museum normally closes Mondays and has dropped general advance reservations. Bring your passport and ask staff to check it. The published turnstile rules do not confirm foreign passport scanning. If entry is unavailable, see the glass exterior and start the old city walk early.",
+      "stops": [
+        {
+          "slug": "science",
+          "name": "Chongqing Science Museum",
+          "cn": "重庆科技馆",
+          "map": "重庆科技馆",
+          "category": "SCIENCE / TECHNOLOGY",
+          "time": "09:45 – 12:00",
+          "price": "¥0",
+          "priceType": "FREE ENTRY",
+          "cost": [
+            0,
+            0
+          ],
+          "desc": "Start inside the glass museum at Jiangbeizui. Choose the transport and space exhibits first. General entry is free. Skip paid cinema sessions.",
+          "tip": "Use a wide angle on the plaza for the blue glass and its reflections. The reference shows the exterior at dusk."
+        },
+        {
+          "slug": "tongyuan",
+          "name": "Tongyuan Gate",
+          "cn": "通远门城墙遗址公园",
+          "map": "通远门城墙遗址公园",
+          "category": "OLD CITY WALL",
+          "time": "13:45 – 14:45",
+          "price": "¥0",
+          "priceType": "FREE ENTRY",
+          "cost": [
+            0,
+            0
+          ],
+          "desc": "Cross to the old city after lunch. Walk beneath the stone arch and find the surviving stretch of wall above the street.",
+          "tip": "From the pavement, use the arch as a frame for the street beyond. Keep a little sky above the stonework."
+        },
+        {
+          "name": "Shancheng Alley",
+          "cn": "山城巷传统风貌区",
+          "map": "山城巷传统风貌区",
+          "category": "CLIFF WALK",
+          "slug": "shancheng-alley",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "15:30 – 18:25",
+          "desc": "Follow the upper lanes into the hillside neighbourhood. Pause for tea, then reach the river-facing path before sunset for the first lanterns.",
+          "tip": "Follow the lanterns toward the vanishing point. Shoot before the last blue fades from the sky."
+        },
+        {
+          "name": "Shibati · Eighteen Steps",
+          "cn": "重庆十八梯传统风貌区",
+          "map": "重庆十八梯传统风貌区",
+          "category": "LANTERN STREETS",
+          "slug": "shibati",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "19:00 – 21:00",
+          "desc": "Start at the upper entrance near Jiaochangkou after dark. Look down the illuminated central staircase, then descend past the tiled roofs for snacks around the old well plaza.",
+          "tip": "On a public upper landing, centre the stairway between the rows of glowing eaves. Zoom slightly to stack the roofs. The reference shows a higher angle.",
+          "pic": "shibati-night"
+        }
+      ],
+      "legs": [
+        [
+          "40–65 min metro + walk",
+          "At Grand Theater take Line 6 to Xiaoshizi, then Line 1 to Qixinggang. Allow a lunch break before the gate."
+        ],
+        [
+          "15–30 min walk",
+          "Walk south from the old wall toward the upper Shancheng Alley entrance."
+        ],
+        [
+          "20–35 min walk",
+          "Head east toward Jiaochangkou. Approach Shibati from the upper street to see the stairs from above."
+        ]
+      ],
+      "budget": [
+        0,
+        0
+      ],
+      "budgetLabel": "General galleries and public lanes"
     },
     {
       "id": 12,
@@ -1190,11 +1193,6 @@ window.TRIP = {
       "https://www.klook.cn/zh-CN/activity/179796-chongqing-world-trade-center-sky-observation-deck-131-ticket/"
     ],
     [
-      "Dazu Rock Carvings",
-      "Official seasonal ticket and shuttle options.",
-      "https://www.dzskyjy.cn/web/column/col5008928.html"
-    ],
-    [
       "Cableway operator",
       "Confirm service before departure.",
       "https://www.cqsuodao.com/zhangjiangsuodao.html"
@@ -1228,6 +1226,26 @@ window.TRIP = {
       "Cableway fare",
       "One-way and return price ceilings.",
       "https://fzggw.cq.gov.cn/zwgk/zfxxgkml/jgxx/jgzc/202503/t20250324_14434363.html"
+    ],
+    [
+      "Line 9",
+      "City guide to the underground and elevated stations.",
+      "https://www.cq.gov.cn/zwgk/zfxxgkml/hygq/202201/t20220125_10339096.html"
+    ],
+    [
+      "Science Museum",
+      "Official walk-in and identification policy.",
+      "https://www.cqkjg.cn/web/article/1435492770967257088/web/content_1435492770967257088.html"
+    ],
+    [
+      "Raffles City",
+      "Mall and skybridge information from the operator.",
+      "https://www.capitaland.com/cn/zh/find-a-property/global-property-listing/retail/raffles-city-chongqi.html"
+    ],
+    [
+      "Chongqing at night",
+      "Municipal guide to the illuminated stair streets.",
+      "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202311/t20231117_12574108.html"
     ]
   ],
   "rooftopAlternative": {

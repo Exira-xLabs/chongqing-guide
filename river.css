@@ -46,3 +46,8 @@
  body[data-city] .scene .stop-time{font-size:12px;background:#080b11bf;padding:4px 8px;border-radius:6px}
 }
 .stop-photo img[src="assets/deyi-world.webp"]{object-position:50% 32%}
+
+.stop-photo img[src$="shibati-night.webp"]{object-position:50% 64%}
+.stop-photo img[src$="raffles-atrium.webp"]{object-position:50% 55%}
+.stop-photo img[src$="hongyan.webp"]{object-position:50% 60%}
+.angle{background:none;border:0;padding:0;color:var(--cyan);min-height:44px;text-decoration:underline;text-underline-offset:4px}

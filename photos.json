@@ -429,17 +429,6 @@
     "height": 558
   },
   {
-    "slug": "raffles",
-    "caption": "Raffles City",
-    "sourceURL": "https://commons.wikimedia.org/?curid=81872456",
-    "attribution": "Junyi Lou",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "assets/raffles.webp",
-    "width": 960,
-    "height": 814
-  },
-  {
     "slug": "hongya",
     "caption": "Hongya Cave + Qiansimen Bridge",
     "sourceURL": "https://commons.wikimedia.org/?curid=136955433",
@@ -449,28 +438,6 @@
     "file": "assets/hongya.webp",
     "width": 960,
     "height": 540
-  },
-  {
-    "slug": "shancheng",
-    "caption": "Shancheng Alley",
-    "sourceURL": "https://commons.wikimedia.org/?curid=151016668",
-    "attribution": "HoweyYuan",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "assets/shancheng.webp",
-    "width": 960,
-    "height": 720
-  },
-  {
-    "slug": "shibati",
-    "caption": "Shibati · Eighteen Steps",
-    "sourceURL": "https://commons.wikimedia.org/?curid=113906305",
-    "attribution": "Daredemodaisuki 114514",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "assets/shibati.webp",
-    "width": 960,
-    "height": 1280
   },
   {
     "slug": "grand",
@@ -495,50 +462,6 @@
     "height": 640
   },
   {
-    "slug": "wheel",
-    "caption": "Wheel of Rebirth",
-    "sourceURL": "https://commons.wikimedia.org/?curid=46296176",
-    "attribution": "Laurent Bélanger",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "assets/wheel.webp",
-    "width": 960,
-    "height": 720
-  },
-  {
-    "slug": "guanyin",
-    "caption": "Thousand-Hand Guanyin",
-    "sourceURL": "https://commons.wikimedia.org/?curid=45991252",
-    "attribution": "G41rn8",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "assets/guanyin.webp",
-    "width": 960,
-    "height": 1174
-  },
-  {
-    "slug": "buddha",
-    "caption": "Reclining Buddha",
-    "sourceURL": "https://commons.wikimedia.org/?curid=94517240",
-    "attribution": "Gerd Eichmann",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "assets/buddha.webp",
-    "width": 960,
-    "height": 598
-  },
-  {
-    "slug": "parents",
-    "caption": "Parental Kindness relief",
-    "sourceURL": "https://commons.wikimedia.org/?curid=45998892",
-    "attribution": "G41rn8",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "assets/parents.webp",
-    "width": 960,
-    "height": 720
-  },
-  {
     "slug": "nanshan",
     "caption": "South bank at night · waterfront alternative",
     "sourceURL": "https://commons.wikimedia.org/wiki/File:Night_in_Chongqing_(20250501).jpg",
@@ -548,5 +471,93 @@
     "file": "assets/nanshan.webp",
     "width": 960,
     "height": 723
+  },
+  {
+    "slug": "shancheng-alley",
+    "imageURL": "https://www.chinaservicesinfo.com/",
+    "sourceURL": "https://www.chinaservicesinfo.com/",
+    "caption": "Lantern promenade at Shancheng Alley",
+    "attribution": "China Services Info / China Daily",
+    "license": "Copyright retained by source",
+    "file": "assets/shancheng-alley.webp",
+    "width": 1024,
+    "height": 681
+  },
+  {
+    "slug": "hongyan",
+    "caption": "Hongyancun station · Exit 2",
+    "sourceURL": "https://commons.wikimedia.org/?curid=149459325",
+    "attribution": "重庆轨交18",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/hongyan.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "hualong",
+    "caption": "Hualongqiao station",
+    "sourceURL": "https://commons.wikimedia.org/?curid=115424081",
+    "attribution": "Junyi Lou",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/hualong.webp",
+    "width": 960,
+    "height": 636
+  },
+  {
+    "slug": "science",
+    "caption": "Chongqing Science Museum",
+    "sourceURL": "https://commons.wikimedia.org/?curid=53131024",
+    "attribution": "山城崽儿",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+    "file": "assets/science.webp",
+    "width": 960,
+    "height": 602
+  },
+  {
+    "slug": "tongyuan",
+    "caption": "Tongyuan Gate",
+    "sourceURL": "https://commons.wikimedia.org/?curid=177293233",
+    "attribution": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "assets/tongyuan.webp",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "slug": "raffles-night",
+    "caption": "Raffles City after dark",
+    "sourceURL": "https://commons.wikimedia.org/?curid=192907847",
+    "attribution": "Suicasmo",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "file": "assets/raffles-night.webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "slug": "shibati-night",
+    "caption": "Shibati lantern streets",
+    "sourceURL": "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202311/t20231117_12574108.html",
+    "attribution": "张坤琨 · Chongqing night tourism guide",
+    "license": "Copyright retained by source",
+    "licenseURL": "",
+    "file": "assets/shibati-night.webp",
+    "width": 1080,
+    "height": 1619
+  },
+  {
+    "slug": "raffles-atrium",
+    "caption": "Raffles City Chongqing · atrium",
+    "sourceURL": "https://www.capitaland.com/cn/zh/find-a-property/global-property-listing/retail/raffles-city-chongqi.html",
+    "attribution": "CapitaLand",
+    "license": "Copyright retained by source",
+    "licenseURL": "",
+    "file": "assets/raffles-atrium.webp",
+    "width": 1398,
+    "height": 1950
   }
 ]
