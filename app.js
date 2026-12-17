@@ -5,7 +5,7 @@ const totalStops=T.days.reduce((n,d)=>n+d.stops.length,0);
 const $=(s,r=document)=>r.querySelector(s);
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const aliases={'huguang-guild-hall':'huguang-guild','beicheng-tianjie':'beicheng-paradise','hongya-cave':'hero'};
-const refreshedPhotos=new Set(["kuixinglou", "deyi-world", "testbed2", "baixiangju", "chaotianmen", "heilong-bridge"]);
+const refreshedPhotos=new Set(["kuixinglou", "testbed2", "baixiangju", "chaotianmen", "heilong-bridge"]);
 const photo=s=>`assets/${aliases[s]||s}${refreshedPhotos.has(s)?'-refresh':''}.webp`;
 const mapURL=s=>s.mapURL||`https://uri.amap.com/search?keyword=${encodeURIComponent(s.map)}&city=${encodeURIComponent('重庆')}&src=chongqing-after-dark`;
 let visited=new Set();let storageWorks=true;
@@ -13,7 +13,7 @@ try{const saved=JSON.parse(localStorage.getItem('cq27-visited')||'[]');if(Array.
 const pad=n=>String(n).padStart(2,'0'),phone=matchMedia('(max-width:760px)');
 let current=0;
 let dayId=Math.min(T.days.length,Math.max(1,Number(location.hash.match(/^#day-(\d+)$/)?.[1])||1));let view='cards';let credits=[];let toastTimer;
-fetch('photos.json?v=twelve1').then(r=>r.json()).then(j=>credits=j).catch(()=>{});
+fetch('photos.json?v=deyi1').then(r=>r.json()).then(j=>credits=j).catch(()=>{});
 function money(b){return b[0]===b[1]?`¥${b[0]}`:`¥${b[0]}–${b[1]}`;}
 function toast(message){$('#toast').textContent=message;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2800);}
 function progress(){const n=visited.size;$('#progress-stat').innerHTML=`${String(n).padStart(2,'0')} <small>/ ${totalStops} EXPLORED</small>`;$('#progress-fill').style.width=`${n/totalStops*100}%`;}

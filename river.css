@@ -45,3 +45,4 @@
  body:has(.scene) .to-top{display:none}
  body[data-city] .scene .stop-time{font-size:12px;background:#080b11bf;padding:4px 8px;border-radius:6px}
 }
+.stop-photo img[src="assets/deyi-world.webp"]{object-position:50% 32%}
