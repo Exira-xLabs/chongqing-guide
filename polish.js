@@ -84,7 +84,7 @@
 
   document.addEventListener('click', e => {
     const host = e.target.closest(PHOTO_HOSTS);
-    if (!host || e.target.closest('a, button')) return;
+    if (city === "chongqing" || !host || e.target.closest('a, button')) return;
     const img = host.querySelector('img');
     if (!img || !img.src) return;
     // scope the gallery to the container the reader is in: the open sheet, or the day panel

@@ -39,7 +39,8 @@ window.TRIP = {
           "map": "重庆美术馆",
           "time": "11:00 – 13:00",
           "desc": "Walk around the red beams before going inside. Bring your passport for the galleries. If galleries are changing shows, spend the extra time around the plaza.",
-          "tip": "Stand close to a corner and point straight up for an abstract red lattice."
+          "tip": "Stand close to a corner and point straight up for an abstract red lattice.",
+          "pic": "view-guotai"
         },
         {
           "slug": "daijia-alley",
@@ -69,7 +70,7 @@ window.TRIP = {
             0
           ],
           "map": "洪崖洞滨江路",
-          "pic": "hongya",
+          "pic": "hd-hongya",
           "time": "18:30 – 20:30",
           "desc": "Watch the stilt houses light up from the river road, then climb to the public bridge walk if open. Lighting and pedestrian controls vary.",
           "tip": "From Qiansimen, shoot diagonally down the roofs. Lower exposure until the golden windows hold detail."
@@ -118,7 +119,8 @@ window.TRIP = {
           "map": "李子坝轻轨观景平台",
           "time": "09:00 – 10:00",
           "desc": "Start on the signed viewing platform below the apartment block. Watch one train first so you know where the next one appears.",
-          "tip": "Shoot a short burst as the front carriage clears the building. Leave the entire curve visible."
+          "tip": "Shoot a short burst as the front carriage clears the building. Leave the entire curve visible.",
+          "pic": "view-liziba"
         },
         {
           "slug": "fotuguan",
@@ -134,7 +136,8 @@ window.TRIP = {
           "map": "佛图关公园鹅岭正街",
           "time": "11:00 – 12:30",
           "desc": "Stay on the E’ling side of the wooded park for a quieter look at the rail line.",
-          "tip": "Frame a train between tree trunks from a public overlook. Stay behind railings."
+          "tip": "Frame a train between tree trunks from a public overlook. Stay behind railings.",
+          "pic": "view-fotuguan"
         },
         {
           "slug": "testbed2",
@@ -166,7 +169,8 @@ window.TRIP = {
           "map": "鹅岭公园",
           "time": "17:00 – 19:00",
           "desc": "Find an open park lookout while you still have light. Stay through dusk for the first reflections.",
-          "tip": "Use the dark trees as a border for the river lights. Brace the phone on a solid surface."
+          "tip": "Use the dark trees as a border for the river lights. Brace the phone on a solid surface.",
+          "pic": "view-eling-park"
         }
       ],
       "legs": [
@@ -306,7 +310,8 @@ window.TRIP = {
           "map": "武隆天生三桥游客中心",
           "time": "10:30 – 11:10",
           "desc": "Descend to the first arch. Let your eyes adjust to the canyon shade before looking for the post house below.",
-          "tip": "Take a vertical frame with a sliver of sky and the roofs far below."
+          "tip": "Take a vertical frame with a sliver of sky and the roofs far below.",
+          "pic": "view-tianlong-bridge"
         },
         {
           "slug": "tianfu-post",
@@ -322,7 +327,8 @@ window.TRIP = {
           "map": "武隆天福官驿",
           "time": "11:30 – 12:10",
           "desc": "Step into the courtyard, then look back toward the enormous opening overhead. This is one stop within the bridge ticket.",
-          "tip": "Shoot from the last permitted stair landing to separate the roofs from the stone."
+          "tip": "Shoot from the last permitted stair landing to separate the roofs from the stone.",
+          "pic": "view-tianfu-post"
         },
         {
           "slug": "qinglong-bridge",
@@ -354,7 +360,8 @@ window.TRIP = {
           "map": "武隆天生三桥黑龙桥",
           "time": "14:30 – 15:15",
           "desc": "Pass under the third arch and continue toward the exit shuttle. Leave time for the uphill section and the return transfer.",
-          "tip": "Expose for the bright opening and let the dark rock frame it."
+          "tip": "Expose for the bright opening and let the dark rock frame it.",
+          "pic": "view-heilong-bridge"
         }
       ],
       "legs": [
@@ -398,7 +405,7 @@ window.TRIP = {
             0
           ],
           "map": "重庆人民广场人民大礼堂",
-          "pic": "hall",
+          "pic": "hd-hall",
           "time": "08:45 – 09:30",
           "desc": "Start on the public square opposite the Great Hall of the People before groups arrive.",
           "tip": "Use the centre line of the paving to align the green dome and symmetrical wings."
@@ -449,7 +456,8 @@ window.TRIP = {
           "map": "重庆周公馆曾家岩50号",
           "time": "15:00 – 16:00",
           "desc": "Finish at the historic residence. If the interior closes early, take in the exterior from the public street.",
-          "tip": "Stand at an angle to catch the white façade and the line of the balconies."
+          "tip": "Stand at an angle to catch the white façade and the line of the balconies.",
+          "pic": "view-zhou-residence"
         }
       ],
       "legs": [
@@ -495,7 +503,8 @@ window.TRIP = {
           "map": "重庆魁星楼",
           "time": "13:00 – 14:00",
           "desc": "Walk from the level plaza to the edge and look down into the lower city. The two street levels are easiest to understand by daylight.",
-          "tip": "Include the footbridge and street far below in a vertical frame. Keep behind barriers."
+          "tip": "Include the footbridge and street far below in a vertical frame. Keep behind barriers.",
+          "pic": "view-kuixinglou"
         },
         {
           "slug": "cloud-eye",
@@ -572,8 +581,8 @@ window.TRIP = {
       "title": "Two rivers after dark",
       "area": "Baixiang Street / Chaotianmen",
       "mode": "Walk",
-      "intro": "Walk east from the old merchant halls. Watch boats round the peninsula at sunset, then step inside the illuminated towers.",
-      "note": "Check 重庆发布 for 新韵重庆 and any crowd controls. No show is confirmed. If a show is announced, visit Raffles first from 16:00 to 17:30 and follow the official viewing map afterwards. The public mall is free. The Crystal skybridge attractions require a separate ticket.",
+      "intro": "Walk the old city wall to the confluence. Finish inside Raffles City after dark.",
+      "note": "For a confirmed 20:30 drone show, leave the square by 18:00, explore Raffles from 18:30 to 19:10 and return to an approved square viewpoint by 19:30. Follow the published viewing direction and crowd controls. If no show is announced, keep the normal times.",
       "stops": [
         {
           "slug": "baixiangju",
@@ -592,20 +601,21 @@ window.TRIP = {
           "tip": "Look for a cable car passing between buildings from the pavement. Avoid windows and private walkways."
         },
         {
-          "name": "Huguang Guild Hall",
-          "cn": "重庆湖广会馆",
-          "map": "重庆湖广会馆",
-          "category": "MERCHANT COURTYARDS",
-          "slug": "guild",
-          "price": "¥32–35",
-          "priceType": "ADULT ESTIMATE",
+          "slug": "eastgate",
+          "name": "Dongshuimen Gate",
+          "cn": "东水门城门及城墙",
+          "map": "重庆东水门城墙遗址",
+          "time": "13:00 – 14:15",
+          "category": "OLD CITY / RIVER",
+          "price": "¥0",
+          "priceType": "PUBLIC WALK",
           "cost": [
-            32,
-            35
+            0,
+            0
           ],
-          "time": "13:00 – 14:45",
-          "desc": "Explore the painted courtyards and historic stages. The surrounding lanes are a free alternative if you skip the interior.",
-          "tip": "Layer yellow roofs against the modern bridge from the upper public approach."
+          "desc": "Walk the stone steps to the old eastern gate below the north end of the bridge. Follow the public wall and riverfront approaches toward Chaotianmen. No ticket needed.",
+          "tip": "Frame the tree canopy through the arch. Step back to include the curve of the stone steps.",
+          "pic": "view-eastgate"
         },
         {
           "slug": "chaotianmen",
@@ -619,9 +629,10 @@ window.TRIP = {
             0
           ],
           "map": "重庆朝天门广场",
-          "time": "16:30 – 18:30",
+          "time": "16:30 – 18:00",
           "desc": "Reach the open waterfront in daylight, then watch the ferries turn on their lights as the sky goes blue. If the lower promenade is closed, stay on the upper square.",
-          "tip": "Include a railing in the foreground and follow a boat around the point. The head-on tower view in this photo is from across the water."
+          "tip": "Look along the river for ferry trails as the lights come on. The reference photo shows the peninsula from above.",
+          "pic": "view-chaotianmen"
         },
         {
           "slug": "raffles-city",
@@ -635,9 +646,9 @@ window.TRIP = {
             0
           ],
           "map": "重庆来福士购物中心",
-          "pic": "raffles-night",
-          "time": "19:00 – 21:00",
-          "desc": "Enter the public mall from the square. Follow the colour-coded corridors to the central atrium, ride the escalators up and look back down through the layers of balconies. Skip the ticketed skybridge.",
+          "pic": "hd-raffles-night",
+          "time": "18:30 – 19:10",
+          "desc": "Enter the public mall from the square. Follow the colour-coded corridors to the central atrium, ride the escalators up and look back down through the layers of balconies. Skip the ticketed skybridge. On a show night, head back to the square by 19:10. Otherwise stay until 21:00.",
           "tip": "From the upper shopping levels, line up the escalators beneath the glass roof. Outside, use a wide lens to look up between the towers. The full façade is visible from across the river.",
           "alternate": "raffles-atrium",
           "alternateLabel": "Inside the atrium",
@@ -646,8 +657,8 @@ window.TRIP = {
       ],
       "legs": [
         [
-          "15–25 min walk",
-          "Follow Baixiang Street toward Dongshuimen and stop for lunch."
+          "20–35 min walk",
+          "Walk east along Baixiang Street and stop for lunch before the gate."
         ],
         [
           "30–50 min walk",
@@ -659,10 +670,10 @@ window.TRIP = {
         ]
       ],
       "budget": [
-        32,
-        35
+        0,
+        0
       ],
-      "budgetLabel": "Huguang Guild Hall"
+      "budgetLabel": "Public streets, gate, waterfront and mall"
     },
     {
       "id": 8,
@@ -781,7 +792,8 @@ window.TRIP = {
           ],
           "time": "09:00 – 10:30",
           "desc": "Board at Xinhua Road on the Yuzhong side and get off at Shangxinjie. The time window includes waiting.",
-          "tip": "At the window, keep the cables in the top corners and the boats below."
+          "tip": "At the window, keep the cables in the top corners and the boats below.",
+          "pic": "view-yangtze-cableway"
         },
         {
           "slug": "longmenhao",
@@ -875,7 +887,8 @@ window.TRIP = {
             0
           ],
           "desc": "Enter at the hilltop Exit 4 on Jingwei Avenue. Follow Line 9 signs down to the platforms. Exit 2, shown here, is at the foot of the hill. A regular metro fare applies.",
-          "tip": "From a fixed landing, centre the receding lights above the escalators. Keep the walking lane clear."
+          "tip": "From a fixed landing, centre the receding lights above the escalators. Keep the walking lane clear.",
+          "pic": "hd-hongyan"
         },
         {
           "slug": "hualong",
@@ -891,7 +904,8 @@ window.TRIP = {
             0
           ],
           "desc": "Watch the train emerge beside the towers and cross the river. Step out at Hualongqiao for the elevated station, the International Land-Sea Center and lunch inside the connected mall.",
-          "tip": "From the public approach, frame the rail viaduct against the office tower. The open river side gives the clearest view of the station."
+          "tip": "From the public approach, frame the rail viaduct against the office tower. The open river side gives the clearest view of the station.",
+          "pic": "view-hualong"
         },
         {
           "name": "Chongqing Grand Theatre",
@@ -907,7 +921,8 @@ window.TRIP = {
           ],
           "time": "16:30 – 18:40",
           "desc": "Start at the angular glass façade while it still reflects the sky. Warm up nearby, then return as the building lights come on. The performance halls are separate.",
-          "tip": "Use the sharpest corner as a leading line. Wait for the blue sky and glowing glass to balance. Lighting varies by performance."
+          "tip": "Use the sharpest corner as a leading line. Wait for the blue sky and glowing glass to balance. Lighting varies by performance.",
+          "pic": "hd-grand"
         },
         {
           "name": "Jiangbeizui Riverside Park",
@@ -923,7 +938,8 @@ window.TRIP = {
           ],
           "time": "19:05 – 20:30",
           "desc": "Look back across the Jialing toward Hongya. Walk until the bridge and gold roofs separate in the view.",
-          "tip": "Use the main lens for the reflections, then zoom in on the houses beneath the towers."
+          "tip": "Use the main lens for the reflections, then zoom in on the houses beneath the towers.",
+          "pic": "hd-river"
         }
       ],
       "legs": [
@@ -969,7 +985,8 @@ window.TRIP = {
             0
           ],
           "desc": "Start inside the glass museum at Jiangbeizui. Choose the transport and space exhibits first. General entry is free. Skip paid cinema sessions.",
-          "tip": "Use a wide angle on the plaza for the blue glass and its reflections. The reference shows the exterior at dusk."
+          "tip": "Use a wide angle on the plaza for the blue glass and its reflections. The reference shows the exterior at dusk.",
+          "pic": "hd-science"
         },
         {
           "slug": "tongyuan",
@@ -985,7 +1002,8 @@ window.TRIP = {
             0
           ],
           "desc": "Cross to the old city after lunch. Walk beneath the stone arch and find the surviving stretch of wall above the street.",
-          "tip": "From the pavement, use the arch as a frame for the street beyond. Keep a little sky above the stonework."
+          "tip": "From the pavement, use the arch as a frame for the street beyond. Keep a little sky above the stonework.",
+          "pic": "hd-tongyuan"
         },
         {
           "name": "Shancheng Alley",
@@ -1080,7 +1098,8 @@ window.TRIP = {
           ],
           "time": "12:30 – 13:15",
           "desc": "See the river-facing temple gate from the public approach. Respect worshippers and follow any restrictions on entry.",
-          "tip": "Keep the dark roof against the pale sky. Frame the broad steps from the base."
+          "tip": "Keep the dark roof against the pale sky. Frame the broad steps from the base.",
+          "pic": "hd-ciyun"
         },
         {
           "name": "Danzishi Old Street",
@@ -1096,7 +1115,8 @@ window.TRIP = {
           ],
           "time": "14:15 – 16:00",
           "desc": "Explore the old street terraces, then look across the river at Raffles City. Make the visibility decision here.",
-          "tip": "Frame the old courtyard roofs first, then turn toward the river to photograph Raffles City across the water."
+          "tip": "Frame the old courtyard roofs first, then turn toward the river to photograph Raffles City across the water.",
+          "pic": "hd-danzishi"
         },
         {
           "name": "Nanshan One Tree",
@@ -1198,11 +1218,6 @@ window.TRIP = {
       "https://www.cqsuodao.com/zhangjiangsuodao.html"
     ],
     [
-      "Huguang Guild Hall",
-      "Visitor hours and ticket listings.",
-      "https://cq.bendibao.com/tour/2019723/77488.shtm"
-    ],
-    [
       "Jiangbeizui",
       "Public waterfront and photography viewpoints.",
       "https://cq.gov.cn/ywdt/zwhd/qxdt/202508/t20250821_14921471.html"
@@ -1246,6 +1261,16 @@ window.TRIP = {
       "Chongqing at night",
       "Municipal guide to the illuminated stair streets.",
       "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202311/t20231117_12574108.html"
+    ],
+    [
+      "Dongshuimen Gate",
+      "Yuzhong heritage guide",
+      "https://www.cqyz.gov.cn/zjyz/lyyz/lswh/lsww/202210/t20221005_11164493.html"
+    ],
+    [
+      "Drone show access",
+      "City transit guidance for the south bank",
+      "https://cq.gov.cn/ywdt/bmts/202506/t20250616_14717168.html"
     ]
   ],
   "rooftopAlternative": {

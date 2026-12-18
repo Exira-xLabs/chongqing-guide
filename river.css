@@ -51,3 +51,45 @@
 .stop-photo img[src$="raffles-atrium.webp"]{object-position:50% 55%}
 .stop-photo img[src$="hongyan.webp"]{object-position:50% 60%}
 .angle{background:none;border:0;padding:0;color:var(--cyan);min-height:44px;text-decoration:underline;text-underline-offset:4px}
+/* A full photograph with a separate, safe-area-aware reading strip. */
+html:has(#lightbox.immersive[open]){overflow:hidden}
+#lightbox.immersive{
+ height:100vh;height:100dvh;width:100%;max-width:none;max-height:none;
+ border:0;border-radius:0;padding:0;margin:0;overflow:hidden;
+ background:#030508;color:#f5fafc;cursor:zoom-out;
+ touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;
+}
+#lightbox.immersive[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#lightbox.immersive .frame{
+ background:none;border:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px);
+ display:block;width:100%;height:100%;min-width:0;min-height:0;cursor:zoom-out;
+ touch-action:pan-y pinch-zoom;outline-offset:-3px;
+}
+#lightbox.immersive .frame img{
+ display:block;width:100%;height:100%;max-height:100%;object-fit:contain;
+ box-shadow:none;border-radius:0;animation:none;pointer-events:none;
+}
+#lightbox.immersive .reading{
+ display:flex;align-items:center;justify-content:center;padding:clamp(12px,2.2vh,24px) 10px;
+ padding-bottom:calc(clamp(12px,2.2vh,24px) + env(safe-area-inset-bottom,0px));
+ font:500 clamp(15px,1.4vw,20px)/1.3 var(--font);font-variant-numeric:tabular-nums;
+}
+#lightbox.immersive .reading strong{border-left:1px solid #475455;color:var(--cyan);padding-left:1.2em;margin-left:1.2em}
+@media(max-height:480px){#lightbox.immersive .reading{padding-block:7px calc(7px + env(safe-area-inset-bottom,0px))}}
+
+.show-guide{background:#12232b;border:1px solid #31525a;border-radius:30px;color:var(--cyan);min-height:44px;padding:8px 16px;margin:8px 0 16px;font-weight:600}
+#day-panel .stop-photo img[src*="kuixinglou"]{object-position:50% 23%}
+.stop-photo img[src*="tianfu-post"]{object-position:50% 73%}
+.stop-photo img[src*="tianlong-bridge"]{object-position:50% 35%}
+.stop-photo img[src*="heal"]{object-position:center}
+.stop-photo img[src*="luohan-temple"]{object-position:50% 35%}
+.stop-photo img[src*="xiahaoli"]{object-position:50% 44%}
+.stop-photo img[src*="daijia"]{object-position:50% 38%}
+.stop-photo img[src*="raffles-night"]{object-position:50% 28%}
+.stop-photo img[src*="eastgate"]{object-position:50% 64%}
+.stop-photo img[src*="hongyan"]{object-position:50% 60%}
+.stop-photo img[src*="jiefangbei"]{object-position:50% 32%}
+.stop-photo img[src*="zhongshan"]{object-position:50% 65%}
+.stop-photo img[src*="longmenhao"]{object-position:50% 42%}
+.stop-photo img[src*="tianlong-bridge"],.stop-photo img[src*="heilong-bridge"]{object-position:50% 42%}
+#modal-body .show-link{display:inline-block;color:var(--cyan);padding:12px 8px 12px 0;text-decoration:underline}
