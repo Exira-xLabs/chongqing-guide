@@ -289,14 +289,14 @@
   },
   {
     "slug": "shijingpo",
-    "imageURL": "https://5b0988e595225.cdn.sohucs.com/",
-    "sourceURL": "https://www.sohu.com/a/315870665_135375",
-    "caption": "Shijingpo colorful residential buildings, green and yellow painted facades",
+    "imageURL": "https://5b0988e595225.cdn.sohucs.com/images/20200114/cff9b011e47742a9978fa4c2a656f1e9.jpeg",
+    "sourceURL": "https://www.sohu.com/a/366817637_107007",
+    "caption": "Blue railings and pink apartments in Shijingpo",
     "attribution": "Sohu travel contributor",
     "license": "Copyright retained by source",
-    "file": "assets/shijingpo.webp",
-    "width": 779,
-    "height": 485
+    "file": "assets/shijingpo-pink.webp",
+    "width": 1000,
+    "height": 666
   },
   {
     "slug": "beicang",
@@ -344,14 +344,14 @@
   },
   {
     "slug": "shaci-lane",
-    "imageURL": "https://k.sinaimg.cn/",
-    "sourceURL": "https://k.sina.cn/article_5979604335_16469856f02700u8ia.html",
-    "caption": "Public pedestrian plaza and modern buildings at Shaci Lane beside Ciqikou",
+    "imageURL": "https://k.sinaimg.cn/n/sinacn20122/331/w680h451/20190426/964a-hvvuiyp1883931.jpg/w700d1q75cms.jpg",
+    "sourceURL": "https://k.sina.cn/article_1691991065_64d9bc1902700iewy.html",
+    "caption": "Shaci Lane entrance plaque beneath wooden latticework",
     "attribution": "Sina travel contributor",
     "license": "Copyright retained by source",
-    "file": "assets/shaci-lane.webp",
-    "width": 700,
-    "height": 467
+    "file": "assets/shaci-sign.webp",
+    "width": 680,
+    "height": 451
   },
   {
     "slug": "zhongshan-fourth-road",

@@ -236,6 +236,7 @@ window.TRIP = {
         },
         {
           "slug": "shaci-lane",
+          "pic": "shaci-sign",
           "name": "Shaci Lane",
           "cn": "沙磁巷",
           "category": "ARCHITECTURE / OLD MEETS NEW",
@@ -252,6 +253,7 @@ window.TRIP = {
         },
         {
           "slug": "shijingpo",
+          "pic": "shijingpo-pink",
           "name": "Shijingpo Colourful Streets",
           "cn": "石井坡彩色房子",
           "category": "COLOUR / PHOTO STOP",
