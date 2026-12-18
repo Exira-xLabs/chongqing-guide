@@ -421,12 +421,12 @@ window.TRIP = {
     },
     {
       "id": 5,
-      "short": "Civic axis",
-      "title": "A city beneath the trees",
-      "area": "People’s Square / Zengjiayan",
-      "mode": "Walk",
-      "intro": "A slower museum morning followed by a tree-lined walk to the cliff.",
-      "note": "Bring your original passport. Check museum capacity, current entry rules and Zhou Residence hours. Choose the square and public streets if an interior is closed.",
+      "short": "Raffles night",
+      "title": "From the Great Hall to Raffles City",
+      "area": "Zengjiayan / Chaotianmen",
+      "mode": "Walk + metro",
+      "intro": "Follow the museum morning with a walk down Zhongshan Fourth Road to Zhou Residence. Keep the whole evening for Raffles City, with no show to rush to.",
+      "note": "Bring your passport and check museum entry and Zhou Residence hours. If the house is closed, enjoy the historic street and head to the mall early. Check individual shop and last train times before staying late.",
       "stops": [
         {
           "slug": "peoples-square",
@@ -462,22 +462,6 @@ window.TRIP = {
           "tip": "Turn around at the museum steps for a raised view of the Great Hall."
         },
         {
-          "slug": "zhongshan-fourth-road",
-          "name": "Zhongshan Fourth Road",
-          "cn": "中山四路",
-          "category": "TREE-LINED STREET / HISTORY",
-          "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆中山四路",
-          "time": "13:45 – 14:45",
-          "desc": "Follow the stone walls and old houses toward Zengjiayan. Pause at the open courtyards.",
-          "tip": "Use the arching branches to draw the eye along the pavement."
-        },
-        {
           "slug": "zhou-residence",
           "name": "Zhou Residence / Zengjiayan 50",
           "cn": "周公馆 · 曾家岩50号",
@@ -489,10 +473,31 @@ window.TRIP = {
             0
           ],
           "map": "重庆周公馆曾家岩50号",
-          "time": "15:00 – 16:00",
-          "desc": "Finish at the historic residence. If the interior closes early, take in the exterior from the public street.",
+          "time": "14:00 – 15:00",
+          "desc": "Follow Zhongshan Fourth Road (中山四路) to number 50. Explore the historic residence, then walk to nearby Zengjiayan station.",
           "tip": "Stand at an angle to catch the white façade and the line of the balconies.",
           "pic": "view-zhou-residence"
+        },
+        {
+          "slug": "raffles-evening",
+          "name": "Raffles City · Night visit",
+          "cn": "重庆来福士",
+          "category": "VISIT 01 / NIGHT",
+          "price": "¥0",
+          "priceType": "MALL PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆来福士购物中心",
+          "pic": "hd-raffles-night",
+          "time": "16:00 – 21:00",
+          "desc": "Five hours to wander. Start under the glass roof, follow the escalators to the upper galleries and pick a place for dinner when you feel hungry. Stay indoors or step outside after dark for the illuminated towers. Finish whenever you like.",
+          "tip": "Look up between the towers from the public plaza. For a wider view across the water, use the Day 0 photo spot. No skybridge ticket needed.",
+          "alternate": "raffles-atrium",
+          "alternateLabel": "Inside the atrium",
+          "primaryLabel": "Towers at night",
+          "routeName": "Raffles City"
         }
       ],
       "legs": [
@@ -501,19 +506,19 @@ window.TRIP = {
           "Cross the square to the museum entrance."
         ],
         [
-          "20–30 min walk",
-          "Lunch near the square, then walk to the south end of Zhongshan Fourth Road."
+          "30–45 min walk",
+          "Have lunch near the square. Walk along tree-lined Zhongshan Fourth Road (中山四路) to Zhou Residence at number 50."
         ],
         [
-          "5–15 min walk",
-          "Continue toward number 50 at the end of the road."
+          "35–55 min metro + walk",
+          "Take Line 10 from Zengjiayan (曾家岩) to Qixinggang (七星岗). Change to Line 1 for Chaotianmen (朝天门) and follow signs for 来福士购物中心."
         ]
       ],
       "budget": [
         0,
         0
       ],
-      "budgetLabel": "Public areas & free entry"
+      "budgetLabel": "Square, museums and public mall"
     },
     {
       "id": 6,
@@ -616,8 +621,8 @@ window.TRIP = {
       "title": "The old wall to the drone show",
       "area": "Baixiang Street / Chaotianmen",
       "mode": "Walk",
-      "intro": "Walk east from Baixiangju to Dongshuimen Gate. Take an early dinner inside Raffles City, then finish outside at Chaotianmen Square.",
-      "note": "20:30 is tentative. Check 重庆发布 for the start time and viewing direction. Leave Raffles by 18:30 and follow crowd controls. If the show is cancelled, stay for the illuminated bridges and ferries.",
+      "intro": "Walk east from Baixiangju to the old gate. Have lunch inside Raffles City and spend the afternoon there. Exit once for the drone show at Chaotianmen Square.",
+      "note": "Check 重庆发布 before lunch. For a confirmed 20:30 show, leave the mall by 18:30 or earlier if crowd controls begin. If cancelled, stay at Raffles as long as you like and visit the square for the skyline.",
       "stops": [
         {
           "slug": "baixiangju",
@@ -631,7 +636,7 @@ window.TRIP = {
             0
           ],
           "map": "重庆白象居白象街",
-          "time": "10:00 – 11:00",
+          "time": "09:15 – 10:15",
           "desc": "Use the public street for the stacked apartment blocks. Respect resident-only entrances and any restrictions.",
           "tip": "Look for a cable car passing between buildings from the pavement. Avoid windows and private walkways."
         },
@@ -640,7 +645,7 @@ window.TRIP = {
           "name": "Dongshuimen Gate",
           "cn": "东水门城门及城墙",
           "map": "重庆东水门城墙遗址",
-          "time": "13:00 – 14:15",
+          "time": "10:50 – 11:50",
           "category": "OLD CITY / RIVER",
           "price": "¥0",
           "priceType": "PUBLIC WALK",
@@ -654,9 +659,9 @@ window.TRIP = {
         },
         {
           "slug": "raffles-city",
-          "name": "Raffles City · Inside the towers",
+          "name": "Raffles City · Free afternoon",
           "cn": "重庆来福士",
-          "category": "NIGHT / ATRIUM",
+          "category": "VISIT 02 / ATRIUM",
           "price": "¥0",
           "priceType": "MALL PUBLIC AREAS",
           "cost": [
@@ -664,13 +669,14 @@ window.TRIP = {
             0
           ],
           "map": "重庆来福士购物中心",
-          "pic": "hd-raffles-night",
-          "time": "16:15 – 18:30",
-          "desc": "Enter the public mall from the old city side. Ride up to the glass atrium, eat early and follow signs for 朝天门广场 by 18:30. Skip the ticketed skybridge.",
-          "tip": "From the upper shopping levels, line up the escalators beneath the glass roof. Outside, use a wide lens to look up between the towers. The full façade is visible from across the river.",
-          "alternate": "raffles-atrium",
-          "alternateLabel": "Inside the atrium",
-          "primaryLabel": "Towers at night"
+          "pic": "raffles-atrium",
+          "time": "12:45 – 18:30",
+          "desc": "Start with lunch. You have nearly six hours to revisit favourite shops, explore another floor or take a long café break. Eat early if you like. Leave once for the square by 18:30. No need to come back inside.",
+          "tip": "Stand on an upper public gallery and frame the escalators beneath the glass roof in daylight. Skip the ticketed skybridge.",
+          "alternate": "hd-raffles-night",
+          "alternateLabel": "Towers at night",
+          "primaryLabel": "Inside the atrium",
+          "routeName": "Raffles City"
         },
         {
           "slug": "chaotianmen",
@@ -694,15 +700,15 @@ window.TRIP = {
       "legs": [
         [
           "20–35 min walk",
-          "Walk east along Baixiang Street and stop for lunch before the gate."
+          "Walk east along Baixiang Street to the gate. Save lunch for Raffles City."
         ],
         [
           "30–50 min walk",
-          "Continue east toward 来福士购物中心. Allow a tea break before entering the mall."
+          "Continue toward Chaotianmen and enter 来福士购物中心 from the old city side. Go straight inside for lunch."
         ],
         [
           "15–30 min walk",
-          "Follow signs for 朝天门广场. Stay on the peninsula and use the designated viewing area."
+          "Leave the mall by 18:30. Follow signs for 朝天门广场 and use the open public viewing area. No river crossing."
         ]
       ],
       "budget": [
