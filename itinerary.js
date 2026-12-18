@@ -232,7 +232,7 @@ window.TRIP = {
       "title": "Tea lanes and painted walls",
       "area": "Ciqikou / Shijingpo",
       "mode": "Walk + Line 1",
-      "intro": "Beat the tour groups to the old streets. Finish early before tomorrow’s excursion.",
+      "intro": "Beat the tour groups to the old streets, then follow the metro north to the painted apartment blocks.",
       "note": "Shaci’s small exhibition can change hours. If closed, follow the outdoor history signs and continue to the lane. Avoid private courtyards in Shijingpo.",
       "stops": [
         {
@@ -324,109 +324,12 @@ window.TRIP = {
     },
     {
       "id": 4,
-      "short": "Wulong",
-      "title": "Under three stone bridges",
-      "area": "Wulong / Three Natural Bridges",
-      "mode": "Intercity + trail",
-      "intro": "Leave central Chongqing around 06:30. Aim to reach the visitor centre by 10:00.",
-      "note": "Reserve a return transfer or day tour first. Rail travellers need a second ride to the visitor centre, then the scenic shuttle. Allow at least four hours on site and extra time to reach the station. Check ice, lift service and trail closures before departure.",
-      "stops": [
-        {
-          "slug": "tianlong-bridge",
-          "name": "Tianlong Bridge",
-          "cn": "天龙桥 · 天生三桥",
-          "category": "KARST / IMMENSE",
-          "price": "≈¥125–135",
-          "priceType": "SHARED WINTER PACKAGE",
-          "cost": [
-            125,
-            135
-          ],
-          "map": "武隆天生三桥游客中心",
-          "time": "10:30 – 11:10",
-          "desc": "Descend to the first arch. Let your eyes adjust to the canyon shade before looking for the post house below.",
-          "tip": "Take a vertical frame with a sliver of sky and the roofs far below.",
-          "pic": "view-tianlong-bridge"
-        },
-        {
-          "slug": "tianfu-post",
-          "name": "Tianfu Official Post",
-          "cn": "天福官驿",
-          "category": "COURTYARD / CINEMA",
-          "price": "INCLUDED",
-          "priceType": "SAME SHARED TICKET",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "武隆天福官驿",
-          "time": "11:30 – 12:10",
-          "desc": "Step into the courtyard, then look back toward the enormous opening overhead. This is one stop within the bridge ticket.",
-          "tip": "Shoot from the last permitted stair landing to separate the roofs from the stone.",
-          "pic": "view-tianfu-post"
-        },
-        {
-          "slug": "qinglong-bridge",
-          "name": "Qinglong Bridge",
-          "cn": "青龙桥 · 天生三桥",
-          "category": "VALLEY / DAYLIGHT",
-          "price": "INCLUDED",
-          "priceType": "SAME SHARED TICKET",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "武隆天生三桥青龙桥",
-          "time": "13:00 – 13:40",
-          "desc": "Follow the valley floor beneath the second natural bridge. Midday gives the shaded gorge its best chance of light.",
-          "tip": "Keep the arch and a small figure in the same wide frame for scale."
-        },
-        {
-          "slug": "heilong-bridge",
-          "name": "Heilong Bridge",
-          "cn": "黑龙桥 · 天生三桥",
-          "category": "GORGE / FINALE",
-          "price": "INCLUDED",
-          "priceType": "SAME SHARED TICKET",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "武隆天生三桥黑龙桥",
-          "time": "14:30 – 15:15",
-          "desc": "Pass under the third arch and continue toward the exit shuttle. Leave time for the uphill section and the return transfer.",
-          "tip": "Expose for the bright opening and let the dark rock frame it.",
-          "pic": "view-heilong-bridge"
-        }
-      ],
-      "legs": [
-        [
-          "10–20 min trail",
-          "Descend the marked stairs to the courtyard."
-        ],
-        [
-          "25–45 min trail",
-          "Pack a snack and follow the marked path toward Qinglong."
-        ],
-        [
-          "25–45 min trail",
-          "Continue downstream on the designated trail."
-        ]
-      ],
-      "budget": [
-        125,
-        135
-      ],
-      "budgetLabel": "Tianlong Bridge"
-    },
-    {
-      "id": 5,
       "short": "Raffles night",
       "title": "From the Great Hall to Raffles City",
       "area": "Zengjiayan / Chaotianmen",
       "mode": "Walk + metro",
       "intro": "Follow the museum morning with a walk down Zhongshan Fourth Road to Zhou Residence. Keep the whole evening for Raffles City, with no show to rush to.",
-      "note": "Bring your passport and check museum entry and Zhou Residence hours. If the house is closed, enjoy the historic street and head to the mall early. Check individual shop and last train times before staying late.",
+      "note": "Bring your passport and check museum and Zhou Residence hours. Keep the evening flexible. Arrange tomorrow’s early journey before dinner and leave when you feel ready.",
       "stops": [
         {
           "slug": "peoples-square",
@@ -519,6 +422,103 @@ window.TRIP = {
         0
       ],
       "budgetLabel": "Square, museums and public mall"
+    },
+    {
+      "id": 5,
+      "short": "Wulong",
+      "title": "Under three stone bridges",
+      "area": "Wulong / Three Natural Bridges",
+      "mode": "Intercity + trail",
+      "intro": "Take an early weekday train from Chongqing East to Wulong South. Aim for the visitor centre by 08:45 and the first bridge by 09:30, ahead of later tour groups.",
+      "note": "Check China Railway 12306 for the earliest suitable train and reserve your return. From Wulong South take the transfer to the Xiannü Mountain visitor centre (仙女山游客中心), then the scenic shuttle. Confirm winter opening, ice and lift conditions. If delayed, shift the whole walk and leave extra time for the return transfer.",
+      "stops": [
+        {
+          "slug": "tianlong-bridge",
+          "name": "Tianlong Bridge",
+          "cn": "天龙桥 · 天生三桥",
+          "category": "KARST / IMMENSE",
+          "price": "≈¥125–135",
+          "priceType": "SHARED WINTER PACKAGE",
+          "cost": [
+            125,
+            135
+          ],
+          "map": "武隆天生三桥游客中心",
+          "time": "09:30 – 10:10",
+          "desc": "Descend to the first arch. Let your eyes adjust to the canyon shade before looking for the post house below.",
+          "tip": "Take a vertical frame with a sliver of sky and the roofs far below.",
+          "pic": "view-tianlong-bridge"
+        },
+        {
+          "slug": "tianfu-post",
+          "name": "Tianfu Official Post",
+          "cn": "天福官驿",
+          "category": "COURTYARD / CINEMA",
+          "price": "INCLUDED",
+          "priceType": "SAME SHARED TICKET",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "武隆天福官驿",
+          "time": "10:30 – 11:10",
+          "desc": "Step into the courtyard, then look back toward the enormous opening overhead. This is one stop within the bridge ticket.",
+          "tip": "Shoot from the last permitted stair landing to separate the roofs from the stone.",
+          "pic": "view-tianfu-post"
+        },
+        {
+          "slug": "qinglong-bridge",
+          "name": "Qinglong Bridge",
+          "cn": "青龙桥 · 天生三桥",
+          "category": "VALLEY / DAYLIGHT",
+          "price": "INCLUDED",
+          "priceType": "SAME SHARED TICKET",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "武隆天生三桥青龙桥",
+          "time": "12:00 – 12:40",
+          "desc": "Follow the valley floor beneath the second natural bridge. Midday gives the shaded gorge its best chance of light.",
+          "tip": "Keep the arch and a small figure in the same wide frame for scale."
+        },
+        {
+          "slug": "heilong-bridge",
+          "name": "Heilong Bridge",
+          "cn": "黑龙桥 · 天生三桥",
+          "category": "GORGE / FINALE",
+          "price": "INCLUDED",
+          "priceType": "SAME SHARED TICKET",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "武隆天生三桥黑龙桥",
+          "time": "13:30 – 14:15",
+          "desc": "Pass under the third arch and continue toward the exit shuttle. Leave time for the uphill section and the return transfer.",
+          "tip": "Expose for the bright opening and let the dark rock frame it.",
+          "pic": "view-heilong-bridge"
+        }
+      ],
+      "legs": [
+        [
+          "10–20 min trail",
+          "Descend the marked stairs to the courtyard."
+        ],
+        [
+          "25–45 min trail",
+          "Pack a snack and follow the marked path toward Qinglong."
+        ],
+        [
+          "25–45 min trail",
+          "Continue downstream on the designated trail."
+        ]
+      ],
+      "budget": [
+        125,
+        135
+      ],
+      "budgetLabel": "Tianlong Bridge"
     },
     {
       "id": 6,
