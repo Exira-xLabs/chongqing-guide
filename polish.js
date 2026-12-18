@@ -133,7 +133,7 @@
       }
       const tabsRoot = document.querySelector(city === 'chongqing' ? '#day-tabs' : '#cd-tabs');
       const activeTab = tabsRoot && tabsRoot.querySelector('[aria-selected="true"]');
-      const d = data && data.days[(Number(activeTab && activeTab.dataset.day) || 1) - 1];
+      const d = data && data.days.find(day => day.id === Number(activeTab?.dataset.day));
       if (d) live.textContent = `Day ${d.id}: ${d.title}`;
       scanReveal(panel);
       markVisitedCards();
@@ -239,8 +239,8 @@
       if (dt > 650 || Math.abs(dx) < 72 || Math.abs(dx) < 2 * Math.abs(dy)) return;
       if (city === "chongqing" && e.target.closest("#day-panel") && panel.querySelector('.scene')) { document.dispatchEvent(new CustomEvent('cq:step', {detail: dx < 0 ? 1 : -1})); return; }
       const active = document.querySelector('[aria-selected="true"]');
-      const cur = Number(active && active.dataset.day) || 1;
-      const next = (cur - 1 + (dx < 0 ? 1 : -1) + data.days.length) % data.days.length + 1;
+      const cur = Number(active?.dataset.day ?? data.days[0].id);
+      const next = (cur - data.days[0].id + (dx < 0 ? 1 : -1) + data.days.length) % data.days.length + data.days[0].id;
       document.dispatchEvent(new CustomEvent('trip:select-day', { detail: { day: next } }));
     }, { passive: true });
   }
@@ -282,8 +282,8 @@
     const t = e.target;
     if (t.closest && (t.closest('input, textarea, select, [contenteditable]') || document.querySelector('dialog[open]'))) return;
     const active = document.querySelector('[aria-selected="true"]');
-    const cur = Number(active && active.dataset.day) || 1;
-    const next = (cur - 1 + (e.key === ']' ? 1 : -1) + data.days.length) % data.days.length + 1;
+    const cur = Number(active?.dataset.day ?? data.days[0].id);
+    const next = (cur - data.days[0].id + (e.key === ']' ? 1 : -1) + data.days.length) % data.days.length + data.days[0].id;
     document.dispatchEvent(new CustomEvent('trip:select-day', { detail: { day: next } }));
   });
 

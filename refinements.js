@@ -32,6 +32,7 @@
   const mobile = matchMedia('(max-width: 760px)');
   const tablist = document.querySelector(cq ? '#day-tabs' : '#cd-tabs');
   const days = (cq ? window.TRIP : window.CHENGDU).days;
+  const first = days[0].id, last = days.at(-1).id;
   const chapterName = d => cq ? d.short.toLowerCase().replace(/(^|\/\s*)[a-z]/g, part => part.toUpperCase()) : d.short;
   const panel = document.querySelector(cq ? '#day-panel' : '#cd-panel');
   const picker = document.createElement('div');
@@ -43,8 +44,8 @@
   tablist.before(picker);
   function selectedDay() { return Number(tablist.querySelector('[aria-selected="true"]').dataset.day); }
   function syncPicker() {
-    const current = days[selectedDay() - 1];
-    picker.querySelector('small').textContent = `DAY ${String(current.id).padStart(2, '0')} / ${String(days.length).padStart(2, '0')}`;
+    const current = days[selectedDay() - first];
+    picker.querySelector('small').textContent = `DAY ${String(current.id).padStart(2, '0')} / ${String(last).padStart(2, '0')}`;
     picker.querySelector('strong').textContent = chapterName(current);
     picker.querySelector('.chapter-current').setAttribute('aria-label', `Choose a day. Current: day ${current.id}, ${current.short}`);
   }
@@ -54,13 +55,13 @@
   }
   picker.addEventListener('click', event => {
     const step = event.target.closest('[data-step]');
-    if (step) chooseDay((selectedDay() - 1 + Number(step.dataset.step) + days.length) % days.length + 1);
+    if (step) chooseDay((selectedDay() - first + Number(step.dataset.step) + days.length) % days.length + first);
     if (event.target.closest('.chapter-current')) overview.click();
   });
   picker.addEventListener('keydown', event => {
     if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
     event.preventDefault();
-    chooseDay(event.key === 'Home' ? 1 : event.key === 'End' ? days.length : (selectedDay() - 1 + (event.key === 'ArrowRight' ? 1 : -1) + days.length) % days.length + 1);
+    chooseDay(event.key === 'Home' ? first : event.key === 'End' ? last : (selectedDay() - first + (event.key === 'ArrowRight' ? 1 : -1) + days.length) % days.length + first);
   });
   new MutationObserver(syncPicker).observe(tablist, { childList: true });
   syncPicker();
@@ -69,7 +70,7 @@
   overview.addEventListener('click', () => {
     if (!mobile.matches) return;
     dialog.querySelectorAll('[data-overview]').forEach(button => {
-      const d = days[Number(button.dataset.overview) - 1];
+      const d = days[Number(button.dataset.overview) - first];
       button.classList.add('chapter-sheet-row');
       button.setAttribute('aria-current', String(d.id === selectedDay()));
       const number = document.createElement('span');

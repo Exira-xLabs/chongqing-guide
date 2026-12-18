@@ -561,5 +561,27 @@
     "file": "assets/view-eastgate.webp",
     "width": 1920,
     "height": 1280
+  },
+  {
+    "slug": "drone-nanbin",
+    "imageURL": "https://www.cq.gov.cn/ywdt/jrcq/202510/W020251008266249877041_ORIGIN.png",
+    "sourceURL": "https://www.cq.gov.cn/ywdt/jrcq/202510/t20251008_15061450_app.html",
+    "caption": "Drone ship above the Raffles City skyline",
+    "attribution": "Chongqing Municipal Government",
+    "license": "Copyright retained by source",
+    "file": "assets/drone-nanbin.webp",
+    "width": 951,
+    "height": 464
+  },
+  {
+    "slug": "drone-square",
+    "imageURL": "https://q7.itc.cn/q_70/images03/20250212/7c1dd9389d26466491a34a2e5e89bf5d.jpeg",
+    "sourceURL": "https://www.sohu.com/a/858296448_121106884",
+    "caption": "Drone lettering over the confluence and Grand Theatre",
+    "attribution": "Sohu viewing guide",
+    "license": "Copyright retained by source",
+    "file": "assets/drone-square.webp",
+    "width": 1000,
+    "height": 426
   }
 ]

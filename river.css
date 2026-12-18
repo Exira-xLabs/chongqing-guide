@@ -93,3 +93,12 @@ html:has(#lightbox.immersive[open]){overflow:hidden}
 .stop-photo img[src*="longmenhao"]{object-position:50% 42%}
 .stop-photo img[src*="tianlong-bridge"],.stop-photo img[src*="heilong-bridge"]{object-position:50% 42%}
 #modal-body .show-link{display:inline-block;color:var(--cyan);padding:12px 8px 12px 0;text-decoration:underline}
+
+#day-panel .transit-row[hidden]{display:none}
+.opening-show .stop-photo img{object-position:center}
+#tab-0 .tab-num,#tab-7 .tab-num{color:var(--cyan)}
+@media(min-width:761px){
+ .opening-show .stop-card{display:grid;grid-template-columns:1.5fr 1fr}
+ .opening-show .stop-card .stop-photo{height:100%;aspect-ratio:auto;min-height:300px}
+ .opening-show .stop-details{padding:clamp(20px,2vw,36px)}
+}

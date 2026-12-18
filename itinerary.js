@@ -1,6 +1,39 @@
 window.TRIP = {
   "days": [
     {
+      "id": 0,
+      "short": "Drone night",
+      "title": "Drones over Nanbin Road",
+      "area": "Nan’an / Changjiahui",
+      "mode": "Loop Line + walk",
+      "intro": "Start on the south bank for the clearest view of formations facing Nan’an. The second show on Day 7 takes you across the water.",
+      "note": "Both performances are tentative. Search 重庆发布 for 新韵重庆 无人机灯光秀 before leaving. Check the start, viewing direction and closures. If cancelled, enjoy the Raffles skyline instead.",
+      "budget": [
+        0,
+        0
+      ],
+      "budgetLabel": "Public promenade",
+      "legs": [],
+      "stops": [
+        {
+          "slug": "drone-nanbin",
+          "name": "Nanbin Road · Drone show",
+          "cn": "南滨路 · 重庆市规划展览馆附近",
+          "category": "FRONT VIEW / UNCONFIRMED",
+          "time": "19:00 – 20:50",
+          "map": "重庆市规划展览馆",
+          "price": "¥0",
+          "priceType": "PUBLIC PROMENADE",
+          "cost": [
+            0,
+            0
+          ],
+          "desc": "Take the Loop Line to Danzishi (弹子石), Exit 3, by 17:45. Walk 30–45 minutes via Changjiahui. By 19:00, find an open riverside spot near the Planning Exhibition Hall for a possible 20:30 show.",
+          "tip": "Face Raffles City. Keep the towers to the left and leave open sky above the river. Avoid trees and lamp posts."
+        }
+      ]
+    },
+    {
       "id": 1,
       "short": "Cliff lights",
       "title": "Roofs above the river",
@@ -579,12 +612,12 @@ window.TRIP = {
     },
     {
       "id": 7,
-      "short": "Two rivers",
-      "title": "Two rivers after dark",
+      "short": "Skyline show",
+      "title": "The old wall to the drone show",
       "area": "Baixiang Street / Chaotianmen",
       "mode": "Walk",
-      "intro": "Walk the old city wall to the confluence. Finish inside Raffles City after dark.",
-      "note": "For a confirmed 20:30 drone show, leave the square by 18:00, explore Raffles from 18:30 to 19:10 and return to an approved square viewpoint by 19:30. Follow the published viewing direction and crowd controls. If no show is announced, keep the normal times.",
+      "intro": "Walk east from Baixiangju to Dongshuimen Gate. Take an early dinner inside Raffles City, then finish outside at Chaotianmen Square.",
+      "note": "20:30 is tentative. Check 重庆发布 for the start time and viewing direction. Leave Raffles by 18:30 and follow crowd controls. If the show is cancelled, stay for the illuminated bridges and ferries.",
       "stops": [
         {
           "slug": "baixiangju",
@@ -620,23 +653,6 @@ window.TRIP = {
           "pic": "view-eastgate"
         },
         {
-          "slug": "chaotianmen",
-          "name": "Chaotianmen Waterfront",
-          "cn": "朝天门广场 · 两江交汇",
-          "category": "RIVERS / NIGHT SKYLINE",
-          "price": "¥0",
-          "priceType": "PUBLIC WATERFRONT",
-          "cost": [
-            0,
-            0
-          ],
-          "map": "重庆朝天门广场",
-          "time": "16:30 – 18:00",
-          "desc": "Reach the open waterfront in daylight, then watch the ferries turn on their lights as the sky goes blue. If the lower promenade is closed, stay on the upper square.",
-          "tip": "Look along the river for ferry trails as the lights come on. The reference photo shows the peninsula from above.",
-          "pic": "view-chaotianmen"
-        },
-        {
           "slug": "raffles-city",
           "name": "Raffles City · Inside the towers",
           "cn": "重庆来福士",
@@ -649,12 +665,30 @@ window.TRIP = {
           ],
           "map": "重庆来福士购物中心",
           "pic": "hd-raffles-night",
-          "time": "18:30 – 19:10",
-          "desc": "Enter the public mall from the square. Follow the colour-coded corridors to the central atrium, ride the escalators up and look back down through the layers of balconies. Skip the ticketed skybridge. On a show night, head back to the square by 19:10. Otherwise stay until 21:00.",
+          "time": "16:15 – 18:30",
+          "desc": "Enter the public mall from the old city side. Ride up to the glass atrium, eat early and follow signs for 朝天门广场 by 18:30. Skip the ticketed skybridge.",
           "tip": "From the upper shopping levels, line up the escalators beneath the glass roof. Outside, use a wide lens to look up between the towers. The full façade is visible from across the river.",
           "alternate": "raffles-atrium",
           "alternateLabel": "Inside the atrium",
           "primaryLabel": "Towers at night"
+        },
+        {
+          "slug": "chaotianmen",
+          "name": "Chaotianmen Square · Drone show",
+          "cn": "朝天门广场 · 新韵重庆",
+          "category": "WIDE VIEW / UNCONFIRMED",
+          "price": "¥0",
+          "priceType": "PUBLIC WATERFRONT",
+          "cost": [
+            0,
+            0
+          ],
+          "map": "重庆朝天门广场",
+          "time": "19:00 – 20:50",
+          "desc": "Find an open public viewing area on the upper square facing the confluence. Allow 90 minutes before a possible 20:30 start. Afterwards follow the signed exits toward Line 1.",
+          "tip": "Keep the Grand Theatre low in the frame. Text can appear reversed when the show faces Nan’an.",
+          "pic": "drone-square",
+          "routeName": "Drone show"
         }
       ],
       "legs": [
@@ -664,18 +698,18 @@ window.TRIP = {
         ],
         [
           "30–50 min walk",
-          "Follow the signed streets east to Chaotianmen Square. Leave a break for tea before sunset."
+          "Continue east toward 来福士购物中心. Allow a tea break before entering the mall."
         ],
         [
-          "10–30 min walk",
-          "Follow the mall entrance signs from the square. Allow time for crowd controls and changes of level."
+          "15–30 min walk",
+          "Follow signs for 朝天门广场. Stay on the peninsula and use the designated viewing area."
         ]
       ],
       "budget": [
         0,
         0
       ],
-      "budgetLabel": "Public streets, gate, waterfront and mall"
+      "budgetLabel": "Old city, Raffles public areas and square"
     },
     {
       "id": 8,
