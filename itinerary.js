@@ -35,99 +35,101 @@ window.TRIP = {
     },
     {
       "id": 1,
-      "short": "Cliff lights",
-      "title": "Roofs above the river",
-      "area": "Xiaoshizi / Hongya",
-      "mode": "Walk",
-      "intro": "Start in a temple courtyard and descend the cliff as the first lights appear.",
-      "note": "The art museum normally closes Mondays. Check its gallery notices. Take a long lunch near Guotai and reach the cliff before dusk. Use the signed upper approach for the bridge.",
+      "short": "Future line",
+      "title": "From the tunnels to the skyline",
+      "area": "Line 9 / Jiangbeizui",
+      "mode": "Metro + walk",
+      "intro": "Start deep underground, ride out over the river and photograph Hongya Cave from the opposite bank at dusk. Return for a close look on Day 10.",
+      "note": "Use ordinary metro tickets or a transit pass. Leave and re-enter at Hualongqiao for lunch. The theatre stop is outside. If the lower path is closed, stay on the upper promenade for the free view of Hongya.",
       "stops": [
         {
-          "slug": "luohan-temple",
-          "name": "Luohan Temple",
-          "cn": "罗汉寺",
-          "category": "ANCIENT / SACRED",
-          "price": "¥20",
-          "priceType": "ADMISSION · RECHECK",
-          "cost": [
-            20,
-            20
-          ],
-          "map": "重庆罗汉寺",
-          "time": "09:00 – 10:15",
-          "desc": "Enter the incense courtyards before the lanes fill. The high-rises behind the temple are part of the view.",
-          "tip": "Layer the roof ridges against glass towers. Keep worshippers out of frame and follow hall signs."
-        },
-        {
-          "slug": "guotai",
-          "name": "Chongqing Art Museum",
-          "cn": "重庆美术馆 · 国泰艺术中心",
-          "category": "ART / ARCHITECTURE",
+          "slug": "hongyan",
+          "name": "Hongyancun · Deep station",
+          "cn": "红岩村地铁站4号口",
+          "map": "红岩村地铁站4号口",
+          "category": "LINE 9 / UNDERGROUND",
+          "time": "10:30 – 11:15",
           "price": "¥0",
-          "priceType": "GENERAL ENTRY",
+          "priceType": "METRO EXTRA",
           "cost": [
             0,
             0
           ],
-          "map": "重庆美术馆",
-          "time": "11:00 – 13:00",
-          "desc": "Walk around the red beams before going inside. Bring your passport for the galleries. If galleries are changing shows, spend the extra time around the plaza.",
-          "tip": "Stand close to a corner and point straight up for an abstract red lattice.",
-          "pic": "view-guotai"
+          "desc": "Enter at the hilltop Exit 4 on Jingwei Avenue. Follow Line 9 signs down to the platforms. Exit 2, shown here, is at the foot of the hill. A regular metro fare applies.",
+          "tip": "From a fixed landing, centre the receding lights above the escalators. Keep the walking lane clear.",
+          "pic": "hd-hongyan"
         },
         {
-          "slug": "daijia-alley",
-          "name": "Daijia Alley Cliff Walk",
-          "cn": "戴家巷 · 崖壁步道",
-          "category": "CLIFF WALK / FREE VIEWS",
+          "slug": "hualong",
+          "name": "Hualongqiao · Sky station",
+          "cn": "化龙桥地铁站",
+          "map": "化龙桥地铁站",
+          "category": "ELEVATED RAIL",
+          "time": "11:45 – 14:00",
           "price": "¥0",
-          "priceType": "PUBLIC LANES & WALKWAY",
+          "priceType": "METRO EXTRA",
           "cost": [
             0,
             0
           ],
-          "map": "重庆戴家巷崖壁步道",
-          "time": "15:45 – 18:05",
-          "desc": "Start at street level, explore the lanes and save the last daylight for the cliff stairs. Descend only on open paths.",
-          "tip": "Look back at a bend for the orange railing curving through the trees."
+          "desc": "Watch the train emerge beside the towers and cross the river. Step out at Hualongqiao for the elevated station, the International Land-Sea Center and lunch inside the connected mall.",
+          "tip": "From the public approach, frame the rail viaduct against the office tower. The open river side gives the clearest view of the station.",
+          "pic": "view-hualong"
         },
         {
-          "slug": "hongya-cave",
-          "name": "Hongya Cave + Qiansimen Bridge",
-          "cn": "洪崖洞 · 千厮门大桥公共步道",
-          "category": "NIGHT / ICON",
+          "name": "Chongqing Grand Theatre",
+          "cn": "重庆大剧院",
+          "map": "重庆大剧院",
+          "category": "PUBLIC PLAZA",
+          "slug": "grand",
           "price": "¥0",
           "priceType": "PUBLIC AREAS",
           "cost": [
             0,
             0
           ],
-          "map": "洪崖洞滨江路",
-          "pic": "hd-hongya",
-          "time": "18:30 – 20:30",
-          "desc": "Watch the stilt houses light up from the river road, then climb to the public bridge walk if open. Lighting and pedestrian controls vary.",
-          "tip": "From Qiansimen, shoot diagonally down the roofs. Lower exposure until the golden windows hold detail."
+          "time": "16:30 – 18:40",
+          "desc": "Start at the angular glass façade while it still reflects the sky. Warm up nearby, then return as the building lights come on. The performance halls are separate.",
+          "tip": "Use the sharpest corner as a leading line. Wait for the blue sky and glowing glass to balance. Lighting varies by performance.",
+          "pic": "hd-grand"
+        },
+        {
+          "name": "Jiangbeizui Riverside Park",
+          "cn": "江北嘴江滩公园",
+          "map": "江北嘴江滩公园",
+          "category": "NORTH BANK",
+          "slug": "river",
+          "price": "¥0",
+          "priceType": "PUBLIC AREAS",
+          "cost": [
+            0,
+            0
+          ],
+          "time": "19:05 – 20:30",
+          "desc": "Look back across the Jialing toward Hongya. Walk until the bridge and gold roofs separate in the view.",
+          "tip": "Use the main lens for the reflections, then zoom in on the houses beneath the towers.",
+          "pic": "hd-river"
         }
       ],
       "legs": [
         [
-          "15–25 min walk",
-          "Follow the central streets toward Guotai."
+          "10–30 min metro",
+          "Take Line 9 toward Jiangbeicheng and get off at Hualongqiao. Watch for the bridge as the train leaves the tunnel."
+        ],
+        [
+          "45–70 min metro + walk",
+          "Continue on Line 9 to Jiangbeicheng. Change to Line 6 toward Xiaoshizi for Grand Theater. Use the remaining time for coffee or a walk on the plaza."
         ],
         [
           "10–20 min walk",
-          "Break for noodles before entering the upper lanes of Daijia."
-        ],
-        [
-          "10–20 min walk",
-          "Follow the public lower walk to Hongya. Allow extra time for lifts and queues."
+          "Follow the marked promenade west toward Qiansimen Bridge for reflections across the Jialing."
         ]
       ],
       "budget": [
-        20,
-        20
+        0,
+        0
       ],
-      "budgetLabel": "Luohan Temple"
+      "budgetLabel": "Metro architecture, public plaza and river walk"
     },
     {
       "id": 2,
@@ -228,12 +230,12 @@ window.TRIP = {
     },
     {
       "id": 3,
-      "short": "Old pottery",
-      "title": "Tea lanes and painted walls",
-      "area": "Ciqikou / Shijingpo",
+      "short": "Street colour",
+      "title": "Lanterns, murals and neon",
+      "area": "Ciqikou / Shapingba",
       "mode": "Walk + Line 1",
-      "intro": "Beat the tour groups to the old streets, then follow the metro north to the painted apartment blocks.",
-      "note": "Shaci’s small exhibition can change hours. If closed, follow the outdoor history signs and continue to the lane. Avoid private courtyards in Shijingpo.",
+      "intro": "Start in the old town before the crowds. Follow Line 1 toward the city for afternoon street art and the lights of Three Gorges Square.",
+      "note": "All four stops have free public areas. Allow for metro fares and food. If the exhibition is closed, read the outdoor history signs. In Mafangwan stay on the public lane and keep doorways clear.",
       "stops": [
         {
           "slug": "ciqikou",
@@ -268,38 +270,36 @@ window.TRIP = {
           "tip": "Use the entrance sign and roofline for a straight-on architectural shot."
         },
         {
-          "slug": "shaci-lane",
-          "pic": "shaci-sign",
-          "name": "Shaci Lane",
-          "cn": "沙磁巷",
-          "category": "ARCHITECTURE / OLD MEETS NEW",
+          "slug": "mafangwan",
+          "name": "Mafangwan Colourful Lane",
+          "cn": "马房湾七彩巷",
+          "map": "重庆沙坪坝区马房湾七彩巷",
+          "category": "MURALS / STREET ART",
+          "time": "14:00 – 15:30",
           "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
+          "priceType": "PUBLIC STREET",
           "cost": [
             0,
             0
           ],
-          "map": "重庆沙磁巷",
-          "time": "12:30 – 14:00",
-          "desc": "Pause for lunch among the brick façades and covered walkways.",
-          "tip": "Use an arcade to frame the light at the end of the lane."
+          "desc": "Take Exit 1B at Yanggongqiao and walk to the painted alley. Follow the animal murals around the bends of this residential lane. No shop or restaurant entry is needed.",
+          "tip": "Use the steps as leading lines. Shoot across the lane in daylight to keep a whole mural in the frame."
         },
         {
-          "slug": "shijingpo",
-          "pic": "shijingpo-pink",
-          "name": "Shijingpo Colourful Streets",
-          "cn": "石井坡彩色房子",
-          "category": "COLOUR / PHOTO STOP",
+          "slug": "sanxia-square",
+          "name": "Three Gorges Square",
+          "cn": "三峡广场步行街",
+          "map": "重庆沙坪坝区三峡广场步行街",
+          "category": "CITY LIGHTS / PEDESTRIAN STREET",
+          "time": "16:30 – 19:15",
           "price": "¥0",
-          "priceType": "FREE PUBLIC AREAS",
+          "priceType": "PUBLIC STREET",
           "cost": [
             0,
             0
           ],
-          "map": "重庆石井坡彩色房子",
-          "time": "15:00 – 16:30",
-          "desc": "Walk the public streets beside the painted apartment blocks. This is a lived-in neighbourhood.",
-          "tip": "Look for winter branches against yellow walls. Avoid photographing into windows."
+          "desc": "Explore the public pedestrian streets above Shapingba Station. Take a dinner break before sunset, then return to the square for the illuminated shopfronts.",
+          "tip": "Around 18:15, frame the neon signs against the last blue in the sky. After rain, look for reflections on the paving."
         }
       ],
       "legs": [
@@ -308,12 +308,12 @@ window.TRIP = {
           "Look for Chongqing Memory Museum inside the old town."
         ],
         [
-          "10–20 min walk",
-          "Walk out to Shaci Lane for lunch."
+          "30–50 min metro + walk",
+          "Have lunch in Ciqikou, then take Line 1 toward Chaotianmen. Get off at Yanggongqiao (杨公桥) and follow Exit 1B to 七彩巷."
         ],
         [
-          "25–45 min metro + walk",
-          "Take Line 1 from Ciqikou toward Shijingpo and follow the street map."
+          "20–40 min metro + walk",
+          "Return to Yanggongqiao. Continue one stop on Line 1 toward Chaotianmen to Shapingba (沙坪坝). Follow signs for 三峡广场."
         ]
       ],
       "budget": [
@@ -429,8 +429,8 @@ window.TRIP = {
       "title": "Under three stone bridges",
       "area": "Wulong / Three Natural Bridges",
       "mode": "Intercity + trail",
-      "intro": "Take an early weekday train from Chongqing East to Wulong South. Aim for the visitor centre by 08:45 and the first bridge by 09:30, ahead of later tour groups.",
-      "note": "Check China Railway 12306 for the earliest suitable train and reserve your return. From Wulong South take the transfer to the Xiannü Mountain visitor centre (仙女山游客中心), then the scenic shuttle. Confirm winter opening, ice and lift conditions. If delayed, shift the whole walk and leave extra time for the return transfer.",
+      "intro": "Aim for Wulong South by 08:00–08:30. Transfer to the Xiannü Mountain visitor centre (仙女山游客中心), then take the scenic shuttle. Allow until 10:00 to reach the first bridge.",
+      "note": "Check China Railway 12306 for a suitable early train from Chongqing East. Reserve your return from Wulong South after 17:00. Keep 14:30–16:30 for the uphill exit, food and station transfer. Check winter trail, lift and shuttle notices. If arrival slips, move the walk and return train together.",
       "stops": [
         {
           "slug": "tianlong-bridge",
@@ -444,7 +444,7 @@ window.TRIP = {
             135
           ],
           "map": "武隆天生三桥游客中心",
-          "time": "09:30 – 10:10",
+          "time": "10:00 – 10:35",
           "desc": "Descend to the first arch. Let your eyes adjust to the canyon shade before looking for the post house below.",
           "tip": "Take a vertical frame with a sliver of sky and the roofs far below.",
           "pic": "view-tianlong-bridge"
@@ -461,7 +461,7 @@ window.TRIP = {
             0
           ],
           "map": "武隆天福官驿",
-          "time": "10:30 – 11:10",
+          "time": "11:00 – 11:30",
           "desc": "Step into the courtyard, then look back toward the enormous opening overhead. This is one stop within the bridge ticket.",
           "tip": "Shoot from the last permitted stair landing to separate the roofs from the stone.",
           "pic": "view-tianfu-post"
@@ -478,7 +478,7 @@ window.TRIP = {
             0
           ],
           "map": "武隆天生三桥青龙桥",
-          "time": "12:00 – 12:40",
+          "time": "12:20 – 12:55",
           "desc": "Follow the valley floor beneath the second natural bridge. Midday gives the shaded gorge its best chance of light.",
           "tip": "Keep the arch and a small figure in the same wide frame for scale."
         },
@@ -494,7 +494,7 @@ window.TRIP = {
             0
           ],
           "map": "武隆天生三桥黑龙桥",
-          "time": "13:30 – 14:15",
+          "time": "13:45 – 14:30",
           "desc": "Pass under the third arch and continue toward the exit shuttle. Leave time for the uphill section and the return transfer.",
           "tip": "Expose for the bright opening and let the dark rock frame it.",
           "pic": "view-heilong-bridge"
@@ -908,101 +908,99 @@ window.TRIP = {
     },
     {
       "id": 10,
-      "short": "Future line",
-      "title": "From the tunnels to the skyline",
-      "area": "Line 9 / Jiangbeizui",
-      "mode": "Metro + walk",
-      "intro": "Descend below the city, ride out over the river and finish under the neon skyline. No attraction tickets needed.",
-      "note": "Use ordinary metro tickets or a transit pass. Leave and re-enter at Hualongqiao for lunch. The theatre stop is outside. If the lower path is closed, stay on the upper promenade for the free view of Hongya.",
+      "short": "Cliff lights",
+      "title": "Roofs above the river",
+      "area": "Xiaoshizi / Hongya",
+      "mode": "Walk",
+      "intro": "Begin in the temple courtyard, then explore the galleries and cliff lanes. Finish with the lights of Hongya Cave up close.",
+      "note": "The art museum normally closes Mondays. Check its gallery notices. Take a long lunch near Guotai and reach the cliff before dusk. Use the signed upper approach for the bridge.",
       "stops": [
         {
-          "slug": "hongyan",
-          "name": "Hongyancun · Deep station",
-          "cn": "红岩村地铁站4号口",
-          "map": "红岩村地铁站4号口",
-          "category": "LINE 9 / UNDERGROUND",
-          "time": "10:30 – 11:15",
+          "slug": "luohan-temple",
+          "name": "Luohan Temple",
+          "cn": "罗汉寺",
+          "category": "ANCIENT / SACRED",
+          "price": "¥20",
+          "priceType": "ADMISSION · RECHECK",
+          "cost": [
+            20,
+            20
+          ],
+          "map": "重庆罗汉寺",
+          "time": "09:00 – 10:15",
+          "desc": "Enter the incense courtyards before the lanes fill. The high-rises behind the temple are part of the view.",
+          "tip": "Layer the roof ridges against glass towers. Keep worshippers out of frame and follow hall signs."
+        },
+        {
+          "slug": "guotai",
+          "name": "Chongqing Art Museum",
+          "cn": "重庆美术馆 · 国泰艺术中心",
+          "category": "ART / ARCHITECTURE",
           "price": "¥0",
-          "priceType": "METRO EXTRA",
+          "priceType": "GENERAL ENTRY",
           "cost": [
             0,
             0
           ],
-          "desc": "Enter at the hilltop Exit 4 on Jingwei Avenue. Follow Line 9 signs down to the platforms. Exit 2, shown here, is at the foot of the hill. A regular metro fare applies.",
-          "tip": "From a fixed landing, centre the receding lights above the escalators. Keep the walking lane clear.",
-          "pic": "hd-hongyan"
+          "map": "重庆美术馆",
+          "time": "11:00 – 13:00",
+          "desc": "Walk around the red beams before going inside. Bring your passport for the galleries. If galleries are changing shows, spend the extra time around the plaza.",
+          "tip": "Stand close to a corner and point straight up for an abstract red lattice.",
+          "pic": "view-guotai"
         },
         {
-          "slug": "hualong",
-          "name": "Hualongqiao · Sky station",
-          "cn": "化龙桥地铁站",
-          "map": "化龙桥地铁站",
-          "category": "ELEVATED RAIL",
-          "time": "11:45 – 14:00",
+          "slug": "daijia-alley",
+          "name": "Daijia Alley Cliff Walk",
+          "cn": "戴家巷 · 崖壁步道",
+          "category": "CLIFF WALK / FREE VIEWS",
           "price": "¥0",
-          "priceType": "METRO EXTRA",
+          "priceType": "PUBLIC LANES & WALKWAY",
           "cost": [
             0,
             0
           ],
-          "desc": "Watch the train emerge beside the towers and cross the river. Step out at Hualongqiao for the elevated station, the International Land-Sea Center and lunch inside the connected mall.",
-          "tip": "From the public approach, frame the rail viaduct against the office tower. The open river side gives the clearest view of the station.",
-          "pic": "view-hualong"
+          "map": "重庆戴家巷崖壁步道",
+          "time": "15:45 – 18:05",
+          "desc": "Start at street level, explore the lanes and save the last daylight for the cliff stairs. Descend only on open paths.",
+          "tip": "Look back at a bend for the orange railing curving through the trees."
         },
         {
-          "name": "Chongqing Grand Theatre",
-          "cn": "重庆大剧院",
-          "map": "重庆大剧院",
-          "category": "PUBLIC PLAZA",
-          "slug": "grand",
+          "slug": "hongya-cave",
+          "name": "Hongya Cave + Qiansimen Bridge",
+          "cn": "洪崖洞 · 千厮门大桥公共步道",
+          "category": "NIGHT / ICON",
           "price": "¥0",
           "priceType": "PUBLIC AREAS",
           "cost": [
             0,
             0
           ],
-          "time": "16:30 – 18:40",
-          "desc": "Start at the angular glass façade while it still reflects the sky. Warm up nearby, then return as the building lights come on. The performance halls are separate.",
-          "tip": "Use the sharpest corner as a leading line. Wait for the blue sky and glowing glass to balance. Lighting varies by performance.",
-          "pic": "hd-grand"
-        },
-        {
-          "name": "Jiangbeizui Riverside Park",
-          "cn": "江北嘴江滩公园",
-          "map": "江北嘴江滩公园",
-          "category": "NORTH BANK",
-          "slug": "river",
-          "price": "¥0",
-          "priceType": "PUBLIC AREAS",
-          "cost": [
-            0,
-            0
-          ],
-          "time": "19:05 – 20:30",
-          "desc": "Look back across the Jialing toward Hongya. Walk until the bridge and gold roofs separate in the view.",
-          "tip": "Use the main lens for the reflections, then zoom in on the houses beneath the towers.",
-          "pic": "hd-river"
+          "map": "洪崖洞滨江路",
+          "pic": "hd-hongya",
+          "time": "18:30 – 20:30",
+          "desc": "Watch the stilt houses light up from the river road, then climb to the public bridge walk if open. Lighting and pedestrian controls vary.",
+          "tip": "From Qiansimen, shoot diagonally down the roofs. Lower exposure until the golden windows hold detail."
         }
       ],
       "legs": [
         [
-          "10–30 min metro",
-          "Take Line 9 toward Jiangbeicheng and get off at Hualongqiao. Watch for the bridge as the train leaves the tunnel."
-        ],
-        [
-          "45–70 min metro + walk",
-          "Continue on Line 9 to Jiangbeicheng. Change to Line 6 toward Xiaoshizi for Grand Theater. Use the remaining time for coffee or a walk on the plaza."
+          "15–25 min walk",
+          "Follow the central streets toward Guotai."
         ],
         [
           "10–20 min walk",
-          "Follow the marked promenade west toward Qiansimen Bridge for reflections across the Jialing."
+          "Break for noodles before entering the upper lanes of Daijia."
+        ],
+        [
+          "10–20 min walk",
+          "Follow the public lower walk to Hongya. Allow extra time for lifts and queues."
         ]
       ],
       "budget": [
-        0,
-        0
+        20,
+        20
       ],
-      "budgetLabel": "Metro architecture, public plaza and river walk"
+      "budgetLabel": "Luohan Temple"
     },
     {
       "id": 11,
@@ -1059,7 +1057,7 @@ window.TRIP = {
             0,
             0
           ],
-          "time": "15:30 – 18:25",
+          "time": "15:30 – 18:00",
           "desc": "Follow the upper lanes into the hillside neighbourhood. Pause for tea, then reach the river-facing path before sunset for the first lanterns.",
           "tip": "Follow the lanterns toward the vanishing point. Shoot before the last blue fades from the sky."
         },
@@ -1092,7 +1090,7 @@ window.TRIP = {
         ],
         [
           "20–35 min walk",
-          "Head east toward Jiaochangkou. Approach Shibati from the upper street to see the stairs from above."
+          "Leave Shancheng Alley at 18:00. Walk east toward Jiaochangkou and use the upper entrance to Shibati. The extra 25 minutes covers stairs, wayfinding and photos."
         ]
       ],
       "budget": [
@@ -1313,6 +1311,16 @@ window.TRIP = {
       "Drone show access",
       "City transit guidance for the south bank",
       "https://cq.gov.cn/ywdt/bmts/202506/t20250616_14717168.html"
+    ],
+    [
+      "Mafangwan Colourful Lane",
+      "Free admission and Yanggongqiao Exit 1B.",
+      "https://cqrb.cn/dy/media/xcq135/2025-07-18/2360986_pc.html"
+    ],
+    [
+      "Three Gorges Square",
+      "Pedestrian street by Shapingba Station.",
+      "https://www.amap.com/place/B00170I203"
     ]
   ],
   "rooftopAlternative": {

@@ -288,17 +288,6 @@
     "height": 671
   },
   {
-    "slug": "shijingpo",
-    "imageURL": "https://5b0988e595225.cdn.sohucs.com/images/20200114/cff9b011e47742a9978fa4c2a656f1e9.jpeg",
-    "sourceURL": "https://www.sohu.com/a/366817637_107007",
-    "caption": "Blue railings and pink apartments in Shijingpo",
-    "attribution": "Sohu travel contributor",
-    "license": "Copyright retained by source",
-    "file": "assets/shijingpo-pink.webp",
-    "width": 1000,
-    "height": 666
-  },
-  {
     "slug": "beicang",
     "imageURL": "https://youimg1.c-ctrip.com/target/100f1d000001e9z4rBFBA.jpg",
     "sourceURL": "https://touch.travel.qunar.com/comment/10162798771",
@@ -341,17 +330,6 @@
     "file": "assets/guanyinqiao.webp",
     "width": 1080,
     "height": 810
-  },
-  {
-    "slug": "shaci-lane",
-    "imageURL": "https://k.sinaimg.cn/n/sinacn20122/331/w680h451/20190426/964a-hvvuiyp1883931.jpg/w700d1q75cms.jpg",
-    "sourceURL": "https://k.sina.cn/article_1691991065_64d9bc1902700iewy.html",
-    "caption": "Shaci Lane entrance plaque beneath wooden latticework",
-    "attribution": "Sina travel contributor",
-    "license": "Copyright retained by source",
-    "file": "assets/shaci-sign.webp",
-    "width": 680,
-    "height": 451
   },
   {
     "slug": "zhongshan-fourth-road",
@@ -583,5 +561,27 @@
     "file": "assets/drone-square.webp",
     "width": 1000,
     "height": 426
+  },
+  {
+    "slug": "mafangwan",
+    "sourceURL": "https://you.ctrip.com/travels/chongqing158/4056533.html",
+    "imageURL": "https://dimg04.c-ctrip.com/images/0103s120009d64okkB4FB.jpg",
+    "caption": "Animal street art in Mafangwan Colourful Lane",
+    "attribution": "Ctrip travel contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/mafangwan.webp",
+    "width": 1920,
+    "height": 1280
+  },
+  {
+    "slug": "sanxia-square",
+    "sourceURL": "https://www.sohu.com/a/422789574_100306",
+    "imageURL": "https://p2.itc.cn/a_auto%2Cc_cut%2Cx_0%2Cy_0%2Cw_2835%2Ch_1890/images01/20201005/3339b0aedb5f4b099131d4437a01d322.jpeg",
+    "caption": "Three Gorges Square shopping street after dark",
+    "attribution": "Sohu travel contributor",
+    "license": "Copyright retained by source",
+    "file": "assets/sanxia-square.webp",
+    "width": 1920,
+    "height": 1280
   }
 ]
